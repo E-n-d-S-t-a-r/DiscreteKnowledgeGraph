@@ -28,6 +28,12 @@
             "type": "content",
             "name": "树",
             "content": "无向连通且无环的图称为树。"
+        },
+        {
+            "id": "spanning_tree",
+            "type": "content",
+            "name": "生成树",
+            "content": "连通图的一个包含全部顶点的树形子图。"
         }
     ],
     "traces": [
@@ -64,6 +70,11 @@
         {
             "source": "connected_graph",
             "target": "tree",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "tree",
+            "target": "spanning_tree",
             "relation": "prerequisite"
         }
     ]
