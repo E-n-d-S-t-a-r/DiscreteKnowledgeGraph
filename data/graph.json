@@ -1,0 +1,70 @@
+
+{
+    "schema_version": "0.1",
+    "anchors": [
+        {
+            "id": "dm",
+            "type": "teleport",
+            "name": "离散数学"
+        },
+        {
+            "id": "graph",
+            "type": "teleport",
+            "name": "图论"
+        },
+        {
+            "id": "definitions",
+            "type": "teleport",
+            "name": "定义类"
+        },
+        {
+            "id": "connected_graph",
+            "type": "content",
+            "name": "连通图",
+            "content": "任意两个顶点之间均存在路径的无向图称为连通图。"
+        },
+        {
+            "id": "tree",
+            "type": "content",
+            "name": "树",
+            "content": "无向连通且无环的图称为树。"
+        }
+    ],
+    "traces": [
+        {
+            "source": "dm",
+            "target": "graph",
+            "relation": "contains"
+        },
+        {
+            "source": "dm",
+            "target": "definitions",
+            "relation": "contains"
+        },
+        {
+            "source": "graph",
+            "target": "connected_graph",
+            "relation": "contains"
+        },
+        {
+            "source": "graph",
+            "target": "tree",
+            "relation": "contains"
+        },
+        {
+            "source": "definitions",
+            "target": "connected_graph",
+            "relation": "contains"
+        },
+        {
+            "source": "definitions",
+            "target": "tree",
+            "relation": "contains"
+        },
+        {
+            "source": "connected_graph",
+            "target": "tree",
+            "relation": "prerequisite"
+        }
+    ]
+}
