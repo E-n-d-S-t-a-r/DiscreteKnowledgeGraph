@@ -1,4 +1,4 @@
-
+import networkx as nx
 import json
 
 ANCHOR_TYPES = {"teleport", "content"}
@@ -83,3 +83,93 @@ def validate_graph(data):
         trace_set.add(edge)
 
     return True
+
+
+def build_graph(data):
+    """将知识构建数据转换为有向多重图。"""
+
+    # 首先验证原始数据
+    validate_graph(data)
+
+    # 创建空图
+    G = nx.MultiDiGraph()
+
+    # 保存图谱规范版本
+    G.graph["schema_version"] = data["schema_version"]
+
+    # 建立全部锚点
+    for anchor in data["anchors"]:
+
+        anchor_id = anchor["id"]
+
+        G.add_node(
+            anchor_id,
+            **anchor
+        )
+
+    # 建立全部传送迹
+    for trace in data["traces"]:
+
+        source = trace["source"]
+        target = trace["target"]
+        relation = trace["relation"]
+
+        G.add_edge(
+            source,
+            target,
+            key=relation,
+            **trace
+        )
+
+    return G
+
+
+def get_anchor(G, anchor_id):
+    """根据编号获取锚点信息。"""
+
+    if anchor_id not in G:
+        raise KeyError(f"锚点不存在：{anchor_id}")
+
+    return dict(G.nodes[anchor_id])
+
+
+def get_outgoing_traces(G, anchor_id):
+    """获取指定锚点的全部出边。"""
+
+    if anchor_id not in G:
+        raise KeyError(f"锚点不存在：{anchor_id}")
+
+    return [
+        {
+            "source": source,
+            "target": target,
+            "relation": attributes["relation"]
+        }
+        for source, target, key, attributes
+        in G.out_edges(
+            anchor_id,
+            keys=True,
+            data=True
+        )
+    ]
+
+
+def get_incoming_traces(G, anchor_id):
+    """获取指定锚点的全部入边。"""
+
+    if anchor_id not in G:
+        raise KeyError(f"锚点不存在：{anchor_id}")
+
+    return [
+        {
+            "source": source,
+            "target": target,
+            "relation": attributes["relation"]
+        }
+        for source, target, key, attributes
+        in G.in_edges(
+            anchor_id,
+            keys=True,
+            data=True
+        )
+    ]
