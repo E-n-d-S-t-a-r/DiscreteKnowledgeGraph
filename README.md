@@ -10,6 +10,11 @@
 - Matplotlib
 - Neo4j
 - python-dotenv
+- Streamlit
+- plotly
+- FastAPI
+- uvicorn
+- Requests
 
 # 请在 VScode 终端输入：
 - python -m venv .venv    创建虚拟环境
