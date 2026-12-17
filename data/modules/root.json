@@ -1,0 +1,15 @@
+{
+    "schema_version": "0.2",
+    "module_id": "root",
+    "anchors": [
+        {
+            "id": "course.LiSanShuXue",
+            "type": "teleport",
+            "name": "离散数学",
+            "metadata": {
+                "source_ref": "课程大纲"
+            }
+        }
+    ],
+    "traces": []
+}
