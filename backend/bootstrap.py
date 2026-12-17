@@ -1,3 +1,4 @@
+import os
 from pathlib import Path
 
 from .loader import load_manifest
@@ -11,13 +12,27 @@ BASE_DIR = Path(__file__).resolve().parents[1]
 
 def create_service():
 
-    manifest_path = (
-        BASE_DIR
-        / "data"
-        / "manifest.json"
+    source = os.getenv(
+        "KG_SOURCE"
     )
 
-    data = load_manifest(manifest_path)
+    if source == "json":
+
+        data = load_manifest(
+            BASE_DIR / "data" / "manifest.json"
+        )
+
+    elif source == "neo4j":
+
+        from .repository import load_snapshot
+
+        data = load_snapshot()
+
+    else:
+
+        raise ValueError(
+            f"未知知识图谱来源：{source}"
+        )
 
     validate_graph(data)
 

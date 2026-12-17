@@ -1,6 +1,6 @@
 import streamlit as st
 
-from frontend.api_client import APIClient
+from backend.bootstrap import create_service
 from backend.errors import KnowledgeGraphError
 
 from frontend.graph_view import (
@@ -71,7 +71,7 @@ def main():
 
     try:
 
-        service = APIClient()
+        service = create_service()
 
         graph_data = service.get_graph()
 
