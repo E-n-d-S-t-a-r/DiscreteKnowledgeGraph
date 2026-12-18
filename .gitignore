@@ -20,3 +20,4 @@ Thumbs.db
 
 # 自动生成的图谱输出
 output/
+frontend/renderer/node_modules/

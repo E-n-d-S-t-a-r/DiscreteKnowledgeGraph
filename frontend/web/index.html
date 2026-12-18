@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fafbf9">
+  <title>离散数学 · 知识图谱</title>
+  <link rel="icon" href="/mark.svg">
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="#home"><img src="/mark.svg" alt="">离散数学</a>
+    <nav aria-label="主要功能">
+      <button data-page="graph" aria-pressed="true"><i data-icon="graph"></i>知识图谱</button>
+      <button data-page="path"><i data-icon="route"></i>路径探索</button>
+      <button data-page="saved"><i data-icon="bookmark"></i>我的收藏</button>
+    </nav>
+    <div class="tools">
+      <button id="open-search" aria-label="搜索知识点"><i data-icon="search"></i><span>搜索知识点…</span><kbd>/</kbd></button>
+      <button id="guide" class="icon" title="使用帮助" aria-label="使用帮助"><i data-icon="help"></i></button>
+    </div>
+  </header>
+  <main>
+    <section id="workspace" aria-label="知识图谱">
+      <div id="map">
+        <svg id="graph" xmlns="http://www.w3.org/2000/svg" aria-label="可交互的知识图谱"></svg>
+      </div>
+      <div id="list" hidden></div>
+      <div class="top-controls">
+        <div class="group views">
+          <button class="icon" id="show-map" title="图谱视图" aria-label="图谱视图" aria-pressed="true"><i data-icon="graph"></i></button>
+          <button class="icon" id="show-list" title="列表视图" aria-label="列表视图" aria-pressed="false"><i data-icon="list"></i></button>
+        </div>
+        <div class="filter">
+          <button id="filter" class="group" aria-haspopup="true" aria-expanded="false"><i data-icon="filter"></i><span>全部关系</span><i data-icon="down"></i></button>
+          <div id="options" hidden></div>
+        </div>
+        <button id="settings" class="group" title="图谱设置" aria-label="图谱设置"><span>全局</span><i data-icon="down"></i></button>
+        <div id="legend" role="group" aria-label="节点层级图例"></div>
+        <button id="expand" class="icon group" title="全屏浏览" aria-label="全屏浏览"><i data-icon="expand"></i></button>
+        <button id="reopen" class="icon group" title="打开侧栏" aria-label="打开侧栏"><i data-icon="panel"></i></button>
+      </div>
+      <div class="bottom-controls">
+        <div id="counts"></div>
+        <div class="group zoom">
+          <button id="arrange" title="自动排布当前视图中的可见节点"><i data-icon="graph"></i>一键排布</button>
+          <span></span>
+          <button class="icon" id="minus" title="缩小" aria-label="缩小"><i data-icon="minus"></i></button>
+          <button id="percent" title="画布回到原点并恢复 100% 缩放">100%</button>
+          <button class="icon" id="plus" title="放大" aria-label="放大"><i data-icon="plus"></i></button>
+          <span></span>
+          <button class="icon" id="fit" title="适应画布" aria-label="适应画布"><i data-icon="fit"></i></button>
+        </div>
+      </div>
+      <div id="notice" role="status">正在加载图谱…</div>
+    </section>
+    <aside aria-label="知识面板">
+      <div id="panel-head"></div>
+      <div id="panel"></div>
+      <div id="panel-foot"></div>
+    </aside>
+  </main>
+  <dialog id="editor">
+    <form method="dialog"><b>管理知识点</b><button class="icon" aria-label="关闭"><i data-icon="close"></i></button></form>
+    <form id="edit-fields" class="fields">
+      <small>修改仅保存在本浏览器的图谱副本中。恢复正式数据会清除整个草稿。</small>
+      <details id="node-data">
+        <summary>当前节点原始数据</summary>
+        <pre></pre>
+      </details>
+      <label>操作<select id="action"><option value="new">新增知识点</option><option value="edit">修改当前知识点</option></select></label>
+      <label>编号<input id="identifier" placeholder="例如 TuLun.SenLin" required></label>
+      <label>名称<input id="title" required></label>
+      <label>所属章节<select id="parent" required></select></label>
+      <label>知识来源<input id="reference"></label>
+      <label>正文（Markdown / LaTeX）<textarea id="markdown" rows="6" required></textarea></label>
+      <fieldset id="prereqs"><legend>前置知识（可多选）</legend></fieldset>
+      <div role="alert" id="edit-error"></div>
+      <button class="primary">保存到本地草稿</button>
+      <button id="remove" type="button">从草稿删除当前知识点</button>
+      <button id="restore" type="button">恢复正式数据</button>
+    </form>
+  </dialog>
+  <dialog id="preferences">
+    <form method="dialog"><b>图谱设置</b><button class="icon" aria-label="关闭"><i data-icon="close"></i></button></form>
+    <div class="fields">
+      <label>图谱范围<select id="scope">
+        <option value="global">全局知识图谱</option><option value="category">知识结构图谱</option><option value="local">局部知识图谱</option>
+      </select></label>
+      <label hidden id="radius">探索范围（同时查找指向它和它指向的节点）<select id="depth">
+        <option value="1">1 跳</option><option value="2">2 跳</option><option value="3">3 跳</option>
+      </select></label>
+      <label>节点名称<select id="labels"><option value="auto">自动精简</option><option value="current">仅当前节点</option><option value="all">全部名称</option></select></label>
+      <label class="inline"><input type="checkbox" id="edge-labels" checked>显示关系文字</label>
+      <label class="inline"><input type="checkbox" id="fixed">自定义画布高度 <output id="pixels"></output></label>
+      <input hidden aria-label="画布高度" type="range" id="height" min="500" max="1000" step="50" value="700">
+      <button class="primary" id="done">完成</button>
+    </div>
+  </dialog>
+  <dialog id="search">
+    <form method="dialog">
+      <i data-icon="search"></i>
+      <input type="search" autocomplete="off" placeholder="搜索名称、编号或正文" aria-label="搜索名称、编号或正文" autofocus>
+      <button class="icon" aria-label="关闭"><i data-icon="close"></i></button>
+    </form>
+    <div id="results"></div>
+  </dialog>
+  <dialog id="help">
+    <form method="dialog"><b>使用帮助</b><button class="icon" aria-label="关闭"><i data-icon="close"></i></button></form>
+    <dl>
+      <dt>浏览图谱</dt><dd>点击节点或选择搜索结果会自动放大对应区域。点击详情中的“放大查看”可重新定位。拖动节点后自动保存位置。拖动画布平移，滚轮缩放。点击百分比重置平移和缩放。点击“一键排布”重新排列当前视图的可见节点。</dd>
+      <dt>查找知识</dt><dd>按 <kbd>/</kbd> 搜索名称、编号和正文。点击书签收藏到当前浏览器。按 <kbd>Esc</kbd> 关闭弹窗。</dd>
+      <dt>理解关系</dt><dd>选择“前置”会单独展示有前置关系的节点，从左到右排列先修和后续知识。箭头从起点指向终点。实线表示包含，虚线表示前置，点线表示关联。切换到列表可查看具体关系与来源。</dd>
+      <dt>路径探索</dt><dd>按当前关系筛选查找有向最短路径。查询后自动显示整条路径。点击每站右侧的放大镜查看该站，点击“定位”回到整条路径。一键排布后自动显示当前范围，有路径时优先显示路径。若要按先修关系安排学习，请在知识点详情查看学习顺序。</dd>
+      <dt>图谱设置</dt><dd>点击顶部的范围按钮切换全局、结构或局部视图。局部视图以选中节点为中心，探索 1～3 跳。知识结构图谱只显示课程、章节等导航节点。路径探索期间自动展示全图。</dd>
+    </dl>
+  </dialog>
+</body>
+</html>
