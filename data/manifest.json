@@ -2,6 +2,9 @@
     "schema_version": "0.3",
     "modules": [
         "modules/root.json",
-        "modules/TuLun.json"
+        "modules/TuLun.json",
+        "modules/HanShu.json",
+        "modules/JiHeLun.json",
+        "modules/LuoJiLun.json"
     ]
 }
