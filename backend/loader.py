@@ -40,9 +40,9 @@ def load_manifest(manifest_path):
     manifest_path = Path(manifest_path)
     manifest = read_json(manifest_path)
 
-    if manifest.get("schema_version") != "0.2":
+    if manifest.get("schema_version") != "0.3":
         raise DataLoadError(
-            "manifest版本必须为0.2"
+            "manifest版本必须为0.3"
         )
 
     modules = manifest.get("modules")
@@ -53,7 +53,7 @@ def load_manifest(manifest_path):
         )
 
     merged = {
-        "schema_version": "0.2",
+        "schema_version": "0.3",
         "anchors": [],
         "traces": []
     }
@@ -65,13 +65,14 @@ def load_manifest(manifest_path):
                 "manifest中的模块路径必须是字符串"
             )
 
-        module_path = (
-            manifest_path.parent / relative_path
+        module_path = resolve_data_path(
+            manifest_path.parent,
+            relative_path
         )
 
         module = read_json(module_path)
 
-        if module.get("schema_version") != "0.2":
+        if module.get("schema_version") != "0.3":
             raise DataLoadError(
                 f"模块版本错误：{module_path}"
             )
@@ -94,7 +95,83 @@ def load_manifest(manifest_path):
                 f"traces必须是列表：{module_path}"
             )
 
-        merged["anchors"].extend(anchors)
+        for anchor in anchors:
+            resolved = resolve_anchor_content(
+                anchor,
+                manifest_path.parent
+            )
+            merged["anchors"].append(resolved)
+
         merged["traces"].extend(traces)
 
     return merged
+
+def resolve_data_path(data_dir, relative_path):
+    """
+    将相对路径转换为data目录中的安全路径。
+    """
+
+    if not isinstance(relative_path, str):
+        raise DataLoadError("文件路径必须是字符串")
+
+    root = Path(data_dir).resolve()
+
+    relative = Path(relative_path)
+
+    if relative.is_absolute():
+        raise DataLoadError("不允许使用绝对路径")
+
+    target = (root / relative).resolve()
+
+    try:
+        target.relative_to(root)
+
+    except ValueError as error:
+        raise DataLoadError(
+            f"文件路径超出data目录：{relative_path}"
+        ) from error
+
+    return target
+
+
+def resolve_anchor_content(anchor, data_dir):
+
+    if not isinstance(anchor, dict):
+        raise DataLoadError("锚点必须是对象")
+
+    result = dict(anchor)
+
+    if "content_file" not in result:
+        return result
+
+    if "content" in result:
+        raise DataLoadError(
+            "content与content_file不能同时存在"
+        )
+
+    path = resolve_data_path(
+        data_dir,
+        result["content_file"]
+    )
+
+    if path.suffix.lower() != ".md":
+        raise DataLoadError(
+            f"正文文件必须是Markdown：{path}"
+        )
+
+    try:
+
+        result["content"] = path.read_text(
+            encoding="utf-8"
+        )
+
+    except (OSError, UnicodeError) as error:
+
+        raise DataLoadError(
+            f"无法读取锚点正文："
+            f"{result.get('id')}，{path}"
+        ) from error
+
+    del result["content_file"]
+
+    return result
