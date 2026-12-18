@@ -5,7 +5,8 @@ from backend.errors import KnowledgeGraphError
 
 from frontend.graph_view import (
     make_figure,
-    RELATION_NAMES
+    RELATION_NAMES,
+    select_view
 )
 
 
@@ -200,6 +201,36 @@ def main():
 
         st.divider()
 
+        view = st.radio(
+            "图谱视图",
+            ["local", "category", "global"],
+            format_func=lambda v: {
+                "local": "局部知识图谱",
+                "category": "分类导航图谱",
+                "global": "全局知识图谱",
+            }[v],
+        )
+
+        depth = 1
+        if view == "local":
+            depth = st.slider("探索范围（跳数）", 1, 3, 1)
+            st.caption("范围包含入边和出边，箭头仍保留原方向。")
+
+        label_mode = st.selectbox(
+            "节点名称",
+            ["auto", "current", "all"],
+            format_func=lambda m: {
+                "auto": "自动精简",
+                "current": "仅当前锚点",
+                "all": "全部名称",
+            }[m],
+        )
+
+        show_edge_labels = st.checkbox("显示传送迹文字", value=False)
+        graph_height = st.slider("图谱高度（像素）", 500, 1000, 700, 50)
+
+        st.divider()
+
         st.metric(
             "锚点数量",
             len(anchors)
@@ -241,10 +272,28 @@ def main():
             "绿色方形：内容锚点"
         )
 
+        visible = select_view(
+            graph_data, current_id, relation, view, depth
+        )
+        st.caption(
+            f"当前显示 {len(visible['anchors'])}/{len(anchors)} 个锚点，"
+            f"{len(visible['traces'])}/{len(traces)} 条传送迹。"
+            "悬停节点或边中点查看详情。"
+        )
+        st.caption("灰色：包含；紫色：前置；橙色：关联；深灰：合并关系。")
+
+        if view == "category" and anchor["type"] == "content":
+            st.caption("当前内容锚点不在分类导航图中，右侧正文仍然保留。")
+
         figure = make_figure(
             graph_data,
             current_id,
-            relation
+            relation,
+            view=view,
+            depth=depth,
+            label_mode=label_mode,
+            show_edge_labels=show_edge_labels,
+            height=graph_height,
         )
 
         event = st.plotly_chart(
@@ -253,7 +302,7 @@ def main():
             key=(
                 f"graph_"
                 f"{st.session_state.nav_version}_"
-                f"{relation}"
+                f"{relation}_{view}_{depth}_{label_mode}_{show_edge_labels}_{graph_height}"
             ),
 
             on_select="rerun",
@@ -288,15 +337,11 @@ def main():
 
                     st.rerun()
 
-        # 保留完整传送迹表格，
+        # 保留当前视图中的全部传送迹，
         # 方便检查图形中重叠的边
         with st.expander("查看传送迹数据"):
 
-            visible_traces = [
-                t for t in traces
-                if relation is None
-                or t["relation"] == relation
-            ]
+            visible_traces = visible["traces"]
 
             st.dataframe(
                 visible_traces
