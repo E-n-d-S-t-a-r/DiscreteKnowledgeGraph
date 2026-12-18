@@ -96,7 +96,7 @@ python -m unittest discover -s tests -v
 - Neo4j数据库文件未提交
 
 
-# 启动各类组件
+# 常用命令
 
 - 启动 FastAPI 连接前端和后端：uvicorn api.app:app --reload
 - 启动 Streamlit 打开网页前端UI：python -m streamlit run app.py
@@ -105,3 +105,4 @@ python -m unittest discover -s tests -v
 python -m streamlit run app.py
 - 配置2 基于数据库数据打开UI：$env:KG_SOURCE = "neo4j"
 python -m streamlit run app.py
+- 在终端检查 data json 文件格式是否正确：python -m scripts.check_data
