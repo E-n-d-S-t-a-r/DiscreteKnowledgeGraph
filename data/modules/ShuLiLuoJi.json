@@ -1,0 +1,1883 @@
+{
+    "schema_version": "0.2",
+    "module_id": "ShuLiLuoJi",
+    "anchors": [
+        {
+            "id": "ShuLiLuoJi.ShuLiLuoJi",
+            "type": "teleport",
+            "name": "数理逻辑",
+            "metadata": {
+                "chapter": "第1章、第2章",
+                "source_ref": "武波等《离散数学》书内第1–61页"
+            }
+        },
+        {
+            "id": "MingTiLuoJi.MingTiLuoJi",
+            "name": "命题逻辑",
+            "type": "teleport",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "命题逻辑",
+                "source_ref": "武波等《离散数学》第1章 命题逻辑，书内第1–40页"
+            }
+        },
+        {
+            "id": "MingTiLuoJi.S1_1",
+            "name": "1.1 命题和联结词",
+            "type": "teleport",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "1.1",
+                "source_ref": "武波等《离散数学》第1章 1.1，书内第1–6页"
+            }
+        },
+        {
+            "id": "MingTiLuoJi.MingTi",
+            "name": "命题与真值",
+            "type": "content",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "1.1",
+                "source_ref": "武波等《离散数学》第1章 1.1，书内第1–2页"
+            },
+            "content": "能确定真假的陈述句是命题。假命题仍是命题，例如“3是偶数”。疑问句没有真值。"
+        },
+        {
+            "id": "MingTiLuoJi.FuHe",
+            "name": "简单命题与复合命题",
+            "type": "content",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "1.1",
+                "source_ref": "武波等《离散数学》第1章 1.1，书内第2页"
+            },
+            "content": "简单命题不再分解成更小的命题。用联结词组合命题可以得到复合命题。"
+        },
+        {
+            "id": "MingTiLuoJi.Fei",
+            "name": "否定",
+            "type": "content",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "1.1",
+                "source_ref": "武波等《离散数学》第1章 1.1，书内第2–3页"
+            },
+            "content": "¬P反转P的真值，连续否定两次恢复原真值。"
+        },
+        {
+            "id": "MingTiLuoJi.HeQu",
+            "name": "合取",
+            "type": "content",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "1.1",
+                "source_ref": "武波等《离散数学》第1章 1.1，书内第3页"
+            },
+            "content": "P∧Q仅当P和Q都真时为真。"
+        },
+        {
+            "id": "MingTiLuoJi.XiQu",
+            "name": "析取",
+            "type": "content",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "1.1",
+                "source_ref": "武波等《离散数学》第1章 1.1，书内第3–4页"
+            },
+            "content": "P∨Q表示兼或，至少一项真即可，两项同时真也成立。"
+        },
+        {
+            "id": "MingTiLuoJi.TiaoJian",
+            "name": "条件命题与充分必要条件",
+            "type": "content",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "1.1",
+                "source_ref": "武波等《离散数学》第1章 1.1，书内第4–5页"
+            },
+            "content": "P→Q只在P真、Q假时为假。P是Q的充分条件，Q是P的必要条件。“只有Q才P”写成P→Q。"
+        },
+        {
+            "id": "MingTiLuoJi.NiFou",
+            "name": "逆命题、否命题与逆否命题",
+            "type": "content",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "1.1",
+                "source_ref": "武波等《离散数学》第1章 1.1，书内第5页"
+            },
+            "content": "对P→Q，逆命题为Q→P，否命题为¬P→¬Q，逆否命题为¬Q→¬P。原命题与逆否命题同真值，逆命题与否命题同真值。"
+        },
+        {
+            "id": "MingTiLuoJi.Shuang",
+            "name": "双条件命题",
+            "type": "content",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "1.1",
+                "source_ref": "武波等《离散数学》第1章 1.1，书内第5页"
+            },
+            "content": "P↔Q在两者同真或同假时为真，可拆成(P→Q)∧(Q→P)。"
+        },
+        {
+            "id": "MingTiLuoJi.S1_2",
+            "name": "1.2 命题公式",
+            "type": "teleport",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "1.2",
+                "source_ref": "武波等《离散数学》第1章 1.2，书内第7–12页"
+            }
+        },
+        {
+            "id": "MingTiLuoJi.BianYuan",
+            "name": "命题常元与命题变元",
+            "type": "content",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "1.2",
+                "source_ref": "武波等《离散数学》第1章 1.2，书内第7页"
+            },
+            "content": "常元代表真值已确定的命题。变元可取真或假，同一次赋值中相同变元取值一致。"
+        },
+        {
+            "id": "MingTiLuoJi.GongShi",
+            "name": "命题公式与子公式",
+            "type": "content",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "1.2",
+                "source_ref": "武波等《离散数学》第1章 1.2，书内第7–8页"
+            },
+            "content": "从原子公式出发，按联结词的元数和括号递归构造公式。构造过程中形成的各部分是子公式，可按最外层联结词逐层分解。"
+        },
+        {
+            "id": "MingTiLuoJi.FuHao",
+            "name": "命题符号化",
+            "type": "content",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "1.2",
+                "source_ref": "武波等《离散数学》第1章 1.2，书内第8–9页"
+            },
+            "content": "先为简单命题指定符号，再确定联结词及其作用范围。例如“若P和Q都成立，则R成立”写成(P∧Q)→R。"
+        },
+        {
+            "id": "MingTiLuoJi.ZhenZhi",
+            "name": "赋值与真值表",
+            "type": "content",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "1.2",
+                "source_ref": "武波等《离散数学》第1章 1.2，书内第9–10页"
+            },
+            "content": "n个不同变元共有2ⁿ种赋值。逐行列出赋值，从内层子公式算到整个公式。"
+        },
+        {
+            "id": "MingTiLuoJi.FenLei",
+            "name": "重言式、矛盾式与可满足式",
+            "type": "content",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "1.2",
+                "source_ref": "武波等《离散数学》第1章 1.2，书内第10–11页"
+            },
+            "content": "真值表末列全真为重言式，全假为矛盾式。至少一行真即可满足，因此重言式也可满足。有真有假的公式称为偶然式。"
+        },
+        {
+            "id": "MingTiLuoJi.S1_3",
+            "name": "1.3 逻辑等价与蕴含",
+            "type": "teleport",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "1.3",
+                "source_ref": "武波等《离散数学》第1章 1.3，书内第13–21页"
+            }
+        },
+        {
+            "id": "MingTiLuoJi.DengJia",
+            "name": "逻辑等价",
+            "type": "content",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "1.3",
+                "source_ref": "武波等《离散数学》第1章 1.3，书内第13–16页"
+            },
+            "content": "A≡B表示任意共同赋值下两式真值相同，等价于A↔B为重言式。比较真值表时要统一变元和行序。"
+        },
+        {
+            "id": "MingTiLuoJi.DingLv",
+            "name": "基本等价律",
+            "type": "content",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "1.3",
+                "source_ref": "武波等《离散数学》第1章 1.3，书内第14–15页"
+            },
+            "content": "合取和析取满足交换律、结合律、幂等律和相互分配律。吸收律给出P∨(P∧Q)≡P。另有P∨¬P≡真，P∧¬P≡假。"
+        },
+        {
+            "id": "MingTiLuoJi.DeMoGen",
+            "name": "德摩根律",
+            "type": "content",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "1.3",
+                "source_ref": "武波等《离散数学》第1章 1.3，书内第14–15页"
+            },
+            "content": "¬(P∧Q)≡¬P∨¬Q，¬(P∨Q)≡¬P∧¬Q。否定向内移动时交换合取与析取。"
+        },
+        {
+            "id": "MingTiLuoJi.XiaoQu",
+            "name": "条件式与双条件式消去",
+            "type": "content",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "1.3",
+                "source_ref": "武波等《离散数学》第1章 1.3，书内第14–16页"
+            },
+            "content": "P→Q≡¬P∨Q。先把双条件拆成双向条件，再消去条件联结词，就能只用否定、合取和析取表示原式。"
+        },
+        {
+            "id": "MingTiLuoJi.DaiRu",
+            "name": "代入规则",
+            "type": "content",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "1.3",
+                "source_ref": "武波等《离散数学》第1章 1.3，书内第15–16页"
+            },
+            "content": "把重言式中同一变元的全部出现统一换成同一公式，结果仍为重言式。例如P∨¬P可代入得到A∨¬A。"
+        },
+        {
+            "id": "MingTiLuoJi.TiHuan",
+            "name": "替换规则",
+            "type": "content",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "1.3",
+                "source_ref": "武波等《离散数学》第1章 1.3，书内第16页"
+            },
+            "content": "若X≡Y，可在较大的公式中把某处子公式X换成Y，整个公式保持等价。替换依据是子公式等价。"
+        },
+        {
+            "id": "MingTiLuoJi.YunHan",
+            "name": "逻辑蕴含",
+            "type": "content",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "1.3",
+                "source_ref": "武波等《离散数学》第1章 1.3，书内第16–18页"
+            },
+            "content": "A逻辑蕴含B，记作A⇒B，表示不存在A真且B假的赋值。等价地，A→B是重言式，或A∧¬B不可满足。"
+        },
+        {
+            "id": "MingTiLuoJi.HuTui",
+            "name": "相互蕴含与等价证明",
+            "type": "content",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "1.3",
+                "source_ref": "武波等《离散数学》第1章 1.3，书内第18–19页"
+            },
+            "content": "A≡B当且仅当A⇒B且B⇒A。可分别证明两个方向，也可逐步等价变形。"
+        },
+        {
+            "id": "MingTiLuoJi.GuiZe",
+            "name": "常用蕴含规则",
+            "type": "content",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "1.3",
+                "source_ref": "武波等《离散数学》第1章 1.3，书内第17–19页"
+            },
+            "content": "肯定前件由P和P→Q推出Q。否定后件由¬Q和P→Q推出¬P。假言三段论由P→Q和Q→R推出P→R。由Q和P→Q一般推不出P。"
+        },
+        {
+            "id": "MingTiLuoJi.S1_4",
+            "name": "1.4 联结词的完备集",
+            "type": "teleport",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "1.4",
+                "source_ref": "武波等《离散数学》第1章 1.4，书内第22–24页"
+            }
+        },
+        {
+            "id": "MingTiLuoJi.ZhenHan",
+            "name": "真值函数与扩展联结词",
+            "type": "content",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "1.4",
+                "source_ref": "武波等《离散数学》第1章 1.4，书内第22–23页"
+            },
+            "content": "n元真值函数有2^(2ⁿ)种。异或在两值不同时为真，非蕴含¬(P→Q)仅在P真Q假时为真。与非P↑Q为¬(P∧Q)，或非P↓Q为¬(P∨Q)。"
+        },
+        {
+            "id": "MingTiLuoJi.WanBei",
+            "name": "功能完备性",
+            "type": "content",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "1.4",
+                "source_ref": "武波等《离散数学》第1章 1.4，书内第23–24页"
+            },
+            "content": "能等价表达所有命题公式的联结词集合具有功能完备性。证明时可用它构造已知完备集中的全部运算。例如{¬,∧}可表达析取。"
+        },
+        {
+            "id": "MingTiLuoJi.JiXiao",
+            "name": "极小全功能联结词集合",
+            "type": "content",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "1.4",
+                "source_ref": "武波等《离散数学》第1章 1.4，书内第24页"
+            },
+            "content": "集合完备且删去任一成员就失去完备性，称为极小。{↑}中P↑P等于¬P，再对P↑Q取反即可得到合取。{↓}也单独完备。"
+        },
+        {
+            "id": "MingTiLuoJi.S1_5",
+            "name": "1.5 对偶式",
+            "type": "teleport",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "1.5",
+                "source_ref": "武波等《离散数学》第1章 1.5，书内第25–26页"
+            }
+        },
+        {
+            "id": "MingTiLuoJi.DuiOu",
+            "name": "对偶式",
+            "type": "content",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "1.5",
+                "source_ref": "武波等《离散数学》第1章 1.5，书内第25页"
+            },
+            "content": "在仅含¬、∧、∨及真值常量的表达中，同时交换∧与∨、真与假，保留变元和否定。对偶两次回到原式。"
+        },
+        {
+            "id": "MingTiLuoJi.YuanLi",
+            "name": "对偶原理",
+            "type": "content",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "1.5",
+                "source_ref": "武波等《离散数学》第1章 1.5，书内第25–26页"
+            },
+            "content": "若A≡B，则它们的对偶式也等价。例如对P∨假≡P取对偶，得到P∧真≡P。公式本身未必等价于其对偶式。"
+        },
+        {
+            "id": "MingTiLuoJi.S1_6",
+            "name": "1.6 范式",
+            "type": "teleport",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "1.6",
+                "source_ref": "武波等《离散数学》第1章 1.6，书内第26–34页"
+            }
+        },
+        {
+            "id": "MingTiLuoJi.ZiMian",
+            "name": "文字、合取式与析取式",
+            "type": "content",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "1.6",
+                "source_ref": "武波等《离散数学》第1章 1.6，书内第26页"
+            },
+            "content": "变元或其否定称为文字。若干文字用∧连接得到合取式，用∨连接得到析取式。单个文字兼属两类。"
+        },
+        {
+            "id": "MingTiLuoJi.FanShi",
+            "name": "析取范式与合取范式",
+            "type": "content",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "1.6",
+                "source_ref": "武波等《离散数学》第1章 1.6，书内第26–27页"
+            },
+            "content": "析取范式是若干合取式的析取，合取范式是若干析取式的合取。消去→和↔，把否定推到变元前，再按目标方向使用分配律。普通范式通常不唯一。"
+        },
+        {
+            "id": "MingTiLuoJi.XiaoXiang",
+            "name": "极小项",
+            "type": "content",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "1.6",
+                "source_ref": "武波等《离散数学》第1章 1.6，书内第27–28页"
+            },
+            "content": "固定变元及次序，每个变元以肯定或否定形式恰出现一次的合取式只在一行取真。按(P,Q)排列，行01对应¬P∧Q。"
+        },
+        {
+            "id": "MingTiLuoJi.ZhuXi",
+            "name": "主析取范式",
+            "type": "content",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "1.6",
+                "source_ref": "武波等《离散数学》第1章 1.6，书内第28–30页"
+            },
+            "content": "取所有真值为真的行，把对应极小项析取。也可对缺少变元X的合取项补入∧(X∨¬X)再展开。固定变元后，项集唯一。"
+        },
+        {
+            "id": "MingTiLuoJi.DaXiang",
+            "name": "极大项",
+            "type": "content",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "1.6",
+                "source_ref": "武波等《离散数学》第1章 1.6，书内第30–31页"
+            },
+            "content": "每个变元恰出现一次的析取式只在一行取假。按(P,Q)排列，行01对应P∨¬Q，与同一行的极小项互为否定。"
+        },
+        {
+            "id": "MingTiLuoJi.ZhuHe",
+            "name": "主合取范式",
+            "type": "content",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "1.6",
+                "source_ref": "武波等《离散数学》第1章 1.6，书内第31–32页"
+            },
+            "content": "取所有真值为假的行，把对应极大项合取。对缺少变元X的析取项可补入∨(X∧¬X)再按分配律展开。"
+        },
+        {
+            "id": "MingTiLuoJi.HuHuan",
+            "name": "两种主范式的互换与应用",
+            "type": "content",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "1.6",
+                "source_ref": "武波等《离散数学》第1章 1.6，书内第32–34页"
+            },
+            "content": "主析取的真行编号和主合取的假行编号互补。例如P→Q的真行是00、01、11，唯一假行是10，故主合取为¬P∨Q。比较真行集合可判等价，检查包含关系可判蕴含。"
+        },
+        {
+            "id": "MingTiLuoJi.S1_7",
+            "name": "1.7 命题逻辑的推理理论",
+            "type": "teleport",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "1.7",
+                "source_ref": "武波等《离散数学》第1章 1.7，书内第35–40页"
+            }
+        },
+        {
+            "id": "MingTiLuoJi.TuiLi",
+            "name": "有效推理",
+            "type": "content",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "1.7",
+                "source_ref": "武波等《离散数学》第1章 1.7，书内第35页"
+            },
+            "content": "从H₁至Hₙ推出C有效，当且仅当前提的合取逻辑蕴含C。要否定有效性，只需找出前提全真而结论假的一行。"
+        },
+        {
+            "id": "MingTiLuoJi.ZhiJie",
+            "name": "直接证明与P、T规则",
+            "type": "content",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "1.7",
+                "source_ref": "武波等《离散数学》第1章 1.7，书内第35–36页"
+            },
+            "content": "P规则允许引入前提。T规则允许写出由已有公式逻辑推出的公式。逐行注明依据，直到获得结论。"
+        },
+        {
+            "id": "MingTiLuoJi.PingFan",
+            "name": "无义证明与平凡证明",
+            "type": "content",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "1.7",
+                "source_ref": "武波等《离散数学》第1章 1.7，书内第35页"
+            },
+            "content": "对A→B，证明A恒假即可作无义证明，证明B恒真即可作平凡证明。两者都排除了前真后假的情形。"
+        },
+        {
+            "id": "MingTiLuoJi.YiZhi",
+            "name": "前提的一致性",
+            "type": "content",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "1.7",
+                "source_ref": "武波等《离散数学》第1章 1.7，书内第36页"
+            },
+            "content": "一组公式能在同一赋值下同时为真就相容。若能推出R和¬R，则前提不相容。"
+        },
+        {
+            "id": "MingTiLuoJi.GuiMiu",
+            "name": "归谬法",
+            "type": "content",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "1.7",
+                "source_ref": "武波等《离散数学》第1章 1.7，书内第36–37页"
+            },
+            "content": "为证C，把¬C加入原前提。如果推出矛盾，就没有满足原前提且使C为假的赋值。"
+        },
+        {
+            "id": "MingTiLuoJi.CP",
+            "name": "条件证明法（CP规则）",
+            "type": "content",
+            "metadata": {
+                "chapter": "命题逻辑",
+                "section": "1.7",
+                "source_ref": "武波等《离散数学》第1章 1.7，书内第37–39页"
+            },
+            "content": "为证R→C，暂设R，在原前提和R下推出C，再解除假设R，得到R→C。解除后不能把R当作无条件结论。"
+        },
+        {
+            "id": "WeiCiLuoJi.WeiCiLuoJi",
+            "name": "谓词逻辑",
+            "type": "teleport",
+            "metadata": {
+                "chapter": "谓词逻辑",
+                "section": "谓词逻辑",
+                "source_ref": "武波等《离散数学》第2章 谓词逻辑，书内第41–61页"
+            }
+        },
+        {
+            "id": "WeiCiLuoJi.S2_1",
+            "name": "2.1 谓词和量词",
+            "type": "teleport",
+            "metadata": {
+                "chapter": "谓词逻辑",
+                "section": "2.1",
+                "source_ref": "武波等《离散数学》第2章 2.1，书内第41–45页"
+            }
+        },
+        {
+            "id": "WeiCiLuoJi.GeTi",
+            "name": "个体、常元、变元与论域",
+            "type": "content",
+            "metadata": {
+                "chapter": "谓词逻辑",
+                "section": "2.1",
+                "source_ref": "武波等《离散数学》第2章 2.1，书内第41–42页"
+            },
+            "content": "命题逻辑把简单命题看作整体。谓词逻辑把对象和性质分开。个体常元指特定对象，个体变元在指定的非空论域内取值。"
+        },
+        {
+            "id": "WeiCiLuoJi.WeiCi",
+            "name": "谓词与命题函数",
+            "type": "content",
+            "metadata": {
+                "chapter": "谓词逻辑",
+                "section": "2.1",
+                "source_ref": "武波等《离散数学》第2章 2.1，书内第42–43页"
+            },
+            "content": "一元谓词P(x)刻画性质，二元谓词R(x,y)刻画有序关系。n元谓词解释为从个体组合到真值的函数。指定解释并给各参数取值后可判断真假。"
+        },
+        {
+            "id": "WeiCiLuoJi.QuanCheng",
+            "name": "全称量词",
+            "type": "content",
+            "metadata": {
+                "chapter": "谓词逻辑",
+                "section": "2.1",
+                "source_ref": "武波等《离散数学》第2章 2.1，书内第43页"
+            },
+            "content": "∀x P(x)要求论域中每个对象都满足P。一个反例就能推翻它。"
+        },
+        {
+            "id": "WeiCiLuoJi.CunZai",
+            "name": "存在量词",
+            "type": "content",
+            "metadata": {
+                "chapter": "谓词逻辑",
+                "section": "2.1",
+                "source_ref": "武波等《离散数学》第2章 2.1，书内第43页"
+            },
+            "content": "∃x P(x)表示至少一个对象满足P。找到一个见证就足够，无法据此断言对象唯一。"
+        },
+        {
+            "id": "WeiCiLuoJi.XianDing",
+            "name": "限定论域与自然语言符号化",
+            "type": "content",
+            "metadata": {
+                "chapter": "谓词逻辑",
+                "section": "2.1",
+                "source_ref": "武波等《离散数学》第2章 2.1，书内第43–45页"
+            },
+            "content": "“所有学生都选课”写成∀x(S(x)→C(x))。“有学生选课”写成∃x(S(x)∧C(x))。存在式若误用条件，非学生也可能使条件为真。"
+        },
+        {
+            "id": "WeiCiLuoJi.YouXian",
+            "name": "有限论域上的量词展开",
+            "type": "content",
+            "metadata": {
+                "chapter": "谓词逻辑",
+                "section": "2.1",
+                "source_ref": "武波等《离散数学》第2章 2.1，书内第43–46页"
+            },
+            "content": "论域为{a,b}时，∀x P(x)等价于P(a)∧P(b)，∃x P(x)等价于P(a)∨P(b)。扩大有限论域时依次补入各对象对应的项。"
+        },
+        {
+            "id": "WeiCiLuoJi.S2_2",
+            "name": "2.2 谓词公式",
+            "type": "teleport",
+            "metadata": {
+                "chapter": "谓词逻辑",
+                "section": "2.2",
+                "source_ref": "武波等《离散数学》第2章 2.2，书内第46–49页"
+            }
+        },
+        {
+            "id": "WeiCiLuoJi.HeShi",
+            "name": "原子公式与谓词合式公式",
+            "type": "content",
+            "metadata": {
+                "chapter": "谓词逻辑",
+                "section": "2.2",
+                "source_ref": "武波等《离散数学》第2章 2.2，书内第46–47页"
+            },
+            "content": "谓词按元数配齐参数形成原子公式。命题可作为零元情形。合式公式经联结词组合或加量词后仍为合式公式。"
+        },
+        {
+            "id": "WeiCiLuoJi.XiaYu",
+            "name": "子公式与量词辖域",
+            "type": "content",
+            "metadata": {
+                "chapter": "谓词逻辑",
+                "section": "2.2",
+                "source_ref": "武波等《离散数学》第2章 2.2，书内第47页"
+            },
+            "content": "量词直接作用的子公式称为其辖域。在(∀x P(x))∨Q(x)中，全称量词只管辖P(x)。"
+        },
+        {
+            "id": "WeiCiLuoJi.ZiYou",
+            "name": "自由出现、约束出现与闭式",
+            "type": "content",
+            "metadata": {
+                "chapter": "谓词逻辑",
+                "section": "2.2",
+                "source_ref": "武波等《离散数学》第2章 2.2，书内第47–48页"
+            },
+            "content": "判断变元要逐次看它的出现位置。在(∀x P(x))∨Q(x)中，前一个x受约束，后一个x自由。没有自由出现的公式称为闭式。"
+        },
+        {
+            "id": "WeiCiLuoJi.HuanMing",
+            "name": "约束变元换名",
+            "type": "content",
+            "metadata": {
+                "chapter": "谓词逻辑",
+                "section": "2.2",
+                "source_ref": "武波等《离散数学》第2章 2.2，书内第48页"
+            },
+            "content": "可将量词中的变元和它约束的各处出现同时改为新名，保持约束关系。例如∀x R(x,y)可改成∀z R(z,y)，不能改成∀y R(y,y)。"
+        },
+        {
+            "id": "WeiCiLuoJi.ZiDai",
+            "name": "自由变元代入与变量捕获",
+            "type": "content",
+            "metadata": {
+                "chapter": "谓词逻辑",
+                "section": "2.2",
+                "source_ref": "武波等《离散数学》第2章 2.2，书内第48页"
+            },
+            "content": "只代换目标变元的自由出现。若把∀y R(x,y)中的x换为y，应先把原量词换名为∀z，再得到∀z R(y,z)，以免新引入的y受约束。"
+        },
+        {
+            "id": "WeiCiLuoJi.S2_3",
+            "name": "2.3 谓词演算的永真公式",
+            "type": "teleport",
+            "metadata": {
+                "chapter": "谓词逻辑",
+                "section": "2.3",
+                "source_ref": "武波等《离散数学》第2章 2.3，书内第49–55页"
+            }
+        },
+        {
+            "id": "WeiCiLuoJi.JieShi",
+            "name": "谓词公式的解释与赋值",
+            "type": "content",
+            "metadata": {
+                "chapter": "谓词逻辑",
+                "section": "2.3",
+                "source_ref": "武波等《离散数学》第2章 2.3，书内第49–50页"
+            },
+            "content": "选定论域，解释常元和谓词，再给自由变元指定对象。闭式无须自由变元赋值，但真值仍可能依赖论域和谓词解释。"
+        },
+        {
+            "id": "WeiCiLuoJi.YongZhen",
+            "name": "特定论域与一般永真性",
+            "type": "content",
+            "metadata": {
+                "chapter": "谓词逻辑",
+                "section": "2.3",
+                "source_ref": "武波等《离散数学》第2章 2.3，书内第49–50页"
+            },
+            "content": "固定论域上对所有解释和赋值都真，只能说明在该域永真。一般永真要求覆盖所有允许的论域。处处假为永假，至少有一种解释和赋值使之真即可满足。"
+        },
+        {
+            "id": "WeiCiLuoJi.WeiDeng",
+            "name": "谓词公式的等价与蕴含",
+            "type": "content",
+            "metadata": {
+                "chapter": "谓词逻辑",
+                "section": "2.3",
+                "source_ref": "武波等《离散数学》第2章 2.3，书内第50–51页"
+            },
+            "content": "对每一种共同解释和赋值，真值一致即等价，前真必然后真即蕴含。命题重言式中的变元统一代入谓词公式，仍得到永真式。"
+        },
+        {
+            "id": "WeiCiLuoJi.LiangFou",
+            "name": "量词否定律",
+            "type": "content",
+            "metadata": {
+                "chapter": "谓词逻辑",
+                "section": "2.3",
+                "source_ref": "武波等《离散数学》第2章 2.3，书内第51页"
+            },
+            "content": "¬∀x P(x)≡∃x ¬P(x)，¬∃x P(x)≡∀x ¬P(x)。“并非人人通过”只要求存在未通过者。"
+        },
+        {
+            "id": "WeiCiLuoJi.KuoZhang",
+            "name": "量词辖域扩张与收缩",
+            "type": "content",
+            "metadata": {
+                "chapter": "谓词逻辑",
+                "section": "2.3",
+                "source_ref": "武波等《离散数学》第2章 2.3，书内第51页"
+            },
+            "content": "若x不在B中自由出现，则(∀x A(x))∨B≡∀x(A(x)∨B)。量词从条件式前件移出时要变换种类，如(∀x A(x))→B≡∃x(A(x)→B)。"
+        },
+        {
+            "id": "WeiCiLuoJi.FenPei",
+            "name": "量词分配律及其限制",
+            "type": "content",
+            "metadata": {
+                "chapter": "谓词逻辑",
+                "section": "2.3",
+                "source_ref": "武波等《离散数学》第2章 2.3，书内第51–52页"
+            },
+            "content": "∀x(P(x)∧Q(x))等价于(∀x P(x))∧(∀x Q(x))。∃对∨同样分配。∃对∧一般不能这样拆分，因为两个存在式可能由不同对象满足。"
+        },
+        {
+            "id": "WeiCiLuoJi.DuoChong",
+            "name": "多重量词与次序",
+            "type": "content",
+            "metadata": {
+                "chapter": "谓词逻辑",
+                "section": "2.3",
+                "source_ref": "武波等《离散数学》第2章 2.3，书内第52–53页"
+            },
+            "content": "相邻同类量词可交换。∃y∀x R(x,y)蕴含∀x∃y R(x,y)，反向一般不成立。在整数域取R(x,y)为y>x，每个x都有更大的y，却没有统一的最大见证。"
+        },
+        {
+            "id": "WeiCiLuoJi.QianShu",
+            "name": "前束范式",
+            "type": "content",
+            "metadata": {
+                "chapter": "谓词逻辑",
+                "section": "2.3",
+                "source_ref": "武波等《离散数学》第2章 2.3，书内第54–55页"
+            },
+            "content": "先消去条件和双条件，把否定向内推，再换名避免捕获，按辖域规则把量词移至公式最前，余下部分不含量词。例如¬∀x(P(x)→∃y R(x,y))等价于∃x∀y(P(x)∧¬R(x,y))。"
+        },
+        {
+            "id": "WeiCiLuoJi.S2_4",
+            "name": "2.4 谓词逻辑的推理理论",
+            "type": "teleport",
+            "metadata": {
+                "chapter": "谓词逻辑",
+                "section": "2.4",
+                "source_ref": "武波等《离散数学》第2章 2.4，书内第55–61页"
+            }
+        },
+        {
+            "id": "WeiCiLuoJi.WeiTui",
+            "name": "谓词推理的有效性",
+            "type": "content",
+            "metadata": {
+                "chapter": "谓词逻辑",
+                "section": "2.4",
+                "source_ref": "武波等《离散数学》第2章 2.4，书内第55页"
+            },
+            "content": "在所有使前提同时为真的解释和赋值下，结论也真，推理才有效。可沿用命题逻辑的P、T、CP规则和归谬法，另需遵守量词规则。"
+        },
+        {
+            "id": "WeiCiLuoJi.ES",
+            "name": "存在指定（ES）",
+            "type": "content",
+            "metadata": {
+                "chapter": "谓词逻辑",
+                "section": "2.4",
+                "source_ref": "武波等《离散数学》第2章 2.4，书内第55–56页"
+            },
+            "content": "从∃x P(x)引入新的临时见证a，假设P(a)继续推导。a不能预先指定为某个已知对象，最终推出的结论不得依赖这个临时名字。"
+        },
+        {
+            "id": "WeiCiLuoJi.US",
+            "name": "全称指定（US）",
+            "type": "content",
+            "metadata": {
+                "chapter": "谓词逻辑",
+                "section": "2.4",
+                "source_ref": "武波等《离散数学》第2章 2.4，书内第56页"
+            },
+            "content": "从∀x P(x)可推出P(t)，其中t须能安全代入x，不得使自由变元被捕获。全称命题也适用于刚引入的存在见证。"
+        },
+        {
+            "id": "WeiCiLuoJi.EG",
+            "name": "存在推广（EG）",
+            "type": "content",
+            "metadata": {
+                "chapter": "谓词逻辑",
+                "section": "2.4",
+                "source_ref": "武波等《离散数学》第2章 2.4，书内第56页"
+            },
+            "content": "从P(a)推出∃x P(x)。例如由A(a)∧B(a)可得∃x(A(x)∧B(x))，两种性质由同一对象满足。"
+        },
+        {
+            "id": "WeiCiLuoJi.UG",
+            "name": "全称推广（UG）",
+            "type": "content",
+            "metadata": {
+                "chapter": "谓词逻辑",
+                "section": "2.4",
+                "source_ref": "武波等《离散数学》第2章 2.4，书内第56–57页"
+            },
+            "content": "若推出P(x)的过程中x代表任意对象，且x不在所依赖的未解除假设中自由出现，才可推广为∀x P(x)。存在指定产生的特殊见证不具备任意性。"
+        },
+        {
+            "id": "WeiCiLuoJi.LianYong",
+            "name": "指定与推广的顺序",
+            "type": "content",
+            "metadata": {
+                "chapter": "谓词逻辑",
+                "section": "2.4",
+                "source_ref": "武波等《离散数学》第2章 2.4，书内第57–59页"
+            },
+            "content": "已知∃x P(x)与∀x(P(x)→Q(x))。先用ES引入a，再用US得到P(a)→Q(a)，推出Q(a)，最后用EG得到∃x Q(x)。两个独立的存在前提不能擅自共用见证。"
+        },
+        {
+            "id": "WeiCiLuoJi.ZhengMing",
+            "name": "形式证明与错误推理辨析",
+            "type": "content",
+            "metadata": {
+                "chapter": "谓词逻辑",
+                "section": "2.4",
+                "source_ref": "武波等《离散数学》第2章 2.4，书内第57–61页"
+            },
+            "content": "先统一论域并符号化前提和结论，再按结论结构选择直接证明、条件证明或归谬。逐行检查量词限制。若怀疑推理无效，可构造前提全真而结论假的解释。"
+        }
+    ],
+    "traces": [
+        {
+            "source": "course.LiSanShuXue",
+            "target": "ShuLiLuoJi.ShuLiLuoJi",
+            "relation": "contains"
+        },
+        {
+            "source": "ShuLiLuoJi.ShuLiLuoJi",
+            "target": "MingTiLuoJi.MingTiLuoJi",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.MingTiLuoJi",
+            "target": "MingTiLuoJi.S1_1",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.S1_1",
+            "target": "MingTiLuoJi.MingTi",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.S1_1",
+            "target": "MingTiLuoJi.FuHe",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.MingTi",
+            "target": "MingTiLuoJi.FuHe",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.S1_1",
+            "target": "MingTiLuoJi.Fei",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.FuHe",
+            "target": "MingTiLuoJi.Fei",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.S1_1",
+            "target": "MingTiLuoJi.HeQu",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.FuHe",
+            "target": "MingTiLuoJi.HeQu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.S1_1",
+            "target": "MingTiLuoJi.XiQu",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.FuHe",
+            "target": "MingTiLuoJi.XiQu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.S1_1",
+            "target": "MingTiLuoJi.TiaoJian",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.FuHe",
+            "target": "MingTiLuoJi.TiaoJian",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.S1_1",
+            "target": "MingTiLuoJi.NiFou",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.TiaoJian",
+            "target": "MingTiLuoJi.NiFou",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.Fei",
+            "target": "MingTiLuoJi.NiFou",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.S1_1",
+            "target": "MingTiLuoJi.Shuang",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.TiaoJian",
+            "target": "MingTiLuoJi.Shuang",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.HeQu",
+            "target": "MingTiLuoJi.Shuang",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.MingTiLuoJi",
+            "target": "MingTiLuoJi.S1_2",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.S1_2",
+            "target": "MingTiLuoJi.BianYuan",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.MingTi",
+            "target": "MingTiLuoJi.BianYuan",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.S1_2",
+            "target": "MingTiLuoJi.GongShi",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.BianYuan",
+            "target": "MingTiLuoJi.GongShi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.Fei",
+            "target": "MingTiLuoJi.GongShi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.HeQu",
+            "target": "MingTiLuoJi.GongShi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.XiQu",
+            "target": "MingTiLuoJi.GongShi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.Shuang",
+            "target": "MingTiLuoJi.GongShi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.S1_2",
+            "target": "MingTiLuoJi.FuHao",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.GongShi",
+            "target": "MingTiLuoJi.FuHao",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.S1_2",
+            "target": "MingTiLuoJi.ZhenZhi",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.GongShi",
+            "target": "MingTiLuoJi.ZhenZhi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.S1_2",
+            "target": "MingTiLuoJi.FenLei",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.ZhenZhi",
+            "target": "MingTiLuoJi.FenLei",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.MingTiLuoJi",
+            "target": "MingTiLuoJi.S1_3",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.S1_3",
+            "target": "MingTiLuoJi.DengJia",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.FenLei",
+            "target": "MingTiLuoJi.DengJia",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.S1_3",
+            "target": "MingTiLuoJi.DingLv",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.DengJia",
+            "target": "MingTiLuoJi.DingLv",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.S1_3",
+            "target": "MingTiLuoJi.DeMoGen",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.DengJia",
+            "target": "MingTiLuoJi.DeMoGen",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.S1_3",
+            "target": "MingTiLuoJi.XiaoQu",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.DengJia",
+            "target": "MingTiLuoJi.XiaoQu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.NiFou",
+            "target": "MingTiLuoJi.XiaoQu",
+            "relation": "related"
+        },
+        {
+            "source": "MingTiLuoJi.S1_3",
+            "target": "MingTiLuoJi.DaiRu",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.FenLei",
+            "target": "MingTiLuoJi.DaiRu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.S1_3",
+            "target": "MingTiLuoJi.TiHuan",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.DengJia",
+            "target": "MingTiLuoJi.TiHuan",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.DaiRu",
+            "target": "MingTiLuoJi.TiHuan",
+            "relation": "related"
+        },
+        {
+            "source": "MingTiLuoJi.S1_3",
+            "target": "MingTiLuoJi.YunHan",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.FenLei",
+            "target": "MingTiLuoJi.YunHan",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.TiaoJian",
+            "target": "MingTiLuoJi.YunHan",
+            "relation": "related"
+        },
+        {
+            "source": "MingTiLuoJi.S1_3",
+            "target": "MingTiLuoJi.HuTui",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.YunHan",
+            "target": "MingTiLuoJi.HuTui",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.DengJia",
+            "target": "MingTiLuoJi.HuTui",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.S1_3",
+            "target": "MingTiLuoJi.GuiZe",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.YunHan",
+            "target": "MingTiLuoJi.GuiZe",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.MingTiLuoJi",
+            "target": "MingTiLuoJi.S1_4",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.S1_4",
+            "target": "MingTiLuoJi.ZhenHan",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.ZhenZhi",
+            "target": "MingTiLuoJi.ZhenHan",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.S1_4",
+            "target": "MingTiLuoJi.WanBei",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.ZhenHan",
+            "target": "MingTiLuoJi.WanBei",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.XiaoQu",
+            "target": "MingTiLuoJi.WanBei",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.DeMoGen",
+            "target": "MingTiLuoJi.WanBei",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.S1_4",
+            "target": "MingTiLuoJi.JiXiao",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.WanBei",
+            "target": "MingTiLuoJi.JiXiao",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.MingTiLuoJi",
+            "target": "MingTiLuoJi.S1_5",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.S1_5",
+            "target": "MingTiLuoJi.DuiOu",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.XiaoQu",
+            "target": "MingTiLuoJi.DuiOu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.S1_5",
+            "target": "MingTiLuoJi.YuanLi",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.DuiOu",
+            "target": "MingTiLuoJi.YuanLi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.DeMoGen",
+            "target": "MingTiLuoJi.YuanLi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.MingTiLuoJi",
+            "target": "MingTiLuoJi.S1_6",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.S1_6",
+            "target": "MingTiLuoJi.ZiMian",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.GongShi",
+            "target": "MingTiLuoJi.ZiMian",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.S1_6",
+            "target": "MingTiLuoJi.FanShi",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.ZiMian",
+            "target": "MingTiLuoJi.FanShi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.DingLv",
+            "target": "MingTiLuoJi.FanShi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.DeMoGen",
+            "target": "MingTiLuoJi.FanShi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.XiaoQu",
+            "target": "MingTiLuoJi.FanShi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.TiHuan",
+            "target": "MingTiLuoJi.FanShi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.S1_6",
+            "target": "MingTiLuoJi.XiaoXiang",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.ZiMian",
+            "target": "MingTiLuoJi.XiaoXiang",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.ZhenZhi",
+            "target": "MingTiLuoJi.XiaoXiang",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.S1_6",
+            "target": "MingTiLuoJi.ZhuXi",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.XiaoXiang",
+            "target": "MingTiLuoJi.ZhuXi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.FanShi",
+            "target": "MingTiLuoJi.ZhuXi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.S1_6",
+            "target": "MingTiLuoJi.DaXiang",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.ZiMian",
+            "target": "MingTiLuoJi.DaXiang",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.ZhenZhi",
+            "target": "MingTiLuoJi.DaXiang",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.XiaoXiang",
+            "target": "MingTiLuoJi.DaXiang",
+            "relation": "related"
+        },
+        {
+            "source": "MingTiLuoJi.S1_6",
+            "target": "MingTiLuoJi.ZhuHe",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.DaXiang",
+            "target": "MingTiLuoJi.ZhuHe",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.FanShi",
+            "target": "MingTiLuoJi.ZhuHe",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.S1_6",
+            "target": "MingTiLuoJi.HuHuan",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.ZhuXi",
+            "target": "MingTiLuoJi.HuHuan",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.ZhuHe",
+            "target": "MingTiLuoJi.HuHuan",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.MingTiLuoJi",
+            "target": "MingTiLuoJi.S1_7",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.S1_7",
+            "target": "MingTiLuoJi.TuiLi",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.YunHan",
+            "target": "MingTiLuoJi.TuiLi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.FuHao",
+            "target": "MingTiLuoJi.TuiLi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.HuHuan",
+            "target": "MingTiLuoJi.TuiLi",
+            "relation": "related"
+        },
+        {
+            "source": "MingTiLuoJi.S1_7",
+            "target": "MingTiLuoJi.ZhiJie",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.TuiLi",
+            "target": "MingTiLuoJi.ZhiJie",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.GuiZe",
+            "target": "MingTiLuoJi.ZhiJie",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.S1_7",
+            "target": "MingTiLuoJi.PingFan",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.TuiLi",
+            "target": "MingTiLuoJi.PingFan",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.S1_7",
+            "target": "MingTiLuoJi.YiZhi",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.FenLei",
+            "target": "MingTiLuoJi.YiZhi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.S1_7",
+            "target": "MingTiLuoJi.GuiMiu",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.YiZhi",
+            "target": "MingTiLuoJi.GuiMiu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.ZhiJie",
+            "target": "MingTiLuoJi.GuiMiu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.S1_7",
+            "target": "MingTiLuoJi.CP",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.ZhiJie",
+            "target": "MingTiLuoJi.CP",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.ShuLiLuoJi",
+            "target": "WeiCiLuoJi.WeiCiLuoJi",
+            "relation": "contains"
+        },
+        {
+            "source": "WeiCiLuoJi.WeiCiLuoJi",
+            "target": "WeiCiLuoJi.S2_1",
+            "relation": "contains"
+        },
+        {
+            "source": "WeiCiLuoJi.S2_1",
+            "target": "WeiCiLuoJi.GeTi",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.MingTi",
+            "target": "WeiCiLuoJi.GeTi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "WeiCiLuoJi.S2_1",
+            "target": "WeiCiLuoJi.WeiCi",
+            "relation": "contains"
+        },
+        {
+            "source": "WeiCiLuoJi.GeTi",
+            "target": "WeiCiLuoJi.WeiCi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "WeiCiLuoJi.S2_1",
+            "target": "WeiCiLuoJi.QuanCheng",
+            "relation": "contains"
+        },
+        {
+            "source": "WeiCiLuoJi.WeiCi",
+            "target": "WeiCiLuoJi.QuanCheng",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "WeiCiLuoJi.S2_1",
+            "target": "WeiCiLuoJi.CunZai",
+            "relation": "contains"
+        },
+        {
+            "source": "WeiCiLuoJi.WeiCi",
+            "target": "WeiCiLuoJi.CunZai",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "WeiCiLuoJi.S2_1",
+            "target": "WeiCiLuoJi.XianDing",
+            "relation": "contains"
+        },
+        {
+            "source": "WeiCiLuoJi.QuanCheng",
+            "target": "WeiCiLuoJi.XianDing",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "WeiCiLuoJi.CunZai",
+            "target": "WeiCiLuoJi.XianDing",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.FuHao",
+            "target": "WeiCiLuoJi.XianDing",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "WeiCiLuoJi.S2_1",
+            "target": "WeiCiLuoJi.YouXian",
+            "relation": "contains"
+        },
+        {
+            "source": "WeiCiLuoJi.QuanCheng",
+            "target": "WeiCiLuoJi.YouXian",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "WeiCiLuoJi.CunZai",
+            "target": "WeiCiLuoJi.YouXian",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.HeQu",
+            "target": "WeiCiLuoJi.YouXian",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.XiQu",
+            "target": "WeiCiLuoJi.YouXian",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "WeiCiLuoJi.WeiCiLuoJi",
+            "target": "WeiCiLuoJi.S2_2",
+            "relation": "contains"
+        },
+        {
+            "source": "WeiCiLuoJi.S2_2",
+            "target": "WeiCiLuoJi.HeShi",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.GongShi",
+            "target": "WeiCiLuoJi.HeShi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "WeiCiLuoJi.QuanCheng",
+            "target": "WeiCiLuoJi.HeShi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "WeiCiLuoJi.CunZai",
+            "target": "WeiCiLuoJi.HeShi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "WeiCiLuoJi.S2_2",
+            "target": "WeiCiLuoJi.XiaYu",
+            "relation": "contains"
+        },
+        {
+            "source": "WeiCiLuoJi.HeShi",
+            "target": "WeiCiLuoJi.XiaYu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "WeiCiLuoJi.S2_2",
+            "target": "WeiCiLuoJi.ZiYou",
+            "relation": "contains"
+        },
+        {
+            "source": "WeiCiLuoJi.XiaYu",
+            "target": "WeiCiLuoJi.ZiYou",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "WeiCiLuoJi.S2_2",
+            "target": "WeiCiLuoJi.HuanMing",
+            "relation": "contains"
+        },
+        {
+            "source": "WeiCiLuoJi.ZiYou",
+            "target": "WeiCiLuoJi.HuanMing",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "WeiCiLuoJi.S2_2",
+            "target": "WeiCiLuoJi.ZiDai",
+            "relation": "contains"
+        },
+        {
+            "source": "WeiCiLuoJi.ZiYou",
+            "target": "WeiCiLuoJi.ZiDai",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.DaiRu",
+            "target": "WeiCiLuoJi.ZiDai",
+            "relation": "related"
+        },
+        {
+            "source": "WeiCiLuoJi.WeiCiLuoJi",
+            "target": "WeiCiLuoJi.S2_3",
+            "relation": "contains"
+        },
+        {
+            "source": "WeiCiLuoJi.S2_3",
+            "target": "WeiCiLuoJi.JieShi",
+            "relation": "contains"
+        },
+        {
+            "source": "WeiCiLuoJi.ZiYou",
+            "target": "WeiCiLuoJi.JieShi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.ZhenZhi",
+            "target": "WeiCiLuoJi.JieShi",
+            "relation": "related"
+        },
+        {
+            "source": "WeiCiLuoJi.S2_3",
+            "target": "WeiCiLuoJi.YongZhen",
+            "relation": "contains"
+        },
+        {
+            "source": "WeiCiLuoJi.JieShi",
+            "target": "WeiCiLuoJi.YongZhen",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.FenLei",
+            "target": "WeiCiLuoJi.YongZhen",
+            "relation": "related"
+        },
+        {
+            "source": "WeiCiLuoJi.S2_3",
+            "target": "WeiCiLuoJi.WeiDeng",
+            "relation": "contains"
+        },
+        {
+            "source": "WeiCiLuoJi.YongZhen",
+            "target": "WeiCiLuoJi.WeiDeng",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.DengJia",
+            "target": "WeiCiLuoJi.WeiDeng",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.YunHan",
+            "target": "WeiCiLuoJi.WeiDeng",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "WeiCiLuoJi.S2_3",
+            "target": "WeiCiLuoJi.LiangFou",
+            "relation": "contains"
+        },
+        {
+            "source": "WeiCiLuoJi.WeiDeng",
+            "target": "WeiCiLuoJi.LiangFou",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.DeMoGen",
+            "target": "WeiCiLuoJi.LiangFou",
+            "relation": "related"
+        },
+        {
+            "source": "WeiCiLuoJi.YouXian",
+            "target": "WeiCiLuoJi.LiangFou",
+            "relation": "related"
+        },
+        {
+            "source": "WeiCiLuoJi.S2_3",
+            "target": "WeiCiLuoJi.KuoZhang",
+            "relation": "contains"
+        },
+        {
+            "source": "WeiCiLuoJi.WeiDeng",
+            "target": "WeiCiLuoJi.KuoZhang",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "WeiCiLuoJi.ZiYou",
+            "target": "WeiCiLuoJi.KuoZhang",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "WeiCiLuoJi.S2_3",
+            "target": "WeiCiLuoJi.FenPei",
+            "relation": "contains"
+        },
+        {
+            "source": "WeiCiLuoJi.WeiDeng",
+            "target": "WeiCiLuoJi.FenPei",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "WeiCiLuoJi.S2_3",
+            "target": "WeiCiLuoJi.DuoChong",
+            "relation": "contains"
+        },
+        {
+            "source": "WeiCiLuoJi.WeiDeng",
+            "target": "WeiCiLuoJi.DuoChong",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "WeiCiLuoJi.S2_3",
+            "target": "WeiCiLuoJi.QianShu",
+            "relation": "contains"
+        },
+        {
+            "source": "MingTiLuoJi.XiaoQu",
+            "target": "WeiCiLuoJi.QianShu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "WeiCiLuoJi.HuanMing",
+            "target": "WeiCiLuoJi.QianShu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "WeiCiLuoJi.LiangFou",
+            "target": "WeiCiLuoJi.QianShu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "WeiCiLuoJi.KuoZhang",
+            "target": "WeiCiLuoJi.QianShu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.FanShi",
+            "target": "WeiCiLuoJi.QianShu",
+            "relation": "related"
+        },
+        {
+            "source": "WeiCiLuoJi.WeiCiLuoJi",
+            "target": "WeiCiLuoJi.S2_4",
+            "relation": "contains"
+        },
+        {
+            "source": "WeiCiLuoJi.S2_4",
+            "target": "WeiCiLuoJi.WeiTui",
+            "relation": "contains"
+        },
+        {
+            "source": "WeiCiLuoJi.WeiDeng",
+            "target": "WeiCiLuoJi.WeiTui",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.TuiLi",
+            "target": "WeiCiLuoJi.WeiTui",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.ZhiJie",
+            "target": "WeiCiLuoJi.WeiTui",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "WeiCiLuoJi.S2_4",
+            "target": "WeiCiLuoJi.ES",
+            "relation": "contains"
+        },
+        {
+            "source": "WeiCiLuoJi.WeiTui",
+            "target": "WeiCiLuoJi.ES",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "WeiCiLuoJi.S2_4",
+            "target": "WeiCiLuoJi.US",
+            "relation": "contains"
+        },
+        {
+            "source": "WeiCiLuoJi.WeiTui",
+            "target": "WeiCiLuoJi.US",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "WeiCiLuoJi.ZiDai",
+            "target": "WeiCiLuoJi.US",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "WeiCiLuoJi.S2_4",
+            "target": "WeiCiLuoJi.EG",
+            "relation": "contains"
+        },
+        {
+            "source": "WeiCiLuoJi.WeiTui",
+            "target": "WeiCiLuoJi.EG",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "WeiCiLuoJi.S2_4",
+            "target": "WeiCiLuoJi.UG",
+            "relation": "contains"
+        },
+        {
+            "source": "WeiCiLuoJi.WeiTui",
+            "target": "WeiCiLuoJi.UG",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "WeiCiLuoJi.ZiYou",
+            "target": "WeiCiLuoJi.UG",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "WeiCiLuoJi.S2_4",
+            "target": "WeiCiLuoJi.LianYong",
+            "relation": "contains"
+        },
+        {
+            "source": "WeiCiLuoJi.ES",
+            "target": "WeiCiLuoJi.LianYong",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "WeiCiLuoJi.US",
+            "target": "WeiCiLuoJi.LianYong",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "WeiCiLuoJi.EG",
+            "target": "WeiCiLuoJi.LianYong",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.GuiZe",
+            "target": "WeiCiLuoJi.LianYong",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "WeiCiLuoJi.S2_4",
+            "target": "WeiCiLuoJi.ZhengMing",
+            "relation": "contains"
+        },
+        {
+            "source": "WeiCiLuoJi.XianDing",
+            "target": "WeiCiLuoJi.ZhengMing",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "WeiCiLuoJi.LianYong",
+            "target": "WeiCiLuoJi.ZhengMing",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "WeiCiLuoJi.UG",
+            "target": "WeiCiLuoJi.ZhengMing",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.CP",
+            "target": "WeiCiLuoJi.ZhengMing",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "MingTiLuoJi.GuiMiu",
+            "target": "WeiCiLuoJi.ZhengMing",
+            "relation": "prerequisite"
+        }
+    ]
+}
