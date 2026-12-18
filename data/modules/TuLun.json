@@ -20,6 +20,11 @@
     ],
     "traces": [
         {
+            "source": "course.LiSanShuXue",
+            "target": "TuLun.TuLun",
+            "relation": "contains"
+        },
+        {
             "source": "TuLun.TuLun",
             "target": "TuLun.Shu",
             "relation": "contains"

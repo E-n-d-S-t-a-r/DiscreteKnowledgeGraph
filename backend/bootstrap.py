@@ -13,7 +13,8 @@ BASE_DIR = Path(__file__).resolve().parents[1]
 def create_service():
 
     source = os.getenv(
-        "KG_SOURCE"
+        "KG_SOURCE",
+        "json"
     )
 
     if source == "json":
