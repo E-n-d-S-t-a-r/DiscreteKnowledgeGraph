@@ -58,7 +58,7 @@ git config --get user.name
 git config --get user.email
 ```
 
-邮箱建议使用 GitHub 已验证邮箱或 GitHub Settings → Emails 提供的 noreply 邮箱。`--global` 会影响本机其他仓库；若只想设置本项目，在克隆后进入仓库，改用 `--local`。提交身份仅用于标记提交作者，不等于远程登录认证。
+邮箱建议使用 GitHub 已验证邮箱或 GitHub Settings → Emails 提供的 noreply 邮箱。`--global` 会影响本机其他仓库；若只想设置本项目，在克隆后进入仓库，改用 `--local`。提交身份仅用于标记提交作者，不等于远程登录认证。`git` 配置的邮箱和 `github` 绑定的邮箱只有一样时，才可联动二者。
 
 ### 1.4 克隆项目并检查远程地址
 
@@ -67,8 +67,8 @@ git config --get user.email
 在准备存放项目的父目录中执行：
 
 ```bash
-git clone https://github.com/OWNER/REPOSITORY.git
-cd REPOSITORY
+git clone https://github.com/E-n-d-S-t-a-r/DiscreteKnowledgeGraph.git
+cd DiscreteKnowledgeGraph
 ```
 
 也可在 VS Code 中使用 `Git: Clone`，或在 PyCharm 中使用 `Get from VCS` / `Clone Repository`。不要用 Download ZIP 代替克隆，不要在克隆后的目录中再次执行 `git init`。
@@ -545,7 +545,7 @@ git commit -m "writing-down-update-log"
 git push -u origin knowledge/tulun-tree
 ```
 
-如果本次还修改了其他文件，确认内容后也需要将它们加入暂存区。已设置上游的分支后续可直接 `git push`。
+如果本次还修改了其他文件，确认内容后也需要将它们加入暂存区。已设置上游的分支后续可直接 `git push`。`git add .` 命令可以一次性将所有修改过的文件加入暂存区。`git diff` 命令可以跳过。
 
 ### 6.3 Pull Request（PR）与审核
 
