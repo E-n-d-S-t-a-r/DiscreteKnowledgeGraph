@@ -5,7 +5,277 @@
         {
             "id": "JiHeLun.JiHeLun",
             "type": "teleport",
-            "name": "集合论"
+            "name": "第三章 集合与关系"
+        },
+        {
+            "id": "JiHeLun.JiChu",
+            "type": "teleport",
+            "name": "基础补充　集合与关系运算"
+        },
+        {
+            "id": "JiHeLun.JiHeYuMiJi",
+            "type": "content",
+            "name": "集合与幂集",
+            "content_file": "content/JiHeLun/JiHeYuMiJi.md",
+            "metadata": {
+                "chapter": "第三章 集合与关系",
+                "source_ref": "第三章复习笔记「前置基础」整理补充，衔接第12讲第1页回顾"
+            }
+        },
+        {
+            "id": "JiHeLun.JiHeYunSuan",
+            "type": "content",
+            "name": "集合运算",
+            "content_file": "content/JiHeLun/JiHeYunSuan.md",
+            "metadata": {
+                "chapter": "第三章 集合与关系",
+                "source_ref": "第三章复习笔记「前置基础」整理补充，衔接第12讲第1页回顾"
+            }
+        },
+        {
+            "id": "JiHeLun.YouXuDuiYuZhiJi",
+            "type": "content",
+            "name": "有序对与直积",
+            "content_file": "content/JiHeLun/YouXuDuiYuZhiJi.md",
+            "metadata": {
+                "chapter": "第三章 集合与关系",
+                "source_ref": "第三章复习笔记「前置基础」整理补充，衔接第12讲第1页回顾"
+            }
+        },
+        {
+            "id": "JiHeLun.GuanXiBiaoShi",
+            "type": "content",
+            "name": "关系及其表示",
+            "content_file": "content/JiHeLun/GuanXiBiaoShi.md",
+            "metadata": {
+                "chapter": "第三章 集合与关系",
+                "source_ref": "第三章复习笔记「前置基础」整理补充，衔接第12讲第1页回顾"
+            }
+        },
+        {
+            "id": "JiHeLun.ErYuanGuanXi",
+            "type": "teleport",
+            "name": "3.7　二元关系及其特性"
+        },
+        {
+            "id": "JiHeLun.NiFuHeYuMi",
+            "type": "content",
+            "name": "逆、复合与幂",
+            "content_file": "content/JiHeLun/NiFuHeYuMi.md",
+            "metadata": {
+                "chapter": "第三章 集合与关系",
+                "source_ref": "第12讲 3.7 第2–9页"
+            }
+        },
+        {
+            "id": "JiHeLun.ZiFanYuFanZiFan",
+            "type": "content",
+            "name": "自反与反自反",
+            "content_file": "content/JiHeLun/ZiFanYuFanZiFan.md",
+            "metadata": {
+                "chapter": "第三章 集合与关系",
+                "source_ref": "第12讲 3.7 第10–13页"
+            }
+        },
+        {
+            "id": "JiHeLun.DuiChengYuFanDuiCheng",
+            "type": "content",
+            "name": "对称与反对称",
+            "content_file": "content/JiHeLun/DuiChengYuFanDuiCheng.md",
+            "metadata": {
+                "chapter": "第三章 集合与关系",
+                "source_ref": "第12讲 3.7 第14–18页"
+            }
+        },
+        {
+            "id": "JiHeLun.ChuanDiXing",
+            "type": "content",
+            "name": "传递性",
+            "content_file": "content/JiHeLun/ChuanDiXing.md",
+            "metadata": {
+                "chapter": "第三章 集合与关系",
+                "source_ref": "第12讲 3.7 第19–20页"
+            }
+        },
+        {
+            "id": "JiHeLun.GuanXiBiBao",
+            "type": "teleport",
+            "name": "3.8　关系的闭包"
+        },
+        {
+            "id": "JiHeLun.BiBaoYuZuiXiaoXing",
+            "type": "content",
+            "name": "闭包与最小性",
+            "content_file": "content/JiHeLun/BiBaoYuZuiXiaoXing.md",
+            "metadata": {
+                "chapter": "第三章 集合与关系",
+                "source_ref": "第13讲 3.8 第2–3页"
+            }
+        },
+        {
+            "id": "JiHeLun.ZiFanYuDuiChengBiBao",
+            "type": "content",
+            "name": "自反与对称闭包",
+            "content_file": "content/JiHeLun/ZiFanYuDuiChengBiBao.md",
+            "metadata": {
+                "chapter": "第三章 集合与关系",
+                "source_ref": "第13讲 3.8 第4–5页"
+            }
+        },
+        {
+            "id": "JiHeLun.ChuanDiBiBao",
+            "type": "content",
+            "name": "传递闭包",
+            "content_file": "content/JiHeLun/ChuanDiBiBao.md",
+            "metadata": {
+                "chapter": "第三章 集合与关系",
+                "source_ref": "第13讲 3.8 第6–9页"
+            }
+        },
+        {
+            "id": "JiHeLun.WoErXiaErSuanFa",
+            "type": "content",
+            "name": "Warshall 算法",
+            "content_file": "content/JiHeLun/WoErXiaErSuanFa.md",
+            "metadata": {
+                "chapter": "第三章 集合与关系",
+                "source_ref": "第13讲 3.8 第11页"
+            }
+        },
+        {
+            "id": "JiHeLun.DengJiaYuHuaFen",
+            "type": "teleport",
+            "name": "3.9　等价关系与划分"
+        },
+        {
+            "id": "JiHeLun.JiHeHuaFen",
+            "type": "content",
+            "name": "集合的划分",
+            "content_file": "content/JiHeLun/JiHeHuaFen.md",
+            "metadata": {
+                "chapter": "第三章 集合与关系",
+                "source_ref": "第14讲 3.9 第2–4页"
+            }
+        },
+        {
+            "id": "JiHeLun.DengJiaGuanXi",
+            "type": "content",
+            "name": "等价关系",
+            "content_file": "content/JiHeLun/DengJiaGuanXi.md",
+            "metadata": {
+                "chapter": "第三章 集合与关系",
+                "source_ref": "第14讲 3.9 第5–6页"
+            }
+        },
+        {
+            "id": "JiHeLun.DengJiaLeiYuShangJi",
+            "type": "content",
+            "name": "等价类与商集",
+            "content_file": "content/JiHeLun/DengJiaLeiYuShangJi.md",
+            "metadata": {
+                "chapter": "第三章 集合与关系",
+                "source_ref": "第14讲 3.9 第8–18页"
+            }
+        },
+        {
+            "id": "JiHeLun.DengJiaBiBao",
+            "type": "content",
+            "name": "等价闭包",
+            "content_file": "content/JiHeLun/DengJiaBiBao.md",
+            "metadata": {
+                "chapter": "第三章 集合与关系",
+                "source_ref": "第14讲 3.9 第7页"
+            }
+        },
+        {
+            "id": "JiHeLun.CiXuGuanXi",
+            "type": "teleport",
+            "name": "3.10　次序关系与表示"
+        },
+        {
+            "id": "JiHeLun.PianXuYuKeBiXing",
+            "type": "content",
+            "name": "偏序与可比性",
+            "content_file": "content/JiHeLun/PianXuYuKeBiXing.md",
+            "metadata": {
+                "chapter": "第三章 集合与关系",
+                "source_ref": "第15讲 3.10 第3页"
+            }
+        },
+        {
+            "id": "JiHeLun.FuGaiYuHaSiTu",
+            "type": "content",
+            "name": "覆盖与哈斯图",
+            "content_file": "content/JiHeLun/FuGaiYuHaSiTu.md",
+            "metadata": {
+                "chapter": "第三章 集合与关系",
+                "source_ref": "第15讲 3.10 第4–6页"
+            }
+        },
+        {
+            "id": "JiHeLun.LianYuFanLian",
+            "type": "content",
+            "name": "链与反链",
+            "content_file": "content/JiHeLun/LianYuFanLian.md",
+            "metadata": {
+                "chapter": "第三章 集合与关系",
+                "source_ref": "第15讲 3.10 第15–17页"
+            }
+        },
+        {
+            "id": "JiHeLun.NiXu",
+            "type": "content",
+            "name": "拟序",
+            "content_file": "content/JiHeLun/NiXu.md",
+            "metadata": {
+                "chapter": "第三章 集合与关系",
+                "source_ref": "第15讲 3.10 第18页"
+            }
+        },
+        {
+            "id": "JiHeLun.TeShuYuanSuYuXu",
+            "type": "teleport",
+            "name": "3.10　特殊元素与序的类型"
+        },
+        {
+            "id": "JiHeLun.ZuiDaYuanYuJiDaYuan",
+            "type": "content",
+            "name": "最大元与极大元",
+            "content_file": "content/JiHeLun/ZuiDaYuanYuJiDaYuan.md",
+            "metadata": {
+                "chapter": "第三章 集合与关系",
+                "source_ref": "第15讲 3.10 第7–10页"
+            }
+        },
+        {
+            "id": "JiHeLun.ShangXiaJieYuQueJie",
+            "type": "content",
+            "name": "上下界与确界",
+            "content_file": "content/JiHeLun/ShangXiaJieYuQueJie.md",
+            "metadata": {
+                "chapter": "第三章 集合与关系",
+                "source_ref": "第15讲 3.10 第11–14页"
+            }
+        },
+        {
+            "id": "JiHeLun.XianXu",
+            "type": "content",
+            "name": "线序",
+            "content_file": "content/JiHeLun/XianXu.md",
+            "metadata": {
+                "chapter": "第三章 集合与关系",
+                "source_ref": "第15讲 3.10 第19页"
+            }
+        },
+        {
+            "id": "JiHeLun.LiangXu",
+            "type": "content",
+            "name": "良序",
+            "content_file": "content/JiHeLun/LiangXu.md",
+            "metadata": {
+                "chapter": "第三章 集合与关系",
+                "source_ref": "第15讲 3.10 第20–21页"
+            }
         }
     ],
     "traces": [
@@ -13,6 +283,351 @@
             "source": "course.LiSanShuXue",
             "target": "JiHeLun.JiHeLun",
             "relation": "contains"
+        },
+        {
+            "source": "JiHeLun.JiHeLun",
+            "target": "JiHeLun.JiChu",
+            "relation": "contains"
+        },
+        {
+            "source": "JiHeLun.JiChu",
+            "target": "JiHeLun.JiHeYuMiJi",
+            "relation": "contains"
+        },
+        {
+            "source": "JiHeLun.JiChu",
+            "target": "JiHeLun.JiHeYunSuan",
+            "relation": "contains"
+        },
+        {
+            "source": "JiHeLun.JiChu",
+            "target": "JiHeLun.YouXuDuiYuZhiJi",
+            "relation": "contains"
+        },
+        {
+            "source": "JiHeLun.JiChu",
+            "target": "JiHeLun.GuanXiBiaoShi",
+            "relation": "contains"
+        },
+        {
+            "source": "JiHeLun.JiHeLun",
+            "target": "JiHeLun.ErYuanGuanXi",
+            "relation": "contains"
+        },
+        {
+            "source": "JiHeLun.ErYuanGuanXi",
+            "target": "JiHeLun.NiFuHeYuMi",
+            "relation": "contains"
+        },
+        {
+            "source": "JiHeLun.ErYuanGuanXi",
+            "target": "JiHeLun.ZiFanYuFanZiFan",
+            "relation": "contains"
+        },
+        {
+            "source": "JiHeLun.ErYuanGuanXi",
+            "target": "JiHeLun.DuiChengYuFanDuiCheng",
+            "relation": "contains"
+        },
+        {
+            "source": "JiHeLun.ErYuanGuanXi",
+            "target": "JiHeLun.ChuanDiXing",
+            "relation": "contains"
+        },
+        {
+            "source": "JiHeLun.JiHeLun",
+            "target": "JiHeLun.GuanXiBiBao",
+            "relation": "contains"
+        },
+        {
+            "source": "JiHeLun.GuanXiBiBao",
+            "target": "JiHeLun.BiBaoYuZuiXiaoXing",
+            "relation": "contains"
+        },
+        {
+            "source": "JiHeLun.GuanXiBiBao",
+            "target": "JiHeLun.ZiFanYuDuiChengBiBao",
+            "relation": "contains"
+        },
+        {
+            "source": "JiHeLun.GuanXiBiBao",
+            "target": "JiHeLun.ChuanDiBiBao",
+            "relation": "contains"
+        },
+        {
+            "source": "JiHeLun.GuanXiBiBao",
+            "target": "JiHeLun.WoErXiaErSuanFa",
+            "relation": "contains"
+        },
+        {
+            "source": "JiHeLun.JiHeLun",
+            "target": "JiHeLun.DengJiaYuHuaFen",
+            "relation": "contains"
+        },
+        {
+            "source": "JiHeLun.DengJiaYuHuaFen",
+            "target": "JiHeLun.JiHeHuaFen",
+            "relation": "contains"
+        },
+        {
+            "source": "JiHeLun.DengJiaYuHuaFen",
+            "target": "JiHeLun.DengJiaGuanXi",
+            "relation": "contains"
+        },
+        {
+            "source": "JiHeLun.DengJiaYuHuaFen",
+            "target": "JiHeLun.DengJiaLeiYuShangJi",
+            "relation": "contains"
+        },
+        {
+            "source": "JiHeLun.DengJiaYuHuaFen",
+            "target": "JiHeLun.DengJiaBiBao",
+            "relation": "contains"
+        },
+        {
+            "source": "JiHeLun.JiHeLun",
+            "target": "JiHeLun.CiXuGuanXi",
+            "relation": "contains"
+        },
+        {
+            "source": "JiHeLun.CiXuGuanXi",
+            "target": "JiHeLun.PianXuYuKeBiXing",
+            "relation": "contains"
+        },
+        {
+            "source": "JiHeLun.CiXuGuanXi",
+            "target": "JiHeLun.FuGaiYuHaSiTu",
+            "relation": "contains"
+        },
+        {
+            "source": "JiHeLun.CiXuGuanXi",
+            "target": "JiHeLun.LianYuFanLian",
+            "relation": "contains"
+        },
+        {
+            "source": "JiHeLun.CiXuGuanXi",
+            "target": "JiHeLun.NiXu",
+            "relation": "contains"
+        },
+        {
+            "source": "JiHeLun.JiHeLun",
+            "target": "JiHeLun.TeShuYuanSuYuXu",
+            "relation": "contains"
+        },
+        {
+            "source": "JiHeLun.TeShuYuanSuYuXu",
+            "target": "JiHeLun.ZuiDaYuanYuJiDaYuan",
+            "relation": "contains"
+        },
+        {
+            "source": "JiHeLun.TeShuYuanSuYuXu",
+            "target": "JiHeLun.ShangXiaJieYuQueJie",
+            "relation": "contains"
+        },
+        {
+            "source": "JiHeLun.TeShuYuanSuYuXu",
+            "target": "JiHeLun.XianXu",
+            "relation": "contains"
+        },
+        {
+            "source": "JiHeLun.TeShuYuanSuYuXu",
+            "target": "JiHeLun.LiangXu",
+            "relation": "contains"
+        },
+        {
+            "source": "JiHeLun.JiHeYuMiJi",
+            "target": "JiHeLun.JiHeYunSuan",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.JiHeYuMiJi",
+            "target": "JiHeLun.YouXuDuiYuZhiJi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.YouXuDuiYuZhiJi",
+            "target": "JiHeLun.GuanXiBiaoShi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.GuanXiBiaoShi",
+            "target": "JiHeLun.NiFuHeYuMi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.GuanXiBiaoShi",
+            "target": "JiHeLun.ZiFanYuFanZiFan",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.GuanXiBiaoShi",
+            "target": "JiHeLun.DuiChengYuFanDuiCheng",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.NiFuHeYuMi",
+            "target": "JiHeLun.ChuanDiXing",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.JiHeYunSuan",
+            "target": "JiHeLun.BiBaoYuZuiXiaoXing",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.GuanXiBiaoShi",
+            "target": "JiHeLun.BiBaoYuZuiXiaoXing",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.ZiFanYuFanZiFan",
+            "target": "JiHeLun.ZiFanYuDuiChengBiBao",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.DuiChengYuFanDuiCheng",
+            "target": "JiHeLun.ZiFanYuDuiChengBiBao",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.BiBaoYuZuiXiaoXing",
+            "target": "JiHeLun.ZiFanYuDuiChengBiBao",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.ChuanDiXing",
+            "target": "JiHeLun.ChuanDiBiBao",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.BiBaoYuZuiXiaoXing",
+            "target": "JiHeLun.ChuanDiBiBao",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.GuanXiBiaoShi",
+            "target": "JiHeLun.WoErXiaErSuanFa",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.ChuanDiBiBao",
+            "target": "JiHeLun.WoErXiaErSuanFa",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.JiHeYunSuan",
+            "target": "JiHeLun.JiHeHuaFen",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.ZiFanYuFanZiFan",
+            "target": "JiHeLun.DengJiaGuanXi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.DuiChengYuFanDuiCheng",
+            "target": "JiHeLun.DengJiaGuanXi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.ChuanDiXing",
+            "target": "JiHeLun.DengJiaGuanXi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.JiHeHuaFen",
+            "target": "JiHeLun.DengJiaLeiYuShangJi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.DengJiaGuanXi",
+            "target": "JiHeLun.DengJiaLeiYuShangJi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.ZiFanYuDuiChengBiBao",
+            "target": "JiHeLun.DengJiaBiBao",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.ChuanDiBiBao",
+            "target": "JiHeLun.DengJiaBiBao",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.DengJiaGuanXi",
+            "target": "JiHeLun.DengJiaBiBao",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.ZiFanYuFanZiFan",
+            "target": "JiHeLun.PianXuYuKeBiXing",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.DuiChengYuFanDuiCheng",
+            "target": "JiHeLun.PianXuYuKeBiXing",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.ChuanDiXing",
+            "target": "JiHeLun.PianXuYuKeBiXing",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.PianXuYuKeBiXing",
+            "target": "JiHeLun.FuGaiYuHaSiTu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.PianXuYuKeBiXing",
+            "target": "JiHeLun.LianYuFanLian",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.ZiFanYuFanZiFan",
+            "target": "JiHeLun.NiXu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.ChuanDiXing",
+            "target": "JiHeLun.NiXu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.PianXuYuKeBiXing",
+            "target": "JiHeLun.NiXu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.PianXuYuKeBiXing",
+            "target": "JiHeLun.ZuiDaYuanYuJiDaYuan",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.PianXuYuKeBiXing",
+            "target": "JiHeLun.ShangXiaJieYuQueJie",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.PianXuYuKeBiXing",
+            "target": "JiHeLun.XianXu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.LianYuFanLian",
+            "target": "JiHeLun.XianXu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.ZuiDaYuanYuJiDaYuan",
+            "target": "JiHeLun.LiangXu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.XianXu",
+            "target": "JiHeLun.LiangXu",
+            "relation": "prerequisite"
         }
     ]
 }
