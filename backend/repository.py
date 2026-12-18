@@ -7,7 +7,7 @@ from neo4j_store import get_config
 from .validator import validate_graph
 
 
-SCHEMA_VERSION = "0.2"
+SCHEMA_VERSION = "0.3"
 
 
 def encode_properties(item):

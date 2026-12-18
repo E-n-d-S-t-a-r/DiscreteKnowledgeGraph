@@ -7,8 +7,8 @@ from engine import (
     get_outgoing_traces,
     get_incoming_traces
 )
-from visualize import draw_graph
-from graph_algorithms import (
+from experiments.visualize import draw_graph
+from experiments.graph_algorithms import (
     relation_subgraph,
     bfs_order,
     dfs_order,

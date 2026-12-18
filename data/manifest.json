@@ -1,8 +1,10 @@
 {
-    "schema_version": "0.2",
+    "schema_version": "0.3",
     "modules": [
         "modules/root.json",
         "modules/TuLun.json",
-        "modules/ShuLiLuoJi.json"
+        "modules/HanShu.json",
+        "modules/JiHeLun.json",
+        "modules/LuoJiLun.json"
     ]
 }

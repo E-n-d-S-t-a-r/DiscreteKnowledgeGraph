@@ -1,4 +1,5 @@
 import networkx as nx
+import re
 
 
 ANCHOR_TYPES = {
@@ -11,6 +12,10 @@ RELATION_TYPES = {
     "prerequisite",
     "related",
 }
+
+ID_PATTERN = re.compile(
+    r"[A-z][A-z0-9_]*(\.[A-z][A-z0-9_]*)+"
+)
 
 
 class GraphValidationError(Exception):
@@ -27,9 +32,9 @@ def validate_graph(data):
             "图谱根对象必须是JSON对象"
         )
 
-    if data.get("schema_version") != "0.2":
+    if data.get("schema_version") != "0.3":
         raise GraphValidationError(
-            "只支持schema_version=0.2"
+            "只支持schema_version=0.3"
         )
 
     anchors = data.get("anchors")
@@ -61,6 +66,11 @@ def validate_graph(data):
         if not isinstance(anchor_id, str):
             raise GraphValidationError(
                 f"第{index}个锚点的id必须是字符串"
+            )
+
+        if not ID_PATTERN.fullmatch(anchor_id):
+            raise GraphValidationError(
+                f"非法锚点编号：{anchor_id}"
             )
 
         if not anchor_id.strip():
@@ -115,10 +125,17 @@ def validate_graph(data):
             )
 
         anchor_ids.add(anchor_id)
+        
+        anchor_types = {
+            anchor["id"]: anchor["type"]
+            for anchor in anchors
+        }
 
     trace_keys = set()
     prerequisite_graph = nx.DiGraph()
     prerequisite_graph.add_nodes_from(anchor_ids)
+    contains_graph = nx.DiGraph()
+    contains_graph.add_nodes_from(anchor_ids)
 
     for index, trace in enumerate(traces):
 
@@ -146,6 +163,31 @@ def validate_graph(data):
                 f"未知关系类型：{relation}"
             )
 
+        if source == target:
+            raise GraphValidationError(
+                f"不允许自环：{source}"
+            )
+
+        if relation == "contains":
+            if anchor_types[source] != "teleport":
+                raise GraphValidationError(
+                    f"包含关系的起点必须是传送锚点："
+                    f"{source}"
+                )
+            contains_graph.add_edge(
+                source,
+                target
+            )
+
+        # if relation == "prerequisite":
+        #     if (
+        #         anchor_types[source] != "content"
+        #         or anchor_types[target] != "content"
+        #     ):
+        #         raise GraphValidationError(
+        #             "前置关系必须连接两个内容锚点"
+        #         )
+
         trace_key = (
             source,
             relation,
@@ -170,6 +212,13 @@ def validate_graph(data):
     ):
         raise GraphValidationError(
             "prerequisite关系存在有向环"
+        )
+
+    if not nx.is_directed_acyclic_graph(
+        contains_graph
+    ):
+        raise GraphValidationError(
+            "contains关系存在有向环"
         )
 
     return True

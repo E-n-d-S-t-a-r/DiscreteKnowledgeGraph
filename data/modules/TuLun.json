@@ -1,5 +1,5 @@
 {
-    "schema_version": "0.2",
+    "schema_version": "0.3",
     "module_id": "TuLun",
     "anchors": [
         {
@@ -8,33 +8,13 @@
             "name": "图论"
         },
         {
-            "id": "TuLun.LianTongTu",
-            "type": "content",
-            "name": "连通图",
-            "content": "任意两个顶点之间均存在路径的无向图称为连通图。",
-            "metadata": {
-                "chapter": "图论",
-                "source_ref": "教材待补充"
-            }
-        },
-        {
             "id": "TuLun.Shu",
             "type": "content",
             "name": "树",
-            "content": "无向连通且无环的图称为树。",
+            "content_file": "content/TuLun/Shu.md",
             "metadata": {
                 "chapter": "图论",
-                "source_ref": "教材待补充"
-            }
-        },
-        {
-            "id": "TuLun.ShengChengShu",
-            "type": "content",
-            "name": "生成树",
-            "content": "连通图的一个包含全部顶点的树形子图。",
-            "metadata": {
-                "chapter": "图论",
-                "source_ref": "教材待补充"
+                "source_ref": "教材章节及页码待核实"
             }
         }
     ],
@@ -46,28 +26,8 @@
         },
         {
             "source": "TuLun.TuLun",
-            "target": "TuLun.LianTongTu",
-            "relation": "contains"
-        },
-        {
-            "source": "TuLun.TuLun",
             "target": "TuLun.Shu",
             "relation": "contains"
-        },
-        {
-            "source": "TuLun.TuLun",
-            "target": "TuLun.ShengChengShu",
-            "relation": "contains"
-        },
-        {
-            "source": "TuLun.LianTongTu",
-            "target": "TuLun.Shu",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "TuLun.Shu",
-            "target": "TuLun.ShengChengShu",
-            "relation": "prerequisite"
         }
     ]
 }

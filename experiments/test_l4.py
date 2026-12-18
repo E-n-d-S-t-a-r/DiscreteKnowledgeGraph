@@ -2,7 +2,7 @@ from pathlib import Path
 
 from engine import load_graph
 from engine import build_graph
-from graph_algorithms import (
+from experiments.graph_algorithms import (
     relation_subgraph,
     bfs_order,
     dfs_order,
