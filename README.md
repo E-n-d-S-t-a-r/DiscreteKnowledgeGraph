@@ -2,7 +2,9 @@
 
 离散数学课程知识图谱项目 · 小组协作与开发指南
 
-本项目使用 JSON 定义锚点和传送迹，Markdown/LaTeX 编写知识正文，NetworkX 进行图论分析，Neo4j 持久化存储，Streamlit + Plotly 提供交互式 Web UI。前端直接调用 Python 后端服务，不再使用 FastAPI 或独立 HTTP 后端。
+本项目使用 JSON 定义锚点和传送迹，Markdown/LaTeX 编写知识正文，NetworkX 进行图论分析，Neo4j 可选用于持久化存储。新版展示层使用 HTML、CSS、JavaScript 和 SVG，由 Python 同一进程提供本地页面和只读查询。原 Streamlit + Plotly 版本保留用于对照。
+
+**快速预览**　在项目根目录激活 Python 虚拟环境后，执行 `python -m pip install networkx==3.7` 和 `python -m frontend`，打开 [本地图谱](http://127.0.0.1:8501/)。JSON 模式只需要 NetworkX。完整环境和数据库模式见下文。
 
 > 新成员请依次完成：注册/登录 GitHub → 接受邀请 → 克隆仓库 → 配置虚拟环境 → 检查知识数据 → 启动 Web UI → 创建任务分支。已有账号或已安装的软件可以跳过对应步骤。
 
@@ -430,7 +432,18 @@ python -m scripts.check_data
 
 人工审核还应检查：数学定义和定理是否正确；来源是否可追溯；是否存在遗漏的分类入口、不可达知识点、错误方向的传送迹；是否存在重复知识、分类矛盾或不合理的前置依赖；是否符合两种锚点及三种传送迹的约束。结构检查通过不代表数学内容正确，也不代表检查脚本已经实现了上述所有规则。
 
-## 4. 启动 Web UI（Streamlit）
+## 4. 启动 Web UI
+
+新版默认只监听本机 127.0.0.1。运行 `python -m frontend` 后在浏览器打开 [知识图谱](http://127.0.0.1:8501/)。如果端口已占用，运行 `python -m frontend --port 8510`，以终端显示的地址为准。按 Ctrl+C 停止。页面和公式渲染资源随仓库提供，无需联网或启动 Node.js。
+
+- 单击节点查看详情，拖动节点或画布，滚轮缩放。点击“适应画布”可查看整个图谱。节点位置保存在当前浏览器站点，全局、结构和各中心节点的局部视图分别记录。点击百分比仅重置平移和缩放，点击“一键排布”才会重新排列当前视图中的可见节点。点击左上角课程名回到课程入口。
+- 按 `/` 搜索名称、编号或正文。点击节点或选择搜索结果会自动放大对应区域，章节和小节会带上直接下属节点。点击详情中的“放大查看”可重新定位。列表视图显示节点和关系明细。收藏保存在当前浏览器的当前站点。
+- 单独筛选“前置”时，只显示当前范围内参与前置关系的节点，按先修顺序从左向右分层。手动位置与其他关系视图分开保存。
+- 路径探索按筛选条件查询有向最短路径。查询后自动显示整条路径。点击每站右侧的放大镜查看该站，点击“定位”回到整条路径。一键排布后自动显示当前范围，有路径时优先显示路径。知识点详情中的学习顺序按前置关系计算。
+- 点击顶部的“全局”打开图谱设置。知识结构图谱只显示课程、章节等导航节点，局部视图沿筛选后的入边和出边探索 1～3 跳。列表和统计跟随当前范围。路径探索临时使用全图。
+- 图谱设置可切换节点名称显示方式、关系文字及画布高度（自适应或 500～1000 像素）。
+- 在节点详情点击“管理”新增知识点，或在知识点详情修改、删除内容和设置前置知识。首次保存会在当前浏览器站点生成完整图谱草稿，后续查询使用该副本。点击“本地草稿”中的“恢复正式数据”可清除副本并重新加载源数据。操作不会写入教材文件或数据库。
+- 只需维护页面时修改 `frontend/web/`。如需更新 Markdown/KaTeX 离线包，进入 `frontend/renderer/` 运行 `npm ci` 和 `node build.mjs`，同步更新 `markdown.min.js` 和 `licenses.txt`。
 
 ### 4.1 JSON 开发模式（所有成员优先使用）
 
@@ -439,7 +452,7 @@ python -m scripts.check_data
 默认读取当前 `data` 快速启动 Web UI：
 
 ```powershell
-python -m streamlit run app.py
+python -m frontend
 ```
 
 Windows PowerShell：
@@ -447,7 +460,7 @@ Windows PowerShell：
 ```powershell
 $env:KG_SOURCE = "json"
 python -m scripts.check_data
-python -m streamlit run app.py
+python -m frontend
 ```
 
 macOS：
@@ -455,12 +468,12 @@ macOS：
 ```bash
 export KG_SOURCE=json
 python -m scripts.check_data
-python -m streamlit run app.py
+python -m frontend
 ```
 
-如果数据检查失败，请先修复错误，不要继续启动。正常情况下浏览器打开 `http://localhost:8501`（若端口被占用，以终端显示地址为准）。保持终端运行，结束时按 `Ctrl+C`。
+如果数据检查失败，请先修复错误。修改 JSON/Markdown 后，保存文件并刷新浏览器。
 
-修改 JSON/Markdown 后，保存文件并让 Streamlit 重新运行；如果页面仍显示旧内容，重启 Streamlit。不要启动 `uvicorn` 或访问 FastAPI 的 8000 端口。
+如需对照原版，安装完整的 `requirements.txt` 后运行 `python -m streamlit run app.py --server.port 8502`。
 
 ### 4.2 Neo4j 数据库模式（后端及正式演示）
 
@@ -491,14 +504,14 @@ Windows PowerShell：
 
 ```powershell
 $env:KG_SOURCE = "neo4j"
-python -m streamlit run app.py
+python -m frontend
 ```
 
 macOS：
 
 ```bash
 export KG_SOURCE=neo4j
-python -m streamlit run app.py
+python -m frontend
 ```
 
 数据库模式读取 Neo4j 快照。修改源文件后需要重新导入并重新运行页面，才会显示更新的数据。切回 JSON 模式时显式将 `KG_SOURCE` 改回 `json`。
@@ -615,7 +628,7 @@ git merge origin/main
 | `python -m pip install -r requirements.txt` | 安装项目依赖 |
 | `python -m pip check` | 检查依赖冲突 |
 | `python -m scripts.check_data` | 检查知识数据 |
-| `python -m streamlit run app.py` | 启动 UI（可先确认 KG_SOURCE） |
+| `python -m frontend` | 启动 UI（可先确认 KG_SOURCE） |
 | `python -m scripts.import_neo4j --replace-local` | 重建专用本地数据库（有删除风险） |
 
-项目采用 Streamlit 直接调用 Python 后端，不再要求运行 FastAPI、Uvicorn 或 HTTP 客户端。
+新版和原版均通过 `backend.bootstrap.create_service()` 使用同一套图谱服务。
