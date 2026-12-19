@@ -4,8 +4,540 @@
     "anchors": [
         {
             "id": "HanShu.HanShu",
+            "name": "函数与无限集合",
             "type": "teleport",
-            "name": "函数"
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "source_ref": "武波等《离散数学》第2版，第4章，第118–142页"
+            }
+        },
+        {
+            "id": "HanShu.JiBenHanShu",
+            "name": "4.1 函数",
+            "type": "teleport",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.1",
+                "elective": false,
+                "source_ref": "武波等《离散数学》第2版，第4.1节，第118–123页"
+            }
+        },
+        {
+            "id": "HanShu.HanShuDeDingYi",
+            "name": "函数的定义",
+            "type": "content",
+            "content_file": "content/HanShu/HanShuDeDingYi.md",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.1",
+                "source_ref": "武波等《离散数学》第2版，第4.1节，定义4.1.1，第118–119页"
+            }
+        },
+        {
+            "id": "HanShu.XiangYuZhiYu",
+            "name": "像、原像与值域",
+            "type": "content",
+            "content_file": "content/HanShu/XiangYuZhiYu.md",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.1",
+                "source_ref": "武波等《离散数学》第2版，第4.1节，定义4.1.2，第118页"
+            }
+        },
+        {
+            "id": "HanShu.LiangDingXing",
+            "name": "函数的良定性",
+            "type": "content",
+            "content_file": "content/HanShu/LiangDingXing.md",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.1",
+                "source_ref": "武波等《离散数学》第2版，第4.1节，例1–3，第119页"
+            }
+        },
+        {
+            "id": "HanShu.HanShuJi",
+            "name": "函数集与函数个数",
+            "type": "content",
+            "content_file": "content/HanShu/HanShuJi.md",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.1",
+                "source_ref": "武波等《离散数学》第2版，第4.1节，函数计数，第119页"
+            }
+        },
+        {
+            "id": "HanShu.HanShuXiangDeng",
+            "name": "函数相等",
+            "type": "content",
+            "content_file": "content/HanShu/HanShuXiangDeng.md",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.1",
+                "source_ref": "武波等《离散数学》第2版，第4.1节，定义4.1.3，第119页"
+            }
+        },
+        {
+            "id": "HanShu.DuoYuanHanShu",
+            "name": "多元函数",
+            "type": "content",
+            "content_file": "content/HanShu/DuoYuanHanShu.md",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.1",
+                "source_ref": "武波等《离散数学》第2版，第4.1节，定义4.1.4，第120页"
+            }
+        },
+        {
+            "id": "HanShu.DiGuiDingYi",
+            "name": "递归定义的函数",
+            "type": "content",
+            "content_file": "content/HanShu/DiGuiDingYi.md",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.1",
+                "source_ref": "武波等《离散数学》第2版，第4.1节，例5–6，第120页"
+            }
+        },
+        {
+            "id": "HanShu.QianTaoDiGui",
+            "name": "嵌套递归",
+            "type": "content",
+            "content_file": "content/HanShu/QianTaoDiGui.md",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.1",
+                "source_ref": "武波等《离散数学》第2版，第4.1节，例7–8，第120–121页"
+            }
+        },
+        {
+            "id": "HanShu.DiGuiLiangDingXing",
+            "name": "递归定义的良定性",
+            "type": "content",
+            "content_file": "content/HanShu/DiGuiLiangDingXing.md",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.1",
+                "source_ref": "武波等《离散数学》第2版，第4.1节，例9，第121–122页"
+            }
+        },
+        {
+            "id": "HanShu.TeShuYingShe",
+            "name": "4.2 特殊函数类",
+            "type": "teleport",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.2",
+                "elective": false,
+                "source_ref": "武波等《离散数学》第2版，第4.2节，第123–126页"
+            }
+        },
+        {
+            "id": "HanShu.TeShuHanShuLei",
+            "name": "单射、满射与双射",
+            "type": "content",
+            "content_file": "content/HanShu/TeShuHanShuLei.md",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.2",
+                "source_ref": "武波等《离散数学》第2版，第4.2节，定义4.2.1，第123–124页"
+            }
+        },
+        {
+            "id": "HanShu.YingShePanDing",
+            "name": "映射类型的证明",
+            "type": "content",
+            "content_file": "content/HanShu/YingShePanDing.md",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.2",
+                "source_ref": "武波等《离散数学》第2版，第4.2节，第4.2节例1，第123–124页"
+            }
+        },
+        {
+            "id": "HanShu.YouXianJiYingShe",
+            "name": "有限集的映射定理",
+            "type": "content",
+            "content_file": "content/HanShu/YouXianJiYingShe.md",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.2",
+                "source_ref": "武波等《离散数学》第2版，第4.2节，定理4.2.1–4.2.2，第124页"
+            }
+        },
+        {
+            "id": "HanShu.ChangHanShu",
+            "name": "常函数",
+            "type": "content",
+            "content_file": "content/HanShu/ChangHanShu.md",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.2",
+                "source_ref": "武波等《离散数学》第2版，第4.2节，定义4.2.2，第124页"
+            }
+        },
+        {
+            "id": "HanShu.HengDengHanShu",
+            "name": "恒等函数",
+            "type": "content",
+            "content_file": "content/HanShu/HengDengHanShu.md",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.2",
+                "source_ref": "武波等《离散数学》第2版，第4.2节，定义4.2.3，第124页"
+            }
+        },
+        {
+            "id": "HanShu.ZhiHuan",
+            "name": "置换",
+            "type": "content",
+            "content_file": "content/HanShu/ZhiHuan.md",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.2",
+                "source_ref": "武波等《离散数学》第2版，第4.2节，定义4.2.4与例2，第124–125页"
+            }
+        },
+        {
+            "id": "HanShu.GeChaoYuanLi",
+            "name": "4.3 鸽巢原理",
+            "type": "teleport",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.3",
+                "elective": true,
+                "source_ref": "武波等《离散数学》第2版，第4.3节，第126–128页"
+            }
+        },
+        {
+            "id": "HanShu.GeChaoYuanLiJiBenXing",
+            "name": "鸽巢原理的基本形式",
+            "type": "content",
+            "content_file": "content/HanShu/GeChaoYuanLiJiBenXing.md",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.3",
+                "source_ref": "武波等《离散数学》第2版，第4.3节，定理4.3.1，第126页"
+            }
+        },
+        {
+            "id": "HanShu.GuangYiGeChaoYuanLi",
+            "name": "广义鸽巢原理",
+            "type": "content",
+            "content_file": "content/HanShu/GuangYiGeChaoYuanLi.md",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.3",
+                "source_ref": "武波等《离散数学》第2版，第4.3节，定理4.3.2及推论，第127页"
+            }
+        },
+        {
+            "id": "HanShu.GouZaoGeChao",
+            "name": "鸽巢的构造",
+            "type": "content",
+            "content_file": "content/HanShu/GouZaoGeChao.md",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.3",
+                "source_ref": "武波等《离散数学》第2版，第4.3节，第4.3节例3–5，第126–128页"
+            }
+        },
+        {
+            "id": "HanShu.FuHeHanShuHeNiHanShu",
+            "name": "4.4 复合函数和逆函数",
+            "type": "teleport",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.4",
+                "elective": false,
+                "source_ref": "武波等《离散数学》第2版，第4.4节，第128–133页"
+            }
+        },
+        {
+            "id": "HanShu.FuHeHanShu",
+            "name": "复合函数",
+            "type": "content",
+            "content_file": "content/HanShu/FuHeHanShu.md",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.4",
+                "source_ref": "武波等《离散数学》第2版，第4.4节，定义4.4.1、定理4.4.1，第128–129页"
+            }
+        },
+        {
+            "id": "HanShu.HanShuDeMi",
+            "name": "复合结合律与函数的幂",
+            "type": "content",
+            "content_file": "content/HanShu/HanShuDeMi.md",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.4",
+                "source_ref": "武波等《离散数学》第2版，第4.4节，定理4.4.2，第129页"
+            }
+        },
+        {
+            "id": "HanShu.FuHeDeXingZhi",
+            "name": "复合保持映射类型",
+            "type": "content",
+            "content_file": "content/HanShu/FuHeDeXingZhi.md",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.4",
+                "source_ref": "武波等《离散数学》第2版，第4.4节，定理4.4.3，第129–130页"
+            }
+        },
+        {
+            "id": "HanShu.FuHeDeFanTui",
+            "name": "从复合反推因子",
+            "type": "content",
+            "content_file": "content/HanShu/FuHeDeFanTui.md",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.4",
+                "source_ref": "武波等《离散数学》第2版，第4.4节，定理4.4.4与例3，第130–131页"
+            }
+        },
+        {
+            "id": "HanShu.NiHanShu",
+            "name": "逆函数",
+            "type": "content",
+            "content_file": "content/HanShu/NiHanShu.md",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.4",
+                "source_ref": "武波等《离散数学》第2版，第4.4节，定义4.4.2、定理4.4.5，第131页"
+            }
+        },
+        {
+            "id": "HanShu.NiXiang",
+            "name": "集合的逆像",
+            "type": "content",
+            "content_file": "content/HanShu/NiXiang.md",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.4",
+                "source_ref": "武波等《离散数学》第2版，第4.4节，定义4.4.3，第131页"
+            }
+        },
+        {
+            "id": "HanShu.FuHeDeNi",
+            "name": "复合函数的逆",
+            "type": "content",
+            "content_file": "content/HanShu/FuHeDeNi.md",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.4",
+                "source_ref": "武波等《离散数学》第2版，第4.4节，定理4.4.5–4.4.6，第131页"
+            }
+        },
+        {
+            "id": "HanShu.KeShuYuBuKeShuJiHe",
+            "name": "4.5 可数与不可数集合",
+            "type": "teleport",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.5",
+                "elective": false,
+                "source_ref": "武波等《离散数学》第2版，第4.5节，第133–140页"
+            }
+        },
+        {
+            "id": "HanShu.JiShuYuDengShi",
+            "name": "基数与等势",
+            "type": "content",
+            "content_file": "content/HanShu/JiShuYuDengShi.md",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.5",
+                "source_ref": "武波等《离散数学》第2版，第4.5节，定义4.5.1–4.5.2，第133–134页"
+            }
+        },
+        {
+            "id": "HanShu.DengShiGuanXi",
+            "name": "等势是等价关系",
+            "type": "content",
+            "content_file": "content/HanShu/DengShiGuanXi.md",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.5",
+                "source_ref": "武波等《离散数学》第2版，第4.5节，定理4.5.1，第134页"
+            }
+        },
+        {
+            "id": "HanShu.YouXianYuWuXian",
+            "name": "有限集与无限集",
+            "type": "content",
+            "content_file": "content/HanShu/YouXianYuWuXian.md",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.5",
+                "source_ref": "武波等《离散数学》第2版，第4.5节，定义4.5.3、定理4.5.2–4.5.4，第134–135页"
+            }
+        },
+        {
+            "id": "HanShu.KeShuJi",
+            "name": "可数集与至多可数集",
+            "type": "content",
+            "content_file": "content/HanShu/KeShuJi.md",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.5",
+                "source_ref": "武波等《离散数学》第2版，第4.5节，定义4.5.4–4.5.5，第135页"
+            }
+        },
+        {
+            "id": "HanShu.MeiJu",
+            "name": "枚举与去重",
+            "type": "content",
+            "content_file": "content/HanShu/MeiJu.md",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.5",
+                "source_ref": "武波等《离散数学》第2版，第4.5节，定义4.5.6、定理4.5.5，第135–136页"
+            }
+        },
+        {
+            "id": "HanShu.ZiJiYuBingJi",
+            "name": "可数集的子集与并集",
+            "type": "content",
+            "content_file": "content/HanShu/ZiJiYuBingJi.md",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.5",
+                "source_ref": "武波等《离散数学》第2版，第4.5节，定理4.5.6–4.5.7，第136页"
+            }
+        },
+        {
+            "id": "HanShu.DuiJiaoXianMeiJu",
+            "name": "对角线枚举",
+            "type": "content",
+            "content_file": "content/HanShu/DuiJiaoXianMeiJu.md",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.5",
+                "source_ref": "武波等《离散数学》第2版，第4.5节，定理4.5.8，第136–137页"
+            }
+        },
+        {
+            "id": "HanShu.YouLiShuJi",
+            "name": "有理数集的可数性",
+            "type": "content",
+            "content_file": "content/HanShu/YouLiShuJi.md",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.5",
+                "source_ref": "武波等《离散数学》第2版，第4.5节，第4.5节例5，第137–138页"
+            }
+        },
+        {
+            "id": "HanShu.KeShuBing",
+            "name": "可数个可数集的并",
+            "type": "content",
+            "content_file": "content/HanShu/KeShuBing.md",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.5",
+                "source_ref": "武波等《离散数学》第2版，第4.5节，定理4.5.9，第138页"
+            }
+        },
+        {
+            "id": "HanShu.BuKeShuJi",
+            "name": "不可数集与对角线法",
+            "type": "content",
+            "content_file": "content/HanShu/BuKeShuJi.md",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.5",
+                "source_ref": "武波等《离散数学》第2版，第4.5节，定义4.5.7、定理4.5.10，第138页"
+            }
+        },
+        {
+            "id": "HanShu.LianXuTongDeShi",
+            "name": "连续统的势",
+            "type": "content",
+            "content_file": "content/HanShu/LianXuTongDeShi.md",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.5",
+                "source_ref": "武波等《离散数学》第2版，第4.5节，第4.5节例2、6–7，第133–134、138–139页"
+            }
+        },
+        {
+            "id": "HanShu.JiShuDeBiJiao",
+            "name": "4.6 基数的比较",
+            "type": "teleport",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.6",
+                "elective": true,
+                "source_ref": "武波等《离散数学》第2版，第4.6节，第140–142页"
+            }
+        },
+        {
+            "id": "HanShu.JiShuSanQiXing",
+            "name": "基数比较与三歧性",
+            "type": "content",
+            "content_file": "content/HanShu/JiShuSanQiXing.md",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.6",
+                "source_ref": "武波等《离散数学》第2版，第4.6节，定理4.6.1，第140页"
+            }
+        },
+        {
+            "id": "HanShu.ShuangXiangDanShe",
+            "name": "双向单射定理",
+            "type": "content",
+            "content_file": "content/HanShu/ShuangXiangDanShe.md",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.6",
+                "source_ref": "武波等《离散数学》第2版，第4.6节，定理4.6.2，第140页"
+            }
+        },
+        {
+            "id": "HanShu.ZuiXiaoWuXianJiShu",
+            "name": "最小无限基数",
+            "type": "content",
+            "content_file": "content/HanShu/ZuiXiaoWuXianJiShu.md",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.6",
+                "source_ref": "武波等《离散数学》第2版，第4.6节，定理4.6.4–4.6.5，第140–141页"
+            }
+        },
+        {
+            "id": "HanShu.JiShuDeCengCi",
+            "name": "基数层次与连续统假设",
+            "type": "content",
+            "content_file": "content/HanShu/JiShuDeCengCi.md",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.6",
+                "source_ref": "武波等《离散数学》第2版，第4.6节，定理4.6.3与连续统假设，第140–141页"
+            }
+        },
+        {
+            "id": "HanShu.KangTuoDingLi",
+            "name": "康托尔定理",
+            "type": "content",
+            "content_file": "content/HanShu/KangTuoDingLi.md",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.6",
+                "source_ref": "武波等《离散数学》第2版，第4.6节，定理4.6.6，第141页"
+            }
+        },
+        {
+            "id": "HanShu.ZiRanShuJiDeMiJi",
+            "name": "自然数集的幂集",
+            "type": "content",
+            "content_file": "content/HanShu/ZiRanShuJiDeMiJi.md",
+            "metadata": {
+                "chapter": "函数与无限集合",
+                "section": "4.6",
+                "source_ref": "武波等《离散数学》第2版，第4.6节，第4.6节例2，第141页"
+            }
         }
     ],
     "traces": [
@@ -13,6 +545,596 @@
             "source": "course.LiSanShuXue",
             "target": "HanShu.HanShu",
             "relation": "contains"
+        },
+        {
+            "source": "HanShu.HanShu",
+            "target": "HanShu.JiBenHanShu",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.JiBenHanShu",
+            "target": "HanShu.HanShuDeDingYi",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.JiBenHanShu",
+            "target": "HanShu.XiangYuZhiYu",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.HanShuDeDingYi",
+            "target": "HanShu.XiangYuZhiYu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.JiBenHanShu",
+            "target": "HanShu.LiangDingXing",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.HanShuDeDingYi",
+            "target": "HanShu.LiangDingXing",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.JiBenHanShu",
+            "target": "HanShu.HanShuJi",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.HanShuDeDingYi",
+            "target": "HanShu.HanShuJi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.JiBenHanShu",
+            "target": "HanShu.HanShuXiangDeng",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.HanShuDeDingYi",
+            "target": "HanShu.HanShuXiangDeng",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.JiBenHanShu",
+            "target": "HanShu.DuoYuanHanShu",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.XiangYuZhiYu",
+            "target": "HanShu.DuoYuanHanShu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.JiBenHanShu",
+            "target": "HanShu.DiGuiDingYi",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.LiangDingXing",
+            "target": "HanShu.DiGuiDingYi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.JiBenHanShu",
+            "target": "HanShu.QianTaoDiGui",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.DiGuiDingYi",
+            "target": "HanShu.QianTaoDiGui",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.DuoYuanHanShu",
+            "target": "HanShu.QianTaoDiGui",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.JiBenHanShu",
+            "target": "HanShu.DiGuiLiangDingXing",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.DiGuiDingYi",
+            "target": "HanShu.DiGuiLiangDingXing",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.HanShu",
+            "target": "HanShu.TeShuYingShe",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.TeShuYingShe",
+            "target": "HanShu.TeShuHanShuLei",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.XiangYuZhiYu",
+            "target": "HanShu.TeShuHanShuLei",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.TeShuYingShe",
+            "target": "HanShu.YingShePanDing",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.TeShuHanShuLei",
+            "target": "HanShu.YingShePanDing",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.TeShuYingShe",
+            "target": "HanShu.YouXianJiYingShe",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.TeShuHanShuLei",
+            "target": "HanShu.YouXianJiYingShe",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.TeShuYingShe",
+            "target": "HanShu.ChangHanShu",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.XiangYuZhiYu",
+            "target": "HanShu.ChangHanShu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.TeShuYingShe",
+            "target": "HanShu.HengDengHanShu",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.HanShuDeDingYi",
+            "target": "HanShu.HengDengHanShu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.TeShuYingShe",
+            "target": "HanShu.ZhiHuan",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.TeShuHanShuLei",
+            "target": "HanShu.ZhiHuan",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.HengDengHanShu",
+            "target": "HanShu.ZhiHuan",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.HanShu",
+            "target": "HanShu.GeChaoYuanLi",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.GeChaoYuanLi",
+            "target": "HanShu.GeChaoYuanLiJiBenXing",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.YouXianJiYingShe",
+            "target": "HanShu.GeChaoYuanLiJiBenXing",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.GeChaoYuanLi",
+            "target": "HanShu.GuangYiGeChaoYuanLi",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.GeChaoYuanLiJiBenXing",
+            "target": "HanShu.GuangYiGeChaoYuanLi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.GeChaoYuanLi",
+            "target": "HanShu.GouZaoGeChao",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.GuangYiGeChaoYuanLi",
+            "target": "HanShu.GouZaoGeChao",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.HanShu",
+            "target": "HanShu.FuHeHanShuHeNiHanShu",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.FuHeHanShuHeNiHanShu",
+            "target": "HanShu.FuHeHanShu",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.HanShuDeDingYi",
+            "target": "HanShu.FuHeHanShu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.FuHeHanShuHeNiHanShu",
+            "target": "HanShu.HanShuDeMi",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.FuHeHanShu",
+            "target": "HanShu.HanShuDeMi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.HengDengHanShu",
+            "target": "HanShu.HanShuDeMi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.HanShuXiangDeng",
+            "target": "HanShu.HanShuDeMi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.FuHeHanShuHeNiHanShu",
+            "target": "HanShu.FuHeDeXingZhi",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.FuHeHanShu",
+            "target": "HanShu.FuHeDeXingZhi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.TeShuHanShuLei",
+            "target": "HanShu.FuHeDeXingZhi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.FuHeHanShuHeNiHanShu",
+            "target": "HanShu.FuHeDeFanTui",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.FuHeDeXingZhi",
+            "target": "HanShu.FuHeDeFanTui",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.FuHeHanShuHeNiHanShu",
+            "target": "HanShu.NiHanShu",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.FuHeHanShu",
+            "target": "HanShu.NiHanShu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.TeShuHanShuLei",
+            "target": "HanShu.NiHanShu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.HengDengHanShu",
+            "target": "HanShu.NiHanShu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.FuHeHanShuHeNiHanShu",
+            "target": "HanShu.NiXiang",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.XiangYuZhiYu",
+            "target": "HanShu.NiXiang",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.FuHeHanShuHeNiHanShu",
+            "target": "HanShu.FuHeDeNi",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.NiHanShu",
+            "target": "HanShu.FuHeDeNi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.FuHeDeXingZhi",
+            "target": "HanShu.FuHeDeNi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.HanShu",
+            "target": "HanShu.KeShuYuBuKeShuJiHe",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.KeShuYuBuKeShuJiHe",
+            "target": "HanShu.JiShuYuDengShi",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.TeShuHanShuLei",
+            "target": "HanShu.JiShuYuDengShi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.KeShuYuBuKeShuJiHe",
+            "target": "HanShu.DengShiGuanXi",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.JiShuYuDengShi",
+            "target": "HanShu.DengShiGuanXi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.NiHanShu",
+            "target": "HanShu.DengShiGuanXi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.FuHeDeXingZhi",
+            "target": "HanShu.DengShiGuanXi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.KeShuYuBuKeShuJiHe",
+            "target": "HanShu.YouXianYuWuXian",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.JiShuYuDengShi",
+            "target": "HanShu.YouXianYuWuXian",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.KeShuYuBuKeShuJiHe",
+            "target": "HanShu.KeShuJi",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.YouXianYuWuXian",
+            "target": "HanShu.KeShuJi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.KeShuYuBuKeShuJiHe",
+            "target": "HanShu.MeiJu",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.KeShuJi",
+            "target": "HanShu.MeiJu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.KeShuYuBuKeShuJiHe",
+            "target": "HanShu.ZiJiYuBingJi",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.MeiJu",
+            "target": "HanShu.ZiJiYuBingJi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.KeShuYuBuKeShuJiHe",
+            "target": "HanShu.DuiJiaoXianMeiJu",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.MeiJu",
+            "target": "HanShu.DuiJiaoXianMeiJu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.DuoYuanHanShu",
+            "target": "HanShu.DuiJiaoXianMeiJu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.KeShuYuBuKeShuJiHe",
+            "target": "HanShu.YouLiShuJi",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.DuiJiaoXianMeiJu",
+            "target": "HanShu.YouLiShuJi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.ZiJiYuBingJi",
+            "target": "HanShu.YouLiShuJi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.KeShuYuBuKeShuJiHe",
+            "target": "HanShu.KeShuBing",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.DuiJiaoXianMeiJu",
+            "target": "HanShu.KeShuBing",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.KeShuYuBuKeShuJiHe",
+            "target": "HanShu.BuKeShuJi",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.MeiJu",
+            "target": "HanShu.BuKeShuJi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.KeShuYuBuKeShuJiHe",
+            "target": "HanShu.LianXuTongDeShi",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.BuKeShuJi",
+            "target": "HanShu.LianXuTongDeShi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.DengShiGuanXi",
+            "target": "HanShu.LianXuTongDeShi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.HanShu",
+            "target": "HanShu.JiShuDeBiJiao",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.JiShuDeBiJiao",
+            "target": "HanShu.JiShuSanQiXing",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.JiShuYuDengShi",
+            "target": "HanShu.JiShuSanQiXing",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.JiShuDeBiJiao",
+            "target": "HanShu.ShuangXiangDanShe",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.JiShuSanQiXing",
+            "target": "HanShu.ShuangXiangDanShe",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.JiShuDeBiJiao",
+            "target": "HanShu.ZuiXiaoWuXianJiShu",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.JiShuSanQiXing",
+            "target": "HanShu.ZuiXiaoWuXianJiShu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.KeShuJi",
+            "target": "HanShu.ZuiXiaoWuXianJiShu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.JiShuDeBiJiao",
+            "target": "HanShu.JiShuDeCengCi",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.ZuiXiaoWuXianJiShu",
+            "target": "HanShu.JiShuDeCengCi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.LianXuTongDeShi",
+            "target": "HanShu.JiShuDeCengCi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.JiShuDeBiJiao",
+            "target": "HanShu.KangTuoDingLi",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.JiShuSanQiXing",
+            "target": "HanShu.KangTuoDingLi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.JiShuDeBiJiao",
+            "target": "HanShu.ZiRanShuJiDeMiJi",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.ShuangXiangDanShe",
+            "target": "HanShu.ZiRanShuJiDeMiJi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.LianXuTongDeShi",
+            "target": "HanShu.ZiRanShuJiDeMiJi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.KangTuoDingLi",
+            "target": "HanShu.ZiRanShuJiDeMiJi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.XiangYuZhiYu",
+            "target": "HanShu.NiXiang",
+            "relation": "related"
+        },
+        {
+            "source": "HanShu.NiXiang",
+            "target": "HanShu.NiHanShu",
+            "relation": "related"
+        },
+        {
+            "source": "HanShu.HanShuJi",
+            "target": "HanShu.ZhiHuan",
+            "relation": "related"
+        },
+        {
+            "source": "HanShu.ZhiHuan",
+            "target": "HanShu.HanShuDeMi",
+            "relation": "related"
+        },
+        {
+            "source": "HanShu.LiangDingXing",
+            "target": "HanShu.DiGuiLiangDingXing",
+            "relation": "related"
+        },
+        {
+            "source": "HanShu.GouZaoGeChao",
+            "target": "HanShu.YouXianJiYingShe",
+            "relation": "related"
+        },
+        {
+            "source": "HanShu.FuHeDeFanTui",
+            "target": "HanShu.NiHanShu",
+            "relation": "related"
+        },
+        {
+            "source": "HanShu.DuiJiaoXianMeiJu",
+            "target": "HanShu.BuKeShuJi",
+            "relation": "related"
+        },
+        {
+            "source": "HanShu.KeShuBing",
+            "target": "HanShu.YouLiShuJi",
+            "relation": "related"
+        },
+        {
+            "source": "HanShu.ShuangXiangDanShe",
+            "target": "HanShu.LianXuTongDeShi",
+            "relation": "related"
+        },
+        {
+            "source": "HanShu.BuKeShuJi",
+            "target": "HanShu.KangTuoDingLi",
+            "relation": "related"
+        },
+        {
+            "source": "HanShu.ZiRanShuJiDeMiJi",
+            "target": "HanShu.JiShuDeCengCi",
+            "relation": "related"
         }
     ]
 }

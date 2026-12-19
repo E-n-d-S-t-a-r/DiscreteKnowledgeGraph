@@ -1,4 +1,4 @@
-"""图谱显示层：全局、分类导航和局部视图，不修改后端知识图谱。"""
+"""图谱显示层：全局、结构和局部视图，不修改后端知识图谱。"""
 
 from collections import defaultdict
 from math import cos, sin, pi, sqrt

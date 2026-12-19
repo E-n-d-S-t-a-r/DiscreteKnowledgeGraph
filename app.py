@@ -206,7 +206,7 @@ def main():
             ["local", "category", "global"],
             format_func=lambda v: {
                 "local": "局部知识图谱",
-                "category": "分类导航图谱",
+                "category": "知识结构图谱",
                 "global": "全局知识图谱",
             }[v],
         )
@@ -283,7 +283,7 @@ def main():
         st.caption("灰色：包含；紫色：前置；橙色：关联；深灰：合并关系。")
 
         if view == "category" and anchor["type"] == "content":
-            st.caption("当前内容锚点不在分类导航图中，右侧正文仍然保留。")
+            st.caption("当前内容锚点不在知识结构图谱中，右侧正文仍然保留。")
 
         figure = make_figure(
             graph_data,
