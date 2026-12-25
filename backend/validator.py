@@ -179,14 +179,14 @@ def validate_graph(data):
                 target
             )
 
-        # if relation == "prerequisite":
-        #     if (
-        #         anchor_types[source] != "content"
-        #         or anchor_types[target] != "content"
-        #     ):
-        #         raise GraphValidationError(
-        #             "前置关系必须连接两个内容锚点"
-        #         )
+        if relation == "prerequisite":
+            if (
+                anchor_types[source] != "content"
+                or anchor_types[target] != "content"
+            ):
+                raise GraphValidationError(
+                    "前置关系必须连接两个内容锚点"
+                )
 
         trace_key = (
             source,
