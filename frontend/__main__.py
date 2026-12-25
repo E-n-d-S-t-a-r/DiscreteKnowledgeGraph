@@ -3,11 +3,12 @@
 import argparse
 import json
 import logging
+import socket
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 
-from backend.bootstrap import create_service
+from backend.bootstrap import create_service, resolve_source
 from backend.errors import KnowledgeGraphError
 from backend.loader import DataLoadError
 from backend.validator import GraphValidationError, validate_graph
@@ -25,6 +26,15 @@ TYPES = {
 }
 ASSETS = {"/" + f.name: f for f in WEB.iterdir() if f.suffix in TYPES and f.is_file()}
 ASSETS["/"] = WEB / "index.html"
+
+
+class ViewerServer(ThreadingHTTPServer):
+    def server_bind(self):
+        # Windows SO_REUSEADDR can let two viewers share a port.
+        if hasattr(socket, "SO_EXCLUSIVEADDRUSE"):
+            self.allow_reuse_address = False
+            self.socket.setsockopt(socket.SOL_SOCKET, socket.SO_EXCLUSIVEADDRUSE, 1)
+        super().server_bind()
 
 
 class Viewer(BaseHTTPRequestHandler):
@@ -79,9 +89,10 @@ class Viewer(BaseHTTPRequestHandler):
         try:
             # Delegate validation, source selection and graph algorithms to the
             # same service used by the original application.
-            service = draft_service or create_service()
+            source = getattr(self.server, "graph_source", None) or resolve_source()
+            service = draft_service or create_service(source)
             if url.path == "/api/graph":
-                self.json(service.get_graph())
+                self.json({**service.get_graph(), "data_source": "draft" if draft_service else source})
             elif url.path == "/api/study":
                 anchor_id = params.get("id", [""])[0]
                 self.json({
@@ -100,14 +111,26 @@ class Viewer(BaseHTTPRequestHandler):
             self.json({"error": str(exc)}, 422)
         except Exception:
             logging.exception("Graph request failed")
-            self.json({"error": "图谱服务不可用，请检查数据源和终端日志。"}, 500)
+            self.json({"error": "图谱服务不可用，请检查所选数据源、连接配置和终端日志。"}, 500)
 
 
 def main():
     parser = argparse.ArgumentParser(description="离散数学知识图谱")
     parser.add_argument("--port", type=int, default=8501)
-    with ThreadingHTTPServer(("127.0.0.1", parser.parse_args().port), Viewer) as server:
-        print(f"离散数学知识图谱  http://127.0.0.1:{server.server_port}  (Ctrl+C 退出)", flush=True)
+    parser.add_argument("--source", choices=("json", "neo4j"),
+                        help="图谱数据源，优先于环境变量 KG_SOURCE，默认 json")
+    args = parser.parse_args()
+    try:
+        source = resolve_source(args.source)
+    except ValueError as exc:
+        parser.error(str(exc))
+    try:
+        server = ViewerServer(("127.0.0.1", args.port), Viewer)
+    except OSError as exc:
+        parser.error(f"无法监听端口 {args.port}（{exc}）。请停止旧服务或用 --port 0 选择空闲端口。")
+    with server:
+        server.graph_source = source
+        print(f"离散数学知识图谱  http://127.0.0.1:{server.server_port}  数据源 {source}  (Ctrl+C 退出)", flush=True)
         try:
             server.serve_forever()
         except KeyboardInterrupt:

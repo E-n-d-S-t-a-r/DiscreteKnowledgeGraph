@@ -449,10 +449,10 @@ python -m scripts.check_data
 
 该模式直接读取 `data/manifest.json` 指定的 JSON 与 Markdown，无需启动 Neo4j，也无需 FastAPI。
 
-默认读取当前 `data` 快速启动 Web UI：
+明确读取当前 `data` 快速启动 Web UI：
 
 ```powershell
-python -m frontend
+python -m frontend --source json
 ```
 
 Windows PowerShell：
@@ -489,7 +489,7 @@ NEO4J_DATABASE=neo4j
 
 实际 URI、数据库名称、密码以本机 Neo4j 配置为准。不要提交 `.env`。
 
-3. 确认连接的是本项目专用本地数据库，运行数据检查，成功后再执行导入：
+3. **已有数据库快照时直接跳到第 4 步**。仅在需要首次导入或有意替换快照时，确认连接的是本项目专用本地数据库，运行数据检查，成功后再执行导入：
 
 ```bash
 python -m scripts.check_data
@@ -498,7 +498,17 @@ python -m scripts.import_neo4j --replace-local
 
 **警告：** `--replace-local` 是全量快照重建操作，可能删除旧 Anchor 节点及其关系。只允许在明确确认的项目专用本地数据库中执行；不得用于共享数据库或含其他重要数据的实例，必要时先备份。该命令不是普通的只读查询。
 
-4. 启动 UI：
+4. 只读启动 UI。Windows PowerShell 和 macOS 均可直接运行以下命令。这里使用独立端口，便于和 8501 上的 JSON 服务同时对照。
+
+```bash
+python -m frontend --source neo4j --port 8510
+```
+
+打开 [Neo4j 图谱](http://127.0.0.1:8510/)，核对终端地址和页面顶部的 `Neo4j` 标识。也可访问 [同端口的正式图谱接口](http://127.0.0.1:8510/api/graph)，核对顶层 `data_source` 为 `neo4j`。这个接口始终以 GET 读取正式数据，浏览器的本地草稿不会影响它。若端口已占用，可改用 `--port 0` 并打开终端实际打印的地址。
+
+命令行 `--source` 优先于启动终端的环境变量 `KG_SOURCE`，两者均未设置时默认为 JSON。`.env` 用于数据库连接参数。更改环境变量不会切换已启动的进程。复用原端口前，先在旧服务终端按 Ctrl+C，再启动新服务并刷新网页。若页面显示“旧服务”，请重启该端口的服务。
+
+也可继续用环境变量启动，在**同一终端**依次执行：
 
 Windows PowerShell：
 
@@ -514,7 +524,7 @@ export KG_SOURCE=neo4j
 python -m frontend
 ```
 
-数据库模式读取 Neo4j 快照。修改源文件后需要重新导入并重新运行页面，才会显示更新的数据。切回 JSON 模式时显式将 `KG_SOURCE` 改回 `json`。
+数据库模式读取 Neo4j 快照，修改 JSON 或 Markdown 不会自动改变快照。切回文件模式可用 `python -m frontend --source json`。若页面顶部显示“草稿”，当前查询使用浏览器副本。JSON 与 Neo4j 的草稿按站点和来源分别保存，升级前未区分来源的草稿保留在 JSON 模式下。要保留草稿并查看正式数据，可用隐私窗口打开同一地址。只有确定要丢弃当前来源的本地修改时，才使用“本地草稿”中的“恢复正式数据”。
 
 ## 5. 工作分工与文件所有权
 

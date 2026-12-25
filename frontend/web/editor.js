@@ -1,12 +1,14 @@
 const $ = selector => document.querySelector(selector);
-const key = "discrete.draft.v1";
+// Keep existing local edits accessible in the default JSON viewer.
+const draftKey = source => source==="neo4j" ? "discrete.draft.v1.neo4j" : "discrete.draft.v1";
 
-export function loadDraft() {
-  try { return JSON.parse(localStorage.getItem(key)); }
+export function loadDraft(source) {
+  try { return JSON.parse(localStorage.getItem(draftKey(source))); }
   catch { return null; }
 }
 
-export function bindEditor(data,root,isDraft,validate) {
+export function bindEditor(data,root,source,isDraft,validate) {
+  const key = draftKey(source);
   const dialog = $("#editor"), form = $("#edit-fields"), action = $("#action");
   const error = $("#edit-error");
   const chapters = data.anchors.filter(n=>n.type==="teleport");

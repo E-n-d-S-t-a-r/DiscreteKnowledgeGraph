@@ -14,6 +14,8 @@ nav button{height:100%;font-size:15px;position:relative}
 nav button[aria-pressed=true]{color:var(--accent);font-weight:600}
 nav button[aria-pressed=true]:after{content:"";position:absolute;bottom:0;inset-inline:0;background:var(--accent);height:2px;}
 .tools{margin-left:auto;gap:18px;color:var(--muted)}
+#data-source{white-space:nowrap;color:var(--accent);font-size:13px}
+@media(max-width:960px){.tools #open-search{width:34px;padding:0}.tools #open-search span,.tools kbd{display:none}}
 #open-search{height:38px;width:clamp(165px,19vw,310px);padding:0 11px;background:#f7f8f7;border:1px solid var(--line);border-radius:10px;color:#78837d}
 kbd{margin-left:auto;padding:0 6px;border:1px solid #d4dcd6;border-radius:4px;font:13px/19px monospace}
 main{flex:1;display:flex;min-height:0}

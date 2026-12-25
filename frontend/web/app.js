@@ -377,8 +377,14 @@ function select(id,remember=true) {
 }
 let editor;
 async function init() {
-  draft = loadDraft();
-  const data = await api("graph");
+  // Ask the running server first. A saved JSON draft must not hide Neo4j.
+  const {data_source:sourceName, ...official} = await api("graph",{},null);
+  const label = {json:"JSON", neo4j:"Neo4j"}[sourceName];
+  draft = label ? loadDraft(sourceName) : null;
+  $("#data-source").textContent = label ? label + (draft ? " 草稿" : "") : "旧服务";
+  $("#data-source").title = label ? "当前数据源：" + label + (draft ? " 的浏览器本地草稿" : "")
+    : "当前服务未标明数据源，请重启 python -m frontend";
+  const data = draft ? await api("graph") : official;
   if (!data.anchors.length) throw Error("暂无知识节点");
   traces = data.traces;
   root = data.anchors.find(n=>n.id==="course.LiSanShuXue")?.id || data.anchors[0].id;
@@ -390,7 +396,7 @@ async function init() {
   map = createMap(nodes,traces,root,select,relations);
   $("#notice").hidden = true;
   current = nodes.has(location.hash.slice(1)) ? location.hash.slice(1) : root;
-  editor = bindEditor(data,root,!!draft, snapshot=>api("graph",{},snapshot));
+  editor = bindEditor(data,root,sourceName,!!draft, snapshot=>api("graph",{},snapshot));
   try {
     for (const id of JSON.parse(localStorage.getItem(savedKey) || "[]")) {
       if (nodes.has(id)) saved.add(id);
