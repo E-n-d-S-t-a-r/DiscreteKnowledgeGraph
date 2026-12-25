@@ -1,9 +1,9 @@
-## 先处理正有理数
+## 例 5
 
-把正有理数写成既约分数 $m/n$，其中 $m,n$ 都是正整数且互素。这样的数对构成 $\mathbb N^2$ 的一个无限子集，所以可数。
+证明有理数集合 $\mathbb Q$ 是可数集。
 
-每个正有理数都恰有一种正分母既约表示，故这些数对与 $\mathbb Q^+$ 一一对应。
+## 证明
 
-## 再补上符号和零
+取 $S=\{\langle m,n\rangle\mid m,n\in\mathbb Z^+,\ \gcd(m,n)=1\}$。因为 $S$ 是 $\mathbb N\times\mathbb N$ 的无限子集，所以 $S$ 可数。
 
-先列出 $0$，再给每个正有理数依次写出正、负两个版本，就得到全体有理数的枚举。例如 $2/4$ 会在筛选互素数对时被跳过，因为 $1/2$ 已经代表同一个数。
+令 $g:S\to\mathbb Q^+$，$g(\langle m,n\rangle)=m/n$。由既约分数表示的唯一性，$g$ 是双射。又 $\mathbb Q^+\sim\mathbb Q^-$，故 $\mathbb Q=\mathbb Q^+\cup\{0\}\cup\mathbb Q^-$ 是可数集。

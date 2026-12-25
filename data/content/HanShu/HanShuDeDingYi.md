@@ -1,15 +1,10 @@
-## 定义
+## 定义 4.1.1
 
-设 $f$ 是从集合 $X$ 到集合 $Y$ 的二元关系。如果每个 $x\in X$ 都有唯一的 $y\in Y$ 与之对应，就称 $f$ 为从 $X$ 到 $Y$ 的函数，记作 $f:X\to Y$。
+设 $X$ 和 $Y$ 是集合，$f$ 是从 $X$ 到 $Y$ 上的二元关系，如果对于每一个 $x\in X$ 都有唯一的 $y\in Y$，使得 $\langle x,y\rangle\in f$，则称 $f$ 为从 $X$ 到 $Y$ 的函数，记为 $f:X\to Y$。
 
-## 像与原像
-
-若 $f(x)=y$，则 $y$ 是 $x$ 的像，$x$ 是 $y$ 的原像。$X$ 是前域，$Y$ 是陪域。所有实际取到的像组成值域。
+## 形式化定义
 
 $$
-\operatorname{ran} f=f(X)\subseteq Y
+\forall x\in X\;\exists y\in Y\;\bigl(\langle x,y\rangle\in f\land\forall z\in Y\,(\langle x,z\rangle\in f\to y=z)\bigr).
 $$
-
-## 例子
-
-取 $X=\{-1,0,1\}$，$Y=\{0,1,2\}$，令 $f(x)=x^2$。虽然 $-1$ 和 $1$ 的像相同，但每个输入都有唯一的输出，所以 $f$ 是函数，值域为 $\{0,1\}$。
+函数又称做映射或变换。其定义域为整个前域 $X$，且每个元素的像唯一。

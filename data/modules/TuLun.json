@@ -4,17 +4,767 @@
     "anchors": [
         {
             "id": "TuLun.TuLun",
+            "name": "图论",
             "type": "teleport",
-            "name": "图论"
+            "metadata": {
+                "chapter": "图论",
+                "source_ref": "武波等《离散数学》第2版，第7章，第214–285页"
+            }
+        },
+        {
+            "id": "TuLun.TuDeJiBenGaiNian",
+            "name": "7.1 图的基本概念",
+            "type": "teleport",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.1",
+                "elective": false,
+                "source_ref": "武波等《离散数学》第2版，第7.1节，第214–222页"
+            }
+        },
+        {
+            "id": "TuLun.TuDeDingYi",
+            "name": "图的定义",
+            "type": "content",
+            "content_file": "content/TuLun/TuDeDingYi.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.1",
+                "source_ref": "武波等《离散数学》第2版，第7.1节，定义7.1.1，第214–215页"
+            }
+        },
+        {
+            "id": "TuLun.XianTuYuJianDanTu",
+            "name": "线图与简单图",
+            "type": "content",
+            "content_file": "content/TuLun/XianTuYuJianDanTu.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.1",
+                "source_ref": "武波等《离散数学》第2版，第7.1节，第215–216页"
+            }
+        },
+        {
+            "id": "TuLun.LinJieYuGuLiJieDian",
+            "name": "邻接与孤立结点",
+            "type": "content",
+            "content_file": "content/TuLun/LinJieYuGuLiJieDian.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.1",
+                "source_ref": "武波等《离散数学》第2版，第7.1节，第216页"
+            }
+        },
+        {
+            "id": "TuLun.FuQuanTu",
+            "name": "赋权图",
+            "type": "content",
+            "content_file": "content/TuLun/FuQuanTu.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.1",
+                "source_ref": "武波等《离散数学》第2版，第7.1节，定义7.1.2，第216页"
+            }
+        },
+        {
+            "id": "TuLun.JieDianDeDuShu",
+            "name": "结点的度数",
+            "type": "content",
+            "content_file": "content/TuLun/JieDianDeDuShu.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.1",
+                "source_ref": "武波等《离散数学》第2版，第7.1节，定义7.1.3、例3，第216–217页，第4.3节，定理4.3.1的应用，第126页"
+            }
+        },
+        {
+            "id": "TuLun.WoShouDingLi",
+            "name": "握手定理",
+            "type": "content",
+            "content_file": "content/TuLun/WoShouDingLi.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.1",
+                "source_ref": "武波等《离散数学》第2版，第7.1节，定理7.1.1、定理7.1.2，第217页"
+            }
+        },
+        {
+            "id": "TuLun.WanQuanTu",
+            "name": "完全图",
+            "type": "content",
+            "content_file": "content/TuLun/WanQuanTu.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.1",
+                "source_ref": "武波等《离散数学》第2版，第7.1节，定义7.1.4、定义7.1.5，第217–218页"
+            }
+        },
+        {
+            "id": "TuLun.ErBuTu",
+            "name": "二部图与完全二部图",
+            "type": "content",
+            "content_file": "content/TuLun/ErBuTu.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.1",
+                "source_ref": "武波等《离散数学》第2版，第7.1节，定义7.1.6、例4，第218–219页"
+            }
+        },
+        {
+            "id": "TuLun.ZiTu",
+            "name": "子图与生成子图",
+            "type": "content",
+            "content_file": "content/TuLun/ZiTu.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.1",
+                "source_ref": "武波等《离散数学》第2版，第7.1节，定义7.1.7，第219页"
+            }
+        },
+        {
+            "id": "TuLun.BuTu",
+            "name": "补图",
+            "type": "content",
+            "content_file": "content/TuLun/BuTu.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.1",
+                "source_ref": "武波等《离散数学》第2版，第7.1节，定义7.1.8，第219–220页"
+            }
+        },
+        {
+            "id": "TuLun.TuDeTongGou",
+            "name": "图的同构",
+            "type": "content",
+            "content_file": "content/TuLun/TuDeTongGou.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.1",
+                "source_ref": "武波等《离散数学》第2版，第7.1节，定义7.1.9，第220–221页"
+            }
+        },
+        {
+            "id": "TuLun.TuDeLianTongXing",
+            "name": "7.2 图的连通性",
+            "type": "teleport",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.2",
+                "elective": false,
+                "source_ref": "武波等《离散数学》第2版，第7.2节，第223–231页"
+            }
+        },
+        {
+            "id": "TuLun.LuYuJi",
+            "name": "路、通路与迹",
+            "type": "content",
+            "content_file": "content/TuLun/LuYuJi.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.2",
+                "source_ref": "武波等《离散数学》第2版，第7.2节，定义7.2.1，第223页"
+            }
+        },
+        {
+            "id": "TuLun.HuiLuYuQuan",
+            "name": "回路、闭迹与圈",
+            "type": "content",
+            "content_file": "content/TuLun/HuiLuYuQuan.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.2",
+                "source_ref": "武波等《离散数学》第2版，第7.2节，定义7.2.2，第223页"
+            }
+        },
+        {
+            "id": "TuLun.LuChangYuJuLi",
+            "name": "路长与距离",
+            "type": "content",
+            "content_file": "content/TuLun/LuChangYuJuLi.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.2",
+                "source_ref": "武波等《离散数学》第2版，第7.2节，定义7.2.3、定理7.2.1、定义7.2.4，第223–224页"
+            }
+        },
+        {
+            "id": "TuLun.QuanDeCunZai",
+            "name": "圈的存在性",
+            "type": "content",
+            "content_file": "content/TuLun/QuanDeCunZai.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.2",
+                "source_ref": "武波等《离散数学》第2版，第7.2节，定理7.2.2，第224页"
+            }
+        },
+        {
+            "id": "TuLun.ErBuTuPanDing",
+            "name": "二部图的判定",
+            "type": "content",
+            "content_file": "content/TuLun/ErBuTuPanDing.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.2",
+                "source_ref": "武波等《离散数学》第2版，第7.2节，定理7.2.3，第224–225页"
+            }
+        },
+        {
+            "id": "TuLun.LianTongTu",
+            "name": "连通图与连通分支",
+            "type": "content",
+            "content_file": "content/TuLun/LianTongTu.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.2",
+                "source_ref": "武波等《离散数学》第2版，第7.2节，定义7.2.5、7.2.6、例3，第225–226页"
+            }
+        },
+        {
+            "id": "TuLun.GeDian",
+            "name": "点割集与割点",
+            "type": "content",
+            "content_file": "content/TuLun/GeDian.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.2",
+                "source_ref": "武波等《离散数学》第2版，第7.2节，定义7.2.7、定理7.2.4，第226页"
+            }
+        },
+        {
+            "id": "TuLun.GeBian",
+            "name": "边割集与桥",
+            "type": "content",
+            "content_file": "content/TuLun/GeBian.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.2",
+                "source_ref": "武波等《离散数学》第2版，第7.2节，定义7.2.8、定理7.2.5，第227页"
+            }
+        },
+        {
+            "id": "TuLun.YouXiangTuDeLianTongXing",
+            "name": "有向图的连通性",
+            "type": "content",
+            "content_file": "content/TuLun/YouXiangTuDeLianTongXing.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.2",
+                "source_ref": "武波等《离散数学》第2版，第7.2节，定义7.2.9、7.2.10、定理7.2.6、定义7.2.11，第227–228页"
+            }
+        },
+        {
+            "id": "TuLun.ZuiDuanLu",
+            "name": "赋权图的最短路",
+            "type": "content",
+            "content_file": "content/TuLun/ZuiDuanLu.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.2",
+                "source_ref": "武波等《离散数学》第2版，第7.2节，定义7.2.12，第229页"
+            }
+        },
+        {
+            "id": "TuLun.DiJieSiTeLaSuanFa",
+            "name": "狄杰斯特拉算法",
+            "type": "content",
+            "content_file": "content/TuLun/DiJieSiTeLaSuanFa.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.2",
+                "source_ref": "武波等《离散数学》第2版，第7.2节，定理7.2.7、例5，第229–230页"
+            }
+        },
+        {
+            "id": "TuLun.TuDeJuZhenBiaoShi",
+            "name": "7.3 图的矩阵表示",
+            "type": "teleport",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.3",
+                "elective": false,
+                "source_ref": "武波等《离散数学》第2版，第7.3节，第232–241页"
+            }
+        },
+        {
+            "id": "TuLun.LinJieJuZhen",
+            "name": "邻接矩阵",
+            "type": "content",
+            "content_file": "content/TuLun/LinJieJuZhen.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.3",
+                "source_ref": "武波等《离散数学》第2版，第7.3节，定义7.3.1，第232–233页"
+            }
+        },
+        {
+            "id": "TuLun.JuZhenMiYuLu",
+            "name": "矩阵的幂与路的计数",
+            "type": "content",
+            "content_file": "content/TuLun/JuZhenMiYuLu.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.3",
+                "source_ref": "武波等《离散数学》第2版，第7.3节，定理7.3.1、例4，第234–238页"
+            }
+        },
+        {
+            "id": "TuLun.KeDaJuZhen",
+            "name": "可达矩阵",
+            "type": "content",
+            "content_file": "content/TuLun/KeDaJuZhen.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.3",
+                "source_ref": "武波等《离散数学》第2版，第7.3节，定义7.3.2，第236–238页"
+            }
+        },
+        {
+            "id": "TuLun.GuanXiMiYuLu",
+            "name": "关系的幂与有向路",
+            "type": "content",
+            "content_file": "content/TuLun/GuanXiMiYuLu.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.3",
+                "source_ref": "武波等《离散数学》第2版，第7.3节，选学7.3.3，定理7.3.2，第238–239页",
+                "elective": true
+            }
+        },
+        {
+            "id": "TuLun.KuaiSuBiBao",
+            "name": "沃舍尔算法与传递闭包",
+            "type": "content",
+            "content_file": "content/TuLun/KuaiSuBiBao.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.3",
+                "elective": true,
+                "source_ref": "武波等《离散数学》第2版，第7.3节，选学7.3.3，定理7.3.3，第239–240页"
+            }
+        },
+        {
+            "id": "TuLun.OuLaTuYuHanMiErDunTu",
+            "name": "7.4 欧拉图与汉密尔顿图",
+            "type": "teleport",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.4",
+                "elective": false,
+                "source_ref": "武波等《离散数学》第2版，第7.4节，第241–251页"
+            }
+        },
+        {
+            "id": "TuLun.OuLaTu",
+            "name": "欧拉迹、欧拉回路与欧拉图",
+            "type": "content",
+            "content_file": "content/TuLun/OuLaTu.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.4",
+                "source_ref": "武波等《离散数学》第2版，第7.4节，定义7.4.1，第241–242页"
+            }
+        },
+        {
+            "id": "TuLun.OuLaTuPanDing",
+            "name": "无向欧拉图的判定",
+            "type": "content",
+            "content_file": "content/TuLun/OuLaTuPanDing.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.4",
+                "source_ref": "武波等《离散数学》第2版，第7.4节，定理7.4.1，第242–244页"
+            }
+        },
+        {
+            "id": "TuLun.YouXiangOuLaTu",
+            "name": "有向欧拉图的判定",
+            "type": "content",
+            "content_file": "content/TuLun/YouXiangOuLaTu.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.4",
+                "source_ref": "武波等《离散数学》第2版，第7.4节，定理7.4.2，第245页"
+            }
+        },
+        {
+            "id": "TuLun.HanMiErDunTu",
+            "name": "汉密尔顿路与汉密尔顿圈",
+            "type": "content",
+            "content_file": "content/TuLun/HanMiErDunTu.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.4",
+                "source_ref": "武波等《离散数学》第2版，第7.4节，定义7.4.2，第245–246页"
+            }
+        },
+        {
+            "id": "TuLun.HanMiErDunBiYaoTiaoJian",
+            "name": "汉密尔顿图的必要条件",
+            "type": "content",
+            "content_file": "content/TuLun/HanMiErDunBiYaoTiaoJian.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.4",
+                "source_ref": "武波等《离散数学》第2版，第7.4节，定理7.4.3、定理7.4.4，第246–247页"
+            }
+        },
+        {
+            "id": "TuLun.HanMiErDunChongFenTiaoJian",
+            "name": "汉密尔顿路和圈的充分条件",
+            "type": "content",
+            "content_file": "content/TuLun/HanMiErDunChongFenTiaoJian.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.4",
+                "source_ref": "武波等《离散数学》第2版，第7.4节，定理7.4.5，第248–249页"
+            }
+        },
+        {
+            "id": "TuLun.PingMianTu",
+            "name": "7.5 平面图",
+            "type": "teleport",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.5",
+                "elective": false,
+                "source_ref": "武波等《离散数学》第2版，第7.5节，第252–258页"
+            }
+        },
+        {
+            "id": "TuLun.PingMianQianRu",
+            "name": "平面图与平面嵌入",
+            "type": "content",
+            "content_file": "content/TuLun/PingMianQianRu.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.5",
+                "source_ref": "武波等《离散数学》第2版，第7.5节，定义7.5.1，第252–253页"
+            }
+        },
+        {
+            "id": "TuLun.MianYuBianJie",
+            "name": "面、边界与面的次数",
+            "type": "content",
+            "content_file": "content/TuLun/MianYuBianJie.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.5",
+                "source_ref": "武波等《离散数学》第2版，第7.5节，定义7.5.2、定理7.5.1，第253–254页"
+            }
+        },
+        {
+            "id": "TuLun.OuLaGongShi",
+            "name": "欧拉公式",
+            "type": "content",
+            "content_file": "content/TuLun/OuLaGongShi.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.5",
+                "source_ref": "武波等《离散数学》第2版，第7.5节，定理7.5.2、例2，第254–255页"
+            }
+        },
+        {
+            "id": "TuLun.PingMianTuBianShu",
+            "name": "平面图的边数界",
+            "type": "content",
+            "content_file": "content/TuLun/PingMianTuBianShu.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.5",
+                "source_ref": "武波等《离散数学》第2版，第7.5节，定理7.5.3、7.5.4、例3，第255–256页"
+            }
+        },
+        {
+            "id": "TuLun.KuLaTuoFuSiJiDingLi",
+            "name": "同胚与库拉托夫斯基定理",
+            "type": "content",
+            "content_file": "content/TuLun/KuLaTuoFuSiJiDingLi.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.5",
+                "source_ref": "武波等《离散数学》第2版，第7.5节，定义7.5.3、定理7.5.5，第256–257页"
+            }
+        },
+        {
+            "id": "TuLun.TuDeZhuoSe",
+            "name": "7.6 图的着色",
+            "type": "teleport",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.6",
+                "elective": false,
+                "source_ref": "武波等《离散数学》第2版，第7.6节，第258–263页"
+            }
+        },
+        {
+            "id": "TuLun.JieDianZhuoSe",
+            "name": "结点正常着色与色数",
+            "type": "content",
+            "content_file": "content/TuLun/JieDianZhuoSe.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.6",
+                "source_ref": "武波等《离散数学》第2版，第7.6节，定义7.6.1，第259–260页"
+            }
+        },
+        {
+            "id": "TuLun.SeShuDeJie",
+            "name": "色数的上界与二色图",
+            "type": "content",
+            "content_file": "content/TuLun/SeShuDeJie.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.6",
+                "source_ref": "武波等《离散数学》第2版，第7.6节，定理7.6.1、定理7.6.2，第259–260页"
+            }
+        },
+        {
+            "id": "TuLun.DuiOuTu",
+            "name": "对偶图与地图着色",
+            "type": "content",
+            "content_file": "content/TuLun/DuiOuTu.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.6",
+                "source_ref": "武波等《离散数学》第2版，第7.6节，定义7.6.2，第260页"
+            }
+        },
+        {
+            "id": "TuLun.SiSeDingLi",
+            "name": "五色定理与四色定理",
+            "type": "content",
+            "content_file": "content/TuLun/SiSeDingLi.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.6",
+                "source_ref": "武波等《离散数学》第2版，第7.6节，定理7.6.3、定理7.6.4、定理7.6.5，第260–262页"
+            }
+        },
+        {
+            "id": "TuLun.ShuYuYingYong",
+            "name": "7.7 树",
+            "type": "teleport",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.7",
+                "elective": false,
+                "source_ref": "武波等《离散数学》第2版，第7.7节，第263–275页"
+            }
         },
         {
             "id": "TuLun.Shu",
-            "type": "content",
             "name": "树",
+            "type": "content",
             "content_file": "content/TuLun/Shu.md",
             "metadata": {
                 "chapter": "图论",
-                "source_ref": "教材章节及页码待核实"
+                "section": "7.7",
+                "source_ref": "武波等《离散数学》第2版，第7.7节，定义7.7.1、定理7.7.1，第264–265页"
+            }
+        },
+        {
+            "id": "TuLun.ShuYe",
+            "name": "非平凡树的树叶",
+            "type": "content",
+            "content_file": "content/TuLun/ShuYe.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.7",
+                "source_ref": "武波等《离散数学》第2版，第7.7节，定理7.7.2，第265页"
+            }
+        },
+        {
+            "id": "TuLun.ShengChengShu",
+            "name": "生成树与树枝、弦",
+            "type": "content",
+            "content_file": "content/TuLun/ShengChengShu.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.7",
+                "source_ref": "武波等《离散数学》第2版，第7.7节，定义7.7.2、定理7.7.3，第265–266页"
+            }
+        },
+        {
+            "id": "TuLun.QuanYuGeJi",
+            "name": "生成树与圈、边割集",
+            "type": "content",
+            "content_file": "content/TuLun/QuanYuGeJi.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.7",
+                "source_ref": "武波等《离散数学》第2版，第7.7节，定理7.7.4、定理7.7.5，第266页"
+            }
+        },
+        {
+            "id": "TuLun.ZuiXiaoShengChengShu",
+            "name": "最小生成树",
+            "type": "content",
+            "content_file": "content/TuLun/ZuiXiaoShengChengShu.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.7",
+                "source_ref": "武波等《离散数学》第2版，第7.7节，定义7.7.3，第266页"
+            }
+        },
+        {
+            "id": "TuLun.KeLuSiKaErSuanFa",
+            "name": "克鲁斯卡尔算法",
+            "type": "content",
+            "content_file": "content/TuLun/KeLuSiKaErSuanFa.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.7",
+                "source_ref": "武波等《离散数学》第2版，第7.7节，例2、定理7.7.6，第266–268页"
+            }
+        },
+        {
+            "id": "TuLun.PuLiMuSuanFa",
+            "name": "普里姆算法",
+            "type": "content",
+            "content_file": "content/TuLun/PuLiMuSuanFa.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.7",
+                "source_ref": "武波等《离散数学》第2版，第7.7节，例3、定理7.7.7，第268–269页"
+            }
+        },
+        {
+            "id": "TuLun.GenShu",
+            "name": "有向树与根树",
+            "type": "content",
+            "content_file": "content/TuLun/GenShu.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.7",
+                "source_ref": "武波等《离散数学》第2版，第7.7节，定义7.7.4、定义7.7.5、定义7.7.6，第270页"
+            }
+        },
+        {
+            "id": "TuLun.ZhengZeYuanShu",
+            "name": "有序树与正则 m 元树",
+            "type": "content",
+            "content_file": "content/TuLun/ZhengZeYuanShu.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.7",
+                "source_ref": "武波等《离散数学》第2版，第7.7节，定义7.7.7、7.7.8、定理7.7.8、例5，第271页"
+            }
+        },
+        {
+            "id": "TuLun.ZuiYouErYuanShu",
+            "name": "最优二元树",
+            "type": "content",
+            "content_file": "content/TuLun/ZuiYouErYuanShu.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.7",
+                "source_ref": "武波等《离散数学》第2版，第7.7节，定义7.7.9、定理7.7.9、7.7.10，第272–273页"
+            }
+        },
+        {
+            "id": "TuLun.HaFuManSuanFa",
+            "name": "哈夫曼算法",
+            "type": "content",
+            "content_file": "content/TuLun/HaFuManSuanFa.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.7",
+                "source_ref": "武波等《离散数学》第2版，第7.7节，定理7.7.11、例7，第273–274页"
+            }
+        },
+        {
+            "id": "TuLun.QianZhuiMa",
+            "name": "前缀码",
+            "type": "content",
+            "content_file": "content/TuLun/QianZhuiMa.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.7",
+                "source_ref": "武波等《离散数学》第2版，第7.7节，定义7.7.10，第274–275页"
+            }
+        },
+        {
+            "id": "TuLun.YunShuWangLuo",
+            "name": "7.8 运输网络",
+            "type": "teleport",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.8",
+                "elective": true,
+                "source_ref": "武波等《离散数学》第2版，第7.8节，第276–285页"
+            }
+        },
+        {
+            "id": "TuLun.YuanYuHui",
+            "name": "运输网络、源与汇",
+            "type": "content",
+            "content_file": "content/TuLun/YuanYuHui.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.8",
+                "elective": true,
+                "source_ref": "武波等《离散数学》第2版，第7.8节，定义7.8.1，第276–277页"
+            }
+        },
+        {
+            "id": "TuLun.LiuYuZuiDaLiu",
+            "name": "流与最大流",
+            "type": "content",
+            "content_file": "content/TuLun/LiuYuZuiDaLiu.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.8",
+                "elective": true,
+                "source_ref": "武波等《离散数学》第2版，第7.8节，定义7.8.2，第277页"
+            }
+        },
+        {
+            "id": "TuLun.GeYuGeRongLiang",
+            "name": "割与割容量",
+            "type": "content",
+            "content_file": "content/TuLun/GeYuGeRongLiang.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.8",
+                "elective": true,
+                "source_ref": "武波等《离散数学》第2版，第7.8节，定义7.8.3、定理7.8.1，第277–279页"
+            }
+        },
+        {
+            "id": "TuLun.KeZengZhiDaoLu",
+            "name": "可增值道路",
+            "type": "content",
+            "content_file": "content/TuLun/KeZengZhiDaoLu.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.8",
+                "elective": true,
+                "source_ref": "武波等《离散数学》第2版，第7.8节，定义7.8.4，第279–280页"
+            }
+        },
+        {
+            "id": "TuLun.ZuiDaLiuZuiXiaoGe",
+            "name": "最大流最小割定理",
+            "type": "content",
+            "content_file": "content/TuLun/ZuiDaLiuZuiXiaoGe.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.8",
+                "elective": true,
+                "source_ref": "武波等《离散数学》第2版，第7.8节，定理7.8.2，第280页"
+            }
+        },
+        {
+            "id": "TuLun.BiaoJiFa",
+            "name": "求最大流的标记法",
+            "type": "content",
+            "content_file": "content/TuLun/BiaoJiFa.md",
+            "metadata": {
+                "chapter": "图论",
+                "section": "7.8",
+                "elective": true,
+                "source_ref": "武波等《离散数学》第2版，第7.8节，标记法、例2，第280–283页"
             }
         }
     ],
@@ -26,8 +776,1023 @@
         },
         {
             "source": "TuLun.TuLun",
+            "target": "TuLun.TuDeJiBenGaiNian",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.TuDeJiBenGaiNian",
+            "target": "TuLun.TuDeDingYi",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.TuDeJiBenGaiNian",
+            "target": "TuLun.XianTuYuJianDanTu",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.TuDeJiBenGaiNian",
+            "target": "TuLun.LinJieYuGuLiJieDian",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.TuDeJiBenGaiNian",
+            "target": "TuLun.FuQuanTu",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.TuDeJiBenGaiNian",
+            "target": "TuLun.JieDianDeDuShu",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.TuDeJiBenGaiNian",
+            "target": "TuLun.WoShouDingLi",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.TuDeJiBenGaiNian",
+            "target": "TuLun.WanQuanTu",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.TuDeJiBenGaiNian",
+            "target": "TuLun.ErBuTu",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.TuDeJiBenGaiNian",
+            "target": "TuLun.ZiTu",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.TuDeJiBenGaiNian",
+            "target": "TuLun.BuTu",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.TuDeJiBenGaiNian",
+            "target": "TuLun.TuDeTongGou",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.TuLun",
+            "target": "TuLun.TuDeLianTongXing",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.TuDeLianTongXing",
+            "target": "TuLun.LuYuJi",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.TuDeLianTongXing",
+            "target": "TuLun.HuiLuYuQuan",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.TuDeLianTongXing",
+            "target": "TuLun.LuChangYuJuLi",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.TuDeLianTongXing",
+            "target": "TuLun.QuanDeCunZai",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.TuDeLianTongXing",
+            "target": "TuLun.ErBuTuPanDing",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.TuDeLianTongXing",
+            "target": "TuLun.LianTongTu",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.TuDeLianTongXing",
+            "target": "TuLun.GeDian",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.TuDeLianTongXing",
+            "target": "TuLun.GeBian",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.TuDeLianTongXing",
+            "target": "TuLun.YouXiangTuDeLianTongXing",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.TuDeLianTongXing",
+            "target": "TuLun.ZuiDuanLu",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.TuDeLianTongXing",
+            "target": "TuLun.DiJieSiTeLaSuanFa",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.TuLun",
+            "target": "TuLun.TuDeJuZhenBiaoShi",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.TuDeJuZhenBiaoShi",
+            "target": "TuLun.LinJieJuZhen",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.TuDeJuZhenBiaoShi",
+            "target": "TuLun.JuZhenMiYuLu",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.TuDeJuZhenBiaoShi",
+            "target": "TuLun.KeDaJuZhen",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.TuDeJuZhenBiaoShi",
+            "target": "TuLun.GuanXiMiYuLu",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.TuDeJuZhenBiaoShi",
+            "target": "TuLun.KuaiSuBiBao",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.TuLun",
+            "target": "TuLun.OuLaTuYuHanMiErDunTu",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.OuLaTuYuHanMiErDunTu",
+            "target": "TuLun.OuLaTu",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.OuLaTuYuHanMiErDunTu",
+            "target": "TuLun.OuLaTuPanDing",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.OuLaTuYuHanMiErDunTu",
+            "target": "TuLun.YouXiangOuLaTu",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.OuLaTuYuHanMiErDunTu",
+            "target": "TuLun.HanMiErDunTu",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.OuLaTuYuHanMiErDunTu",
+            "target": "TuLun.HanMiErDunBiYaoTiaoJian",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.OuLaTuYuHanMiErDunTu",
+            "target": "TuLun.HanMiErDunChongFenTiaoJian",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.TuLun",
+            "target": "TuLun.PingMianTu",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.PingMianTu",
+            "target": "TuLun.PingMianQianRu",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.PingMianTu",
+            "target": "TuLun.MianYuBianJie",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.PingMianTu",
+            "target": "TuLun.OuLaGongShi",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.PingMianTu",
+            "target": "TuLun.PingMianTuBianShu",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.PingMianTu",
+            "target": "TuLun.KuLaTuoFuSiJiDingLi",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.TuLun",
+            "target": "TuLun.TuDeZhuoSe",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.TuDeZhuoSe",
+            "target": "TuLun.JieDianZhuoSe",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.TuDeZhuoSe",
+            "target": "TuLun.SeShuDeJie",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.TuDeZhuoSe",
+            "target": "TuLun.DuiOuTu",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.TuDeZhuoSe",
+            "target": "TuLun.SiSeDingLi",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.TuLun",
+            "target": "TuLun.ShuYuYingYong",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.ShuYuYingYong",
             "target": "TuLun.Shu",
             "relation": "contains"
+        },
+        {
+            "source": "TuLun.ShuYuYingYong",
+            "target": "TuLun.ShuYe",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.ShuYuYingYong",
+            "target": "TuLun.ShengChengShu",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.ShuYuYingYong",
+            "target": "TuLun.QuanYuGeJi",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.ShuYuYingYong",
+            "target": "TuLun.ZuiXiaoShengChengShu",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.ShuYuYingYong",
+            "target": "TuLun.KeLuSiKaErSuanFa",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.ShuYuYingYong",
+            "target": "TuLun.PuLiMuSuanFa",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.ShuYuYingYong",
+            "target": "TuLun.GenShu",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.ShuYuYingYong",
+            "target": "TuLun.ZhengZeYuanShu",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.ShuYuYingYong",
+            "target": "TuLun.ZuiYouErYuanShu",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.ShuYuYingYong",
+            "target": "TuLun.HaFuManSuanFa",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.ShuYuYingYong",
+            "target": "TuLun.QianZhuiMa",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.TuLun",
+            "target": "TuLun.YunShuWangLuo",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.YunShuWangLuo",
+            "target": "TuLun.YuanYuHui",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.YunShuWangLuo",
+            "target": "TuLun.LiuYuZuiDaLiu",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.YunShuWangLuo",
+            "target": "TuLun.GeYuGeRongLiang",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.YunShuWangLuo",
+            "target": "TuLun.KeZengZhiDaoLu",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.YunShuWangLuo",
+            "target": "TuLun.ZuiDaLiuZuiXiaoGe",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.YunShuWangLuo",
+            "target": "TuLun.BiaoJiFa",
+            "relation": "contains"
+        },
+        {
+            "source": "TuLun.TuDeDingYi",
+            "target": "TuLun.XianTuYuJianDanTu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.TuDeDingYi",
+            "target": "TuLun.LinJieYuGuLiJieDian",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.TuDeDingYi",
+            "target": "TuLun.FuQuanTu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.TuDeDingYi",
+            "target": "TuLun.ZiTu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.TuDeDingYi",
+            "target": "TuLun.LuYuJi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.TuDeDingYi",
+            "target": "TuLun.PingMianQianRu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.XianTuYuJianDanTu",
+            "target": "TuLun.JieDianDeDuShu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.XianTuYuJianDanTu",
+            "target": "TuLun.WanQuanTu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.XianTuYuJianDanTu",
+            "target": "TuLun.YouXiangTuDeLianTongXing",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.XianTuYuJianDanTu",
+            "target": "TuLun.LinJieJuZhen",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.LinJieYuGuLiJieDian",
+            "target": "TuLun.JieDianDeDuShu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.LinJieYuGuLiJieDian",
+            "target": "TuLun.ErBuTu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.LinJieYuGuLiJieDian",
+            "target": "TuLun.LinJieJuZhen",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.LinJieYuGuLiJieDian",
+            "target": "TuLun.JieDianZhuoSe",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.FuQuanTu",
+            "target": "TuLun.ZuiDuanLu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.FuQuanTu",
+            "target": "TuLun.ZuiXiaoShengChengShu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.FuQuanTu",
+            "target": "TuLun.YuanYuHui",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.JieDianDeDuShu",
+            "target": "TuLun.WoShouDingLi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.JieDianDeDuShu",
+            "target": "TuLun.TuDeTongGou",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.JieDianDeDuShu",
+            "target": "TuLun.QuanDeCunZai",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.JieDianDeDuShu",
+            "target": "TuLun.YouXiangOuLaTu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.JieDianDeDuShu",
+            "target": "TuLun.HanMiErDunChongFenTiaoJian",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.JieDianDeDuShu",
+            "target": "TuLun.SeShuDeJie",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.JieDianDeDuShu",
+            "target": "TuLun.Shu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.JieDianDeDuShu",
+            "target": "TuLun.YuanYuHui",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.WoShouDingLi",
+            "target": "TuLun.OuLaTuPanDing",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.WoShouDingLi",
+            "target": "TuLun.SiSeDingLi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.WoShouDingLi",
+            "target": "TuLun.ShuYe",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.WanQuanTu",
+            "target": "TuLun.BuTu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.WanQuanTu",
+            "target": "TuLun.PingMianTuBianShu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.WanQuanTu",
+            "target": "TuLun.KuLaTuoFuSiJiDingLi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.ErBuTu",
+            "target": "TuLun.ErBuTuPanDing",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.ErBuTu",
+            "target": "TuLun.HanMiErDunBiYaoTiaoJian",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.ErBuTu",
+            "target": "TuLun.PingMianTuBianShu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.ErBuTu",
+            "target": "TuLun.KuLaTuoFuSiJiDingLi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.ErBuTu",
+            "target": "TuLun.SeShuDeJie",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.ZiTu",
+            "target": "TuLun.LianTongTu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.ZiTu",
+            "target": "TuLun.KuLaTuoFuSiJiDingLi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.TuDeTongGou",
+            "target": "TuLun.KuLaTuoFuSiJiDingLi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.LuYuJi",
+            "target": "TuLun.HuiLuYuQuan",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.LuYuJi",
+            "target": "TuLun.LuChangYuJuLi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.LuYuJi",
+            "target": "TuLun.LianTongTu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.LuYuJi",
+            "target": "TuLun.GuanXiMiYuLu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.HuiLuYuQuan",
+            "target": "TuLun.QuanDeCunZai",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.HuiLuYuQuan",
+            "target": "TuLun.ErBuTuPanDing",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.HuiLuYuQuan",
+            "target": "TuLun.GeBian",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.HuiLuYuQuan",
+            "target": "TuLun.YouXiangTuDeLianTongXing",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.HuiLuYuQuan",
+            "target": "TuLun.OuLaTu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.HuiLuYuQuan",
+            "target": "TuLun.HanMiErDunTu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.HuiLuYuQuan",
+            "target": "TuLun.MianYuBianJie",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.HuiLuYuQuan",
+            "target": "TuLun.Shu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.LuChangYuJuLi",
+            "target": "TuLun.ErBuTuPanDing",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.LuChangYuJuLi",
+            "target": "TuLun.ZuiDuanLu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.LuChangYuJuLi",
+            "target": "TuLun.JuZhenMiYuLu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.LuChangYuJuLi",
+            "target": "TuLun.KeDaJuZhen",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.LianTongTu",
+            "target": "TuLun.GeDian",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.LianTongTu",
+            "target": "TuLun.GeBian",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.LianTongTu",
+            "target": "TuLun.YouXiangTuDeLianTongXing",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.LianTongTu",
+            "target": "TuLun.OuLaTuPanDing",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.LianTongTu",
+            "target": "TuLun.HanMiErDunBiYaoTiaoJian",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.LianTongTu",
+            "target": "TuLun.MianYuBianJie",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.LianTongTu",
+            "target": "TuLun.Shu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.GeBian",
+            "target": "TuLun.QuanYuGeJi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.YouXiangTuDeLianTongXing",
+            "target": "TuLun.KeDaJuZhen",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.YouXiangTuDeLianTongXing",
+            "target": "TuLun.YouXiangOuLaTu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.YouXiangTuDeLianTongXing",
+            "target": "TuLun.GenShu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.YouXiangTuDeLianTongXing",
+            "target": "TuLun.YuanYuHui",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.ZuiDuanLu",
+            "target": "TuLun.DiJieSiTeLaSuanFa",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.LinJieJuZhen",
+            "target": "TuLun.JuZhenMiYuLu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.LinJieJuZhen",
+            "target": "TuLun.KeDaJuZhen",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.LinJieJuZhen",
+            "target": "TuLun.KuaiSuBiBao",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.GuanXiMiYuLu",
+            "target": "TuLun.KuaiSuBiBao",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.OuLaTu",
+            "target": "TuLun.OuLaTuPanDing",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.OuLaTu",
+            "target": "TuLun.YouXiangOuLaTu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.HanMiErDunTu",
+            "target": "TuLun.HanMiErDunBiYaoTiaoJian",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.HanMiErDunTu",
+            "target": "TuLun.HanMiErDunChongFenTiaoJian",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.PingMianQianRu",
+            "target": "TuLun.MianYuBianJie",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.PingMianQianRu",
+            "target": "TuLun.KuLaTuoFuSiJiDingLi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.MianYuBianJie",
+            "target": "TuLun.OuLaGongShi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.MianYuBianJie",
+            "target": "TuLun.DuiOuTu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.OuLaGongShi",
+            "target": "TuLun.PingMianTuBianShu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.PingMianTuBianShu",
+            "target": "TuLun.SiSeDingLi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.JieDianZhuoSe",
+            "target": "TuLun.SeShuDeJie",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.JieDianZhuoSe",
+            "target": "TuLun.DuiOuTu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.JieDianZhuoSe",
+            "target": "TuLun.SiSeDingLi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.Shu",
+            "target": "TuLun.ShuYe",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.Shu",
+            "target": "TuLun.ShengChengShu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.Shu",
+            "target": "TuLun.GenShu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.ShengChengShu",
+            "target": "TuLun.QuanYuGeJi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.ShengChengShu",
+            "target": "TuLun.ZuiXiaoShengChengShu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.ZuiXiaoShengChengShu",
+            "target": "TuLun.KeLuSiKaErSuanFa",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.ZuiXiaoShengChengShu",
+            "target": "TuLun.PuLiMuSuanFa",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.GenShu",
+            "target": "TuLun.ZhengZeYuanShu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.ZhengZeYuanShu",
+            "target": "TuLun.ZuiYouErYuanShu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.ZhengZeYuanShu",
+            "target": "TuLun.QianZhuiMa",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.ZuiYouErYuanShu",
+            "target": "TuLun.HaFuManSuanFa",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.YuanYuHui",
+            "target": "TuLun.LiuYuZuiDaLiu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.LiuYuZuiDaLiu",
+            "target": "TuLun.GeYuGeRongLiang",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.LiuYuZuiDaLiu",
+            "target": "TuLun.KeZengZhiDaoLu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.GeYuGeRongLiang",
+            "target": "TuLun.ZuiDaLiuZuiXiaoGe",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.KeZengZhiDaoLu",
+            "target": "TuLun.ZuiDaLiuZuiXiaoGe",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.ZuiDaLiuZuiXiaoGe",
+            "target": "TuLun.BiaoJiFa",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "TuLun.WanQuanTu",
+            "target": "TuLun.ErBuTu",
+            "relation": "related"
+        },
+        {
+            "source": "TuLun.ErBuTu",
+            "target": "TuLun.WanQuanTu",
+            "relation": "related"
+        },
+        {
+            "source": "TuLun.ZiTu",
+            "target": "TuLun.BuTu",
+            "relation": "related"
+        },
+        {
+            "source": "TuLun.BuTu",
+            "target": "TuLun.ZiTu",
+            "relation": "related"
+        },
+        {
+            "source": "TuLun.BuTu",
+            "target": "TuLun.LianTongTu",
+            "relation": "related"
+        },
+        {
+            "source": "TuLun.LianTongTu",
+            "target": "TuLun.BuTu",
+            "relation": "related"
+        },
+        {
+            "source": "TuLun.GeDian",
+            "target": "TuLun.GeBian",
+            "relation": "related"
+        },
+        {
+            "source": "TuLun.GeBian",
+            "target": "TuLun.GeDian",
+            "relation": "related"
+        },
+        {
+            "source": "TuLun.JuZhenMiYuLu",
+            "target": "TuLun.KeDaJuZhen",
+            "relation": "related"
+        },
+        {
+            "source": "TuLun.KeDaJuZhen",
+            "target": "TuLun.JuZhenMiYuLu",
+            "relation": "related"
+        },
+        {
+            "source": "TuLun.KeDaJuZhen",
+            "target": "TuLun.GuanXiMiYuLu",
+            "relation": "related"
+        },
+        {
+            "source": "TuLun.GuanXiMiYuLu",
+            "target": "TuLun.KeDaJuZhen",
+            "relation": "related"
+        },
+        {
+            "source": "TuLun.KeDaJuZhen",
+            "target": "TuLun.KuaiSuBiBao",
+            "relation": "related"
+        },
+        {
+            "source": "TuLun.KuaiSuBiBao",
+            "target": "TuLun.KeDaJuZhen",
+            "relation": "related"
+        },
+        {
+            "source": "TuLun.OuLaTu",
+            "target": "TuLun.HanMiErDunTu",
+            "relation": "related"
+        },
+        {
+            "source": "TuLun.HanMiErDunTu",
+            "target": "TuLun.OuLaTu",
+            "relation": "related"
+        },
+        {
+            "source": "TuLun.OuLaTuPanDing",
+            "target": "TuLun.YouXiangOuLaTu",
+            "relation": "related"
+        },
+        {
+            "source": "TuLun.YouXiangOuLaTu",
+            "target": "TuLun.OuLaTuPanDing",
+            "relation": "related"
+        },
+        {
+            "source": "TuLun.HanMiErDunBiYaoTiaoJian",
+            "target": "TuLun.HanMiErDunChongFenTiaoJian",
+            "relation": "related"
+        },
+        {
+            "source": "TuLun.HanMiErDunChongFenTiaoJian",
+            "target": "TuLun.HanMiErDunBiYaoTiaoJian",
+            "relation": "related"
+        },
+        {
+            "source": "TuLun.PingMianTuBianShu",
+            "target": "TuLun.KuLaTuoFuSiJiDingLi",
+            "relation": "related"
+        },
+        {
+            "source": "TuLun.KuLaTuoFuSiJiDingLi",
+            "target": "TuLun.PingMianTuBianShu",
+            "relation": "related"
+        },
+        {
+            "source": "TuLun.ErBuTuPanDing",
+            "target": "TuLun.SeShuDeJie",
+            "relation": "related"
+        },
+        {
+            "source": "TuLun.SeShuDeJie",
+            "target": "TuLun.ErBuTuPanDing",
+            "relation": "related"
+        },
+        {
+            "source": "TuLun.DuiOuTu",
+            "target": "TuLun.SiSeDingLi",
+            "relation": "related"
+        },
+        {
+            "source": "TuLun.SiSeDingLi",
+            "target": "TuLun.DuiOuTu",
+            "relation": "related"
+        },
+        {
+            "source": "TuLun.Shu",
+            "target": "TuLun.GeBian",
+            "relation": "related"
+        },
+        {
+            "source": "TuLun.GeBian",
+            "target": "TuLun.Shu",
+            "relation": "related"
+        },
+        {
+            "source": "TuLun.KeLuSiKaErSuanFa",
+            "target": "TuLun.PuLiMuSuanFa",
+            "relation": "related"
+        },
+        {
+            "source": "TuLun.PuLiMuSuanFa",
+            "target": "TuLun.KeLuSiKaErSuanFa",
+            "relation": "related"
+        },
+        {
+            "source": "TuLun.HaFuManSuanFa",
+            "target": "TuLun.QianZhuiMa",
+            "relation": "related"
+        },
+        {
+            "source": "TuLun.QianZhuiMa",
+            "target": "TuLun.HaFuManSuanFa",
+            "relation": "related"
+        },
+        {
+            "source": "TuLun.GeBian",
+            "target": "TuLun.GeYuGeRongLiang",
+            "relation": "related"
+        },
+        {
+            "source": "TuLun.GeYuGeRongLiang",
+            "target": "TuLun.GeBian",
+            "relation": "related"
         }
     ]
 }

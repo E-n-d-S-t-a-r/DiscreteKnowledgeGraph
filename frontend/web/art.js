@@ -1,6 +1,6 @@
 import { icon, escapeHtml } from "./icons.js";
 
-const symbols = {JiHeLun: "sets", LuoJiLun: "logic", HanShu: "func", TuLun: "network"};
+const symbols = {JiHeLun: "sets", ShuLiLuoJi: "logic", HanShu: "func", TuLun: "network"};
 
 export const levels = {course:"课程",chapter:"章节",section:"小节",concept:"知识点"};
 

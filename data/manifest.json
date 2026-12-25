@@ -5,6 +5,7 @@
         "modules/TuLun.json",
         "modules/HanShu.json",
         "modules/JiHeLun.json",
-        "modules/ShuLiLuoJi.json"
+        "modules/ShuLiLuoJi.json",
+        "crosslink.json"
     ]
 }

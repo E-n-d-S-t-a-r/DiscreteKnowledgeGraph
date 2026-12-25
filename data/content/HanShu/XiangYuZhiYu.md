@@ -1,13 +1,9 @@
-## 从一个元素到一个集合
+## 定义 4.1.2
 
-给定 $f:X\to Y$，若 $f(x)=y$，则 $y$ 是 $x$ 的像，$x$ 是 $y$ 的一个原像。对于 $S\subseteq X$，把其中每个元素的像收集起来，得到
+设 $f$ 为从集合 $X$ 到 $Y$ 的函数，任取 $x\in X$，若 $\langle x,y\rangle\in f$，则称 $y$ 为 $x$ 在 $f$ 下的函数值或像，记为 $f(x)=y$，而 $x$ 称为 $y$ 的原像。
 
+若 $X'\subseteq X$，称 $f(X')=\{f(x)\mid x\in X'\}$ 为 $X'$ 的像。特别地，整个前域的像 $f(X)$ 称为函数的值域。
 $$
-f(S)=\{f(x)\mid x\in S\}.
+\operatorname{dom}f=X,\qquad\operatorname{ran}f=f(X)\subseteq Y.
 $$
-
-定义域 $\operatorname{dom} f=X$，值域 $\operatorname{ran} f=f(X)$。陪域 $Y$ 中可以有取不到的元素。
-
-## 例子
-
-令 $f:\mathbb Z\to\mathbb Z$，$f(x)=x^2$。集合 $\{-2,1,2\}$ 的像是 $\{1,4\}$。两个不同的原像 $-2,2$ 贡献同一个值 $4$，而 $-1$ 没有原像。
+集合 $Y$ 称为陪域。

@@ -1,19 +1,11 @@
-## 幂集的势严格更大
+## 定理 4.6.6（康托尔定理）
 
-用 $\mathcal P(M)$ 表示 $M$ 的所有子集组成的集合。对任意集合 $M$，都有
-
-$$
-|M|<|\mathcal P(M)|.
-$$
+设 $M$ 是一集合，则 $|M|<|\mathcal P(M)|$。
 
 ## 证明
 
-映射 $x\mapsto\{x\}$ 是单射。接下来只需排除满射。
-
-任给 $g:M\to\mathcal P(M)$，构造子集 $S=\{x\in M\mid x\notin g(x)\}$。若存在 $s$ 使 $g(s)=S$，代入定义就得到
-
+令 $f(a)=\{a\}$，则 $f:M\to\mathcal P(M)$ 为单射。再设 $g:M\to\mathcal P(M)$ 为任意函数，令
 $$
-s\in S\iff s\notin S.
+S=\{x\in M\mid x\notin g(x)\}.
 $$
-
-矛盾说明 $S$ 一定被遗漏。因此即使集合已经无限，取幂集仍能得到更大的基数，不存在最大的基数。
+若 $g$ 为满射，则存在 $m\in M$ 使 $g(m)=S$。由 $S$ 的定义得 $m\in S$ 当且仅当 $m\notin S$，矛盾。故不存在这样的满射，结论成立。

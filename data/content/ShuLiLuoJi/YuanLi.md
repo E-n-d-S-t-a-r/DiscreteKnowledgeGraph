@@ -1,21 +1,10 @@
-# 对偶原理
+## 定理 1.5.1
 
-## 概念与条件
-
-等价式两边同时取对偶，仍得到等价式。原因是对偶式可通过反转输入真值并反转输出真值来计算。
-
+若 $A^*$ 为 $A$ 的对偶式，则
 $$
-A^*(P_1,\ldots,P_n)\equiv\neg A(\neg P_1,\ldots,\neg P_n)
+\neg A(P_1,\ldots,P_n)\Leftrightarrow A^*(\neg P_1,\ldots,\neg P_n).
 $$
 
-## 示例与推导
+## 定理 1.5.2（对偶原理）
 
-已知 $P\lor(P\land Q)\equiv P$，两侧同时取对偶，得到 $P\land(P\lor Q)\equiv P$。由一条吸收律即可导出另一条。
-
-## 辨析
-
-若原关系是单向蕴含，取对偶后方向反转。例如 $P\land Q\models P$ 对应 $P\models P\lor Q$。
-
-## 知识来源
-
-武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.5，书内第25–26页。
+若 $A\Leftrightarrow B$，则 $A^*\Leftrightarrow B^*$。若 $A\Rightarrow B$，则 $B^*\Rightarrow A^*$。注意取对偶后蕴含方向反向。

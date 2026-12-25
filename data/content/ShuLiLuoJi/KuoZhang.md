@@ -1,21 +1,13 @@
-# 量词辖域扩张与收缩
+## 辖域的扩张与收缩
 
-## 概念与条件
-
-在非空论域上，若 $x$ 不在 $B$ 中自由出现，就能把量词移过与 $B$ 的合取或析取。移过条件式时，要区分前件和后件。
-
+设 $Q$ 中没有 $x$ 的自由出现，论域非空。令 $\mathcal Q$ 表示 $\forall$ 或 $\exists$，则对 $\land,\lor$ 均可作如下变换。
 $$
-(\forall x\,A(x))\to B\equiv\exists x(A(x)\to B)
+\begin{aligned}(\mathcal Q x\,P(x))\land Q&\Leftrightarrow\mathcal Q x(P(x)\land Q),\\(\mathcal Q x\,P(x))\lor Q&\Leftrightarrow\mathcal Q x(P(x)\lor Q).\end{aligned}
 $$
 
-## 示例与推导
+## 条件式的前件
 
-消去箭头得 $\neg\forall x A(x)\lor B$。将否定推入得 $(\exists x\neg A(x))\lor B$。因 $B$ 不含自由的 $x$，可移出量词，再恢复箭头得到右式。
-
-## 辨析
-
-前件带有隐含否定，因此移出时量词变种。后件移出不变种。若旁边有同名自由变元，先对量词换名。
-
-## 知识来源
-
-武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第2章 2.3，书内第51页。
+从条件式前件提出量词时，量词要改变。
+$$
+\begin{aligned}(\forall x\,P(x))\to Q&\Leftrightarrow\exists x(P(x)\to Q),\\(\exists x\,P(x))\to Q&\Leftrightarrow\forall x(P(x)\to Q).\end{aligned}
+$$

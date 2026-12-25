@@ -1,0 +1,377 @@
+{
+    "schema_version": "0.3",
+    "module_id": "crosslink",
+    "anchors": [],
+    "traces": [
+        {
+            "source": "ShuLiLuoJi.HeQu",
+            "target": "JiHeLun.JiHeYunSuan",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.XiQu",
+            "target": "JiHeLun.JiHeYunSuan",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.Fei",
+            "target": "JiHeLun.BuJiYuDuiChengCha",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.QuanCheng",
+            "target": "HanShu.HanShuDeDingYi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.CunZai",
+            "target": "HanShu.HanShuDeDingYi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.HeQu",
+            "target": "TuLun.KuaiSuBiBao",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.XiQu",
+            "target": "TuLun.KuaiSuBiBao",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.ErYuanGuanXiDingYi",
+            "target": "HanShu.HanShuDeDingYi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.DuoYuanJi",
+            "target": "HanShu.DuoYuanHanShu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.GuiNaDingYi",
+            "target": "HanShu.DiGuiDingYi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.GuanXiFuHe",
+            "target": "HanShu.FuHeHanShu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.DengJiaGuanXi",
+            "target": "HanShu.DengShiGuanXi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.NiGuanXi",
+            "target": "HanShu.NiHanShu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.JiHeYuMiJi",
+            "target": "HanShu.KangTuoDingLi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.YouXuDuiYuZhiJi",
+            "target": "TuLun.TuDeDingYi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.JiHeHuaFen",
+            "target": "TuLun.ErBuTu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.GuanXiBiaoShi",
+            "target": "TuLun.LinJieJuZhen",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.ChuanDiBiBao",
+            "target": "TuLun.KeDaJuZhen",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "JiHeLun.NiFuHeYuMi",
+            "target": "TuLun.GuanXiMiYuLu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.TeShuHanShuLei",
+            "target": "TuLun.TuDeTongGou",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.DeMoGen",
+            "target": "JiHeLun.JiHeHengDengShi",
+            "relation": "related"
+        },
+        {
+            "source": "JiHeLun.JiHeHengDengShi",
+            "target": "ShuLiLuoJi.DeMoGen",
+            "relation": "related"
+        },
+        {
+            "source": "ShuLiLuoJi.DingLv",
+            "target": "JiHeLun.JiHeHengDengShi",
+            "relation": "related"
+        },
+        {
+            "source": "JiHeLun.JiHeHengDengShi",
+            "target": "ShuLiLuoJi.DingLv",
+            "relation": "related"
+        },
+        {
+            "source": "ShuLiLuoJi.GongShi",
+            "target": "JiHeLun.GuiNaDingYi",
+            "relation": "related"
+        },
+        {
+            "source": "JiHeLun.GuiNaDingYi",
+            "target": "ShuLiLuoJi.GongShi",
+            "relation": "related"
+        },
+        {
+            "source": "ShuLiLuoJi.YuanLi",
+            "target": "JiHeLun.JiHeHengDengShi",
+            "relation": "related"
+        },
+        {
+            "source": "JiHeLun.JiHeHengDengShi",
+            "target": "ShuLiLuoJi.YuanLi",
+            "relation": "related"
+        },
+        {
+            "source": "ShuLiLuoJi.LiangFou",
+            "target": "JiHeLun.BuJiYuDuiChengCha",
+            "relation": "related"
+        },
+        {
+            "source": "JiHeLun.BuJiYuDuiChengCha",
+            "target": "ShuLiLuoJi.LiangFou",
+            "relation": "related"
+        },
+        {
+            "source": "ShuLiLuoJi.TiaoJianZhengMing",
+            "target": "JiHeLun.GuiNaFa",
+            "relation": "related"
+        },
+        {
+            "source": "JiHeLun.GuiNaFa",
+            "target": "ShuLiLuoJi.TiaoJianZhengMing",
+            "relation": "related"
+        },
+        {
+            "source": "ShuLiLuoJi.DuoChong",
+            "target": "HanShu.HanShuDeDingYi",
+            "relation": "related"
+        },
+        {
+            "source": "HanShu.HanShuDeDingYi",
+            "target": "ShuLiLuoJi.DuoChong",
+            "relation": "related"
+        },
+        {
+            "source": "ShuLiLuoJi.XianDing",
+            "target": "HanShu.TeShuHanShuLei",
+            "relation": "related"
+        },
+        {
+            "source": "HanShu.TeShuHanShuLei",
+            "target": "ShuLiLuoJi.XianDing",
+            "relation": "related"
+        },
+        {
+            "source": "ShuLiLuoJi.GuiMiu",
+            "target": "HanShu.GeChaoYuanLiJiBenXing",
+            "relation": "related"
+        },
+        {
+            "source": "HanShu.GeChaoYuanLiJiBenXing",
+            "target": "ShuLiLuoJi.GuiMiu",
+            "relation": "related"
+        },
+        {
+            "source": "ShuLiLuoJi.ZhenZhiHanShu",
+            "target": "TuLun.LinJieJuZhen",
+            "relation": "related"
+        },
+        {
+            "source": "TuLun.LinJieJuZhen",
+            "target": "ShuLiLuoJi.ZhenZhiHanShu",
+            "relation": "related"
+        },
+        {
+            "source": "ShuLiLuoJi.GuiMiu",
+            "target": "TuLun.SiSeDingLi",
+            "relation": "related"
+        },
+        {
+            "source": "TuLun.SiSeDingLi",
+            "target": "ShuLiLuoJi.GuiMiu",
+            "relation": "related"
+        },
+        {
+            "source": "JiHeLun.XiangDengGuanXi",
+            "target": "HanShu.HengDengHanShu",
+            "relation": "related"
+        },
+        {
+            "source": "HanShu.HengDengHanShu",
+            "target": "JiHeLun.XiangDengGuanXi",
+            "relation": "related"
+        },
+        {
+            "source": "JiHeLun.HuaFenYuDengJia",
+            "target": "HanShu.DengShiGuanXi",
+            "relation": "related"
+        },
+        {
+            "source": "HanShu.DengShiGuanXi",
+            "target": "JiHeLun.HuaFenYuDengJia",
+            "relation": "related"
+        },
+        {
+            "source": "JiHeLun.ShuXueGuiNaFa",
+            "target": "HanShu.QianTaoDiGui",
+            "relation": "related"
+        },
+        {
+            "source": "HanShu.QianTaoDiGui",
+            "target": "JiHeLun.ShuXueGuiNaFa",
+            "relation": "related"
+        },
+        {
+            "source": "JiHeLun.XianXu",
+            "target": "HanShu.JiShuSanQiXing",
+            "relation": "related"
+        },
+        {
+            "source": "HanShu.JiShuSanQiXing",
+            "target": "JiHeLun.XianXu",
+            "relation": "related"
+        },
+        {
+            "source": "JiHeLun.GuanXiBiaoShi",
+            "target": "TuLun.YouXiangTuDeLianTongXing",
+            "relation": "related"
+        },
+        {
+            "source": "TuLun.YouXiangTuDeLianTongXing",
+            "target": "JiHeLun.GuanXiBiaoShi",
+            "relation": "related"
+        },
+        {
+            "source": "JiHeLun.WoErXiaErSuanFa",
+            "target": "TuLun.KuaiSuBiBao",
+            "relation": "related"
+        },
+        {
+            "source": "TuLun.KuaiSuBiBao",
+            "target": "JiHeLun.WoErXiaErSuanFa",
+            "relation": "related"
+        },
+        {
+            "source": "JiHeLun.FuGaiYuHaSiTu",
+            "target": "TuLun.YouXiangTuDeLianTongXing",
+            "relation": "related"
+        },
+        {
+            "source": "TuLun.YouXiangTuDeLianTongXing",
+            "target": "JiHeLun.FuGaiYuHaSiTu",
+            "relation": "related"
+        },
+        {
+            "source": "JiHeLun.DengJiaGuanXi",
+            "target": "TuLun.LianTongTu",
+            "relation": "related"
+        },
+        {
+            "source": "TuLun.LianTongTu",
+            "target": "JiHeLun.DengJiaGuanXi",
+            "relation": "related"
+        },
+        {
+            "source": "JiHeLun.DengJiaGuanXi",
+            "target": "TuLun.TuDeTongGou",
+            "relation": "related"
+        },
+        {
+            "source": "TuLun.TuDeTongGou",
+            "target": "JiHeLun.DengJiaGuanXi",
+            "relation": "related"
+        },
+        {
+            "source": "JiHeLun.JiHeHuaFen",
+            "target": "TuLun.JieDianZhuoSe",
+            "relation": "related"
+        },
+        {
+            "source": "TuLun.JieDianZhuoSe",
+            "target": "JiHeLun.JiHeHuaFen",
+            "relation": "related"
+        },
+        {
+            "source": "JiHeLun.ShuXueGuiNaFa",
+            "target": "TuLun.Shu",
+            "relation": "related"
+        },
+        {
+            "source": "TuLun.Shu",
+            "target": "JiHeLun.ShuXueGuiNaFa",
+            "relation": "related"
+        },
+        {
+            "source": "JiHeLun.ShuXueGuiNaFa",
+            "target": "TuLun.OuLaGongShi",
+            "relation": "related"
+        },
+        {
+            "source": "TuLun.OuLaGongShi",
+            "target": "JiHeLun.ShuXueGuiNaFa",
+            "relation": "related"
+        },
+        {
+            "source": "HanShu.GeChaoYuanLiJiBenXing",
+            "target": "TuLun.JieDianDeDuShu",
+            "relation": "related"
+        },
+        {
+            "source": "TuLun.JieDianDeDuShu",
+            "target": "HanShu.GeChaoYuanLiJiBenXing",
+            "relation": "related"
+        },
+        {
+            "source": "HanShu.ZhiHuan",
+            "target": "TuLun.TuDeTongGou",
+            "relation": "related"
+        },
+        {
+            "source": "TuLun.TuDeTongGou",
+            "target": "HanShu.ZhiHuan",
+            "relation": "related"
+        },
+        {
+            "source": "HanShu.DiGuiDingYi",
+            "target": "TuLun.HaFuManSuanFa",
+            "relation": "related"
+        },
+        {
+            "source": "TuLun.HaFuManSuanFa",
+            "target": "HanShu.DiGuiDingYi",
+            "relation": "related"
+        },
+        {
+            "source": "HanShu.HanShuDeDingYi",
+            "target": "TuLun.JieDianZhuoSe",
+            "relation": "related"
+        },
+        {
+            "source": "TuLun.JieDianZhuoSe",
+            "target": "HanShu.HanShuDeDingYi",
+            "relation": "related"
+        }
+    ]
+}

@@ -1,21 +1,7 @@
-# 有限论域上的量词展开
+## 有限论域
 
-## 概念与条件
-
-有限论域可逐一枚举。全称量化展开为所有实例的合取，存在量化展开为所有实例的析取。
-
+若个体域 $D=\{a_1,a_2,\ldots,a_n\}$，则全称量化可用有限次合取表示，存在量化可用有限次析取表示。
 $$
-D=\{a,b\}:\quad\forall x\,P(x)\equiv P(a)\land P(b),\quad\exists x\,P(x)\equiv P(a)\lor P(b)
+\begin{aligned}\forall x\,P(x)&\Leftrightarrow P(a_1)\land\cdots\land P(a_n),\\\exists x\,P(x)&\Leftrightarrow P(a_1)\lor\cdots\lor P(a_n).\end{aligned}
 $$
-
-## 示例与推导
-
-展开 $\forall x\exists y\,R(x,y)$ 得 $(R(a,a)\lor R(a,b))\land(R(b,a)\lor R(b,b))$。每一行只需一个真项，两行选到的列可以不同。
-
-## 辨析
-
-先识别外层量词所对应的运算，再在每个括号中展开下一层。枚举时必须覆盖整个论域。
-
-## 知识来源
-
-武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第2章 2.1，书内第43–46页。
+这里要求所列个体穷尽整个论域。

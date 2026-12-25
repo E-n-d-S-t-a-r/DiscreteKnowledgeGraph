@@ -41,7 +41,7 @@
             "metadata": {
                 "chapter": "函数与无限集合",
                 "section": "4.1",
-                "source_ref": "武波等《离散数学》第2版，第4.1节，定义4.1.2，第118页"
+                "source_ref": "武波等《离散数学》第2版，第4.1节，定义4.1.2，第118–119页"
             }
         },
         {
@@ -52,7 +52,7 @@
             "metadata": {
                 "chapter": "函数与无限集合",
                 "section": "4.1",
-                "source_ref": "武波等《离散数学》第2版，第4.1节，例1–3，第119页"
+                "source_ref": "武波等《离散数学》第2版，第4.1节，例3，第119页"
             }
         },
         {
@@ -63,7 +63,7 @@
             "metadata": {
                 "chapter": "函数与无限集合",
                 "section": "4.1",
-                "source_ref": "武波等《离散数学》第2版，第4.1节，函数计数，第119页"
+                "source_ref": "武波等《离散数学》第2版，第4.1节，第119页"
             }
         },
         {
@@ -85,7 +85,7 @@
             "metadata": {
                 "chapter": "函数与无限集合",
                 "section": "4.1",
-                "source_ref": "武波等《离散数学》第2版，第4.1节，定义4.1.4，第120页"
+                "source_ref": "武波等《离散数学》第2版，第4.1节，定义4.1.4、例4，第120页"
             }
         },
         {
@@ -96,7 +96,7 @@
             "metadata": {
                 "chapter": "函数与无限集合",
                 "section": "4.1",
-                "source_ref": "武波等《离散数学》第2版，第4.1节，例5–6，第120页"
+                "source_ref": "武波等《离散数学》第2版，第4.1节，例5、例6，第120页"
             }
         },
         {
@@ -107,7 +107,7 @@
             "metadata": {
                 "chapter": "函数与无限集合",
                 "section": "4.1",
-                "source_ref": "武波等《离散数学》第2版，第4.1节，例7–8，第120–121页"
+                "source_ref": "武波等《离散数学》第2版，第4.1节，例7、例8，第120–121页"
             }
         },
         {
@@ -151,7 +151,7 @@
             "metadata": {
                 "chapter": "函数与无限集合",
                 "section": "4.2",
-                "source_ref": "武波等《离散数学》第2版，第4.2节，第4.2节例1，第123–124页"
+                "source_ref": "武波等《离散数学》第2版，第4.2节，例1，第123–124页"
             }
         },
         {
@@ -162,7 +162,7 @@
             "metadata": {
                 "chapter": "函数与无限集合",
                 "section": "4.2",
-                "source_ref": "武波等《离散数学》第2版，第4.2节，定理4.2.1–4.2.2，第124页"
+                "source_ref": "武波等《离散数学》第2版，第4.2节，定理4.2.1、定理4.2.2，第124页"
             }
         },
         {
@@ -195,7 +195,7 @@
             "metadata": {
                 "chapter": "函数与无限集合",
                 "section": "4.2",
-                "source_ref": "武波等《离散数学》第2版，第4.2节，定义4.2.4与例2，第124–125页"
+                "source_ref": "武波等《离散数学》第2版，第4.2节，定义4.2.4、例2，第124–125页"
             }
         },
         {
@@ -217,7 +217,8 @@
             "metadata": {
                 "chapter": "函数与无限集合",
                 "section": "4.3",
-                "source_ref": "武波等《离散数学》第2版，第4.3节，定理4.3.1，第126页"
+                "elective": true,
+                "source_ref": "武波等《离散数学》第2版，第4.3节，定理4.3.1、例1，第126页"
             }
         },
         {
@@ -228,7 +229,8 @@
             "metadata": {
                 "chapter": "函数与无限集合",
                 "section": "4.3",
-                "source_ref": "武波等《离散数学》第2版，第4.3节，定理4.3.2及推论，第127页"
+                "elective": true,
+                "source_ref": "武波等《离散数学》第2版，第4.3节，定理4.3.2，第127页"
             }
         },
         {
@@ -239,7 +241,8 @@
             "metadata": {
                 "chapter": "函数与无限集合",
                 "section": "4.3",
-                "source_ref": "武波等《离散数学》第2版，第4.3节，第4.3节例3–5，第126–128页"
+                "elective": true,
+                "source_ref": "武波等《离散数学》第2版，第4.3节，例2、例3，第126–127页"
             }
         },
         {
@@ -261,7 +264,7 @@
             "metadata": {
                 "chapter": "函数与无限集合",
                 "section": "4.4",
-                "source_ref": "武波等《离散数学》第2版，第4.4节，定义4.4.1、定理4.4.1，第128–129页"
+                "source_ref": "武波等《离散数学》第2版，第4.4节，定义4.4.1、定理4.4.1、例2，第128–129页"
             }
         },
         {
@@ -294,7 +297,7 @@
             "metadata": {
                 "chapter": "函数与无限集合",
                 "section": "4.4",
-                "source_ref": "武波等《离散数学》第2版，第4.4节，定理4.4.4与例3，第130–131页"
+                "source_ref": "武波等《离散数学》第2版，第4.4节，定理4.4.4，第130–131页"
             }
         },
         {
@@ -327,7 +330,7 @@
             "metadata": {
                 "chapter": "函数与无限集合",
                 "section": "4.4",
-                "source_ref": "武波等《离散数学》第2版，第4.4节，定理4.4.5–4.4.6，第131页"
+                "source_ref": "武波等《离散数学》第2版，第4.4节，定理4.4.6，第131页"
             }
         },
         {
@@ -349,7 +352,7 @@
             "metadata": {
                 "chapter": "函数与无限集合",
                 "section": "4.5",
-                "source_ref": "武波等《离散数学》第2版，第4.5节，定义4.5.1–4.5.2，第133–134页"
+                "source_ref": "武波等《离散数学》第2版，第4.5节，定义4.5.1、4.5.2、例1，第133–134页"
             }
         },
         {
@@ -382,7 +385,7 @@
             "metadata": {
                 "chapter": "函数与无限集合",
                 "section": "4.5",
-                "source_ref": "武波等《离散数学》第2版，第4.5节，定义4.5.4–4.5.5，第135页"
+                "source_ref": "武波等《离散数学》第2版，第4.5节，定义4.5.4、4.5.5、例3，第135页"
             }
         },
         {
@@ -404,7 +407,7 @@
             "metadata": {
                 "chapter": "函数与无限集合",
                 "section": "4.5",
-                "source_ref": "武波等《离散数学》第2版，第4.5节，定理4.5.6–4.5.7，第136页"
+                "source_ref": "武波等《离散数学》第2版，第4.5节，定理4.5.6、定理4.5.7，第136页"
             }
         },
         {
@@ -426,7 +429,7 @@
             "metadata": {
                 "chapter": "函数与无限集合",
                 "section": "4.5",
-                "source_ref": "武波等《离散数学》第2版，第4.5节，第4.5节例5，第137–138页"
+                "source_ref": "武波等《离散数学》第2版，第4.5节，例5，第137–138页"
             }
         },
         {
@@ -459,7 +462,7 @@
             "metadata": {
                 "chapter": "函数与无限集合",
                 "section": "4.5",
-                "source_ref": "武波等《离散数学》第2版，第4.5节，第4.5节例2、6–7，第133–134、138–139页"
+                "source_ref": "武波等《离散数学》第2版，第4.5节，例2，第133–134、138–139页"
             }
         },
         {
@@ -481,6 +484,7 @@
             "metadata": {
                 "chapter": "函数与无限集合",
                 "section": "4.6",
+                "elective": true,
                 "source_ref": "武波等《离散数学》第2版，第4.6节，定理4.6.1，第140页"
             }
         },
@@ -492,7 +496,8 @@
             "metadata": {
                 "chapter": "函数与无限集合",
                 "section": "4.6",
-                "source_ref": "武波等《离散数学》第2版，第4.6节，定理4.6.2，第140页"
+                "elective": true,
+                "source_ref": "武波等《离散数学》第2版，第4.6节，定理4.6.2、例1，第140页"
             }
         },
         {
@@ -503,7 +508,8 @@
             "metadata": {
                 "chapter": "函数与无限集合",
                 "section": "4.6",
-                "source_ref": "武波等《离散数学》第2版，第4.6节，定理4.6.4–4.6.5，第140–141页"
+                "elective": true,
+                "source_ref": "武波等《离散数学》第2版，第4.6节，定理4.6.4、定理4.6.5，第140–141页"
             }
         },
         {
@@ -514,7 +520,8 @@
             "metadata": {
                 "chapter": "函数与无限集合",
                 "section": "4.6",
-                "source_ref": "武波等《离散数学》第2版，第4.6节，定理4.6.3与连续统假设，第140–141页"
+                "elective": true,
+                "source_ref": "武波等《离散数学》第2版，第4.6节，定理4.6.3，第140–141页"
             }
         },
         {
@@ -525,6 +532,7 @@
             "metadata": {
                 "chapter": "函数与无限集合",
                 "section": "4.6",
+                "elective": true,
                 "source_ref": "武波等《离散数学》第2版，第4.6节，定理4.6.6，第141页"
             }
         },
@@ -536,7 +544,8 @@
             "metadata": {
                 "chapter": "函数与无限集合",
                 "section": "4.6",
-                "source_ref": "武波等《离散数学》第2版，第4.6节，第4.6节例2，第141页"
+                "elective": true,
+                "source_ref": "武波等《离散数学》第2版，第4.6节，例2，第141页"
             }
         }
     ],
@@ -562,19 +571,9 @@
             "relation": "contains"
         },
         {
-            "source": "HanShu.HanShuDeDingYi",
-            "target": "HanShu.XiangYuZhiYu",
-            "relation": "prerequisite"
-        },
-        {
             "source": "HanShu.JiBenHanShu",
             "target": "HanShu.LiangDingXing",
             "relation": "contains"
-        },
-        {
-            "source": "HanShu.HanShuDeDingYi",
-            "target": "HanShu.LiangDingXing",
-            "relation": "prerequisite"
         },
         {
             "source": "HanShu.JiBenHanShu",
@@ -582,19 +581,9 @@
             "relation": "contains"
         },
         {
-            "source": "HanShu.HanShuDeDingYi",
-            "target": "HanShu.HanShuJi",
-            "relation": "prerequisite"
-        },
-        {
             "source": "HanShu.JiBenHanShu",
             "target": "HanShu.HanShuXiangDeng",
             "relation": "contains"
-        },
-        {
-            "source": "HanShu.HanShuDeDingYi",
-            "target": "HanShu.HanShuXiangDeng",
-            "relation": "prerequisite"
         },
         {
             "source": "HanShu.JiBenHanShu",
@@ -602,44 +591,19 @@
             "relation": "contains"
         },
         {
-            "source": "HanShu.XiangYuZhiYu",
-            "target": "HanShu.DuoYuanHanShu",
-            "relation": "prerequisite"
-        },
-        {
             "source": "HanShu.JiBenHanShu",
             "target": "HanShu.DiGuiDingYi",
             "relation": "contains"
         },
         {
-            "source": "HanShu.LiangDingXing",
-            "target": "HanShu.DiGuiDingYi",
-            "relation": "prerequisite"
-        },
-        {
             "source": "HanShu.JiBenHanShu",
             "target": "HanShu.QianTaoDiGui",
             "relation": "contains"
         },
         {
-            "source": "HanShu.DiGuiDingYi",
-            "target": "HanShu.QianTaoDiGui",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "HanShu.DuoYuanHanShu",
-            "target": "HanShu.QianTaoDiGui",
-            "relation": "prerequisite"
-        },
-        {
             "source": "HanShu.JiBenHanShu",
             "target": "HanShu.DiGuiLiangDingXing",
             "relation": "contains"
-        },
-        {
-            "source": "HanShu.DiGuiDingYi",
-            "target": "HanShu.DiGuiLiangDingXing",
-            "relation": "prerequisite"
         },
         {
             "source": "HanShu.HanShu",
@@ -652,19 +616,9 @@
             "relation": "contains"
         },
         {
-            "source": "HanShu.XiangYuZhiYu",
-            "target": "HanShu.TeShuHanShuLei",
-            "relation": "prerequisite"
-        },
-        {
             "source": "HanShu.TeShuYingShe",
             "target": "HanShu.YingShePanDing",
             "relation": "contains"
-        },
-        {
-            "source": "HanShu.TeShuHanShuLei",
-            "target": "HanShu.YingShePanDing",
-            "relation": "prerequisite"
         },
         {
             "source": "HanShu.TeShuYingShe",
@@ -672,19 +626,9 @@
             "relation": "contains"
         },
         {
-            "source": "HanShu.TeShuHanShuLei",
-            "target": "HanShu.YouXianJiYingShe",
-            "relation": "prerequisite"
-        },
-        {
             "source": "HanShu.TeShuYingShe",
             "target": "HanShu.ChangHanShu",
             "relation": "contains"
-        },
-        {
-            "source": "HanShu.XiangYuZhiYu",
-            "target": "HanShu.ChangHanShu",
-            "relation": "prerequisite"
         },
         {
             "source": "HanShu.TeShuYingShe",
@@ -692,24 +636,9 @@
             "relation": "contains"
         },
         {
-            "source": "HanShu.HanShuDeDingYi",
-            "target": "HanShu.HengDengHanShu",
-            "relation": "prerequisite"
-        },
-        {
             "source": "HanShu.TeShuYingShe",
             "target": "HanShu.ZhiHuan",
             "relation": "contains"
-        },
-        {
-            "source": "HanShu.TeShuHanShuLei",
-            "target": "HanShu.ZhiHuan",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "HanShu.HengDengHanShu",
-            "target": "HanShu.ZhiHuan",
-            "relation": "prerequisite"
         },
         {
             "source": "HanShu.HanShu",
@@ -722,29 +651,14 @@
             "relation": "contains"
         },
         {
-            "source": "HanShu.YouXianJiYingShe",
-            "target": "HanShu.GeChaoYuanLiJiBenXing",
-            "relation": "prerequisite"
-        },
-        {
             "source": "HanShu.GeChaoYuanLi",
             "target": "HanShu.GuangYiGeChaoYuanLi",
             "relation": "contains"
         },
         {
-            "source": "HanShu.GeChaoYuanLiJiBenXing",
-            "target": "HanShu.GuangYiGeChaoYuanLi",
-            "relation": "prerequisite"
-        },
-        {
             "source": "HanShu.GeChaoYuanLi",
             "target": "HanShu.GouZaoGeChao",
             "relation": "contains"
-        },
-        {
-            "source": "HanShu.GuangYiGeChaoYuanLi",
-            "target": "HanShu.GouZaoGeChao",
-            "relation": "prerequisite"
         },
         {
             "source": "HanShu.HanShu",
@@ -757,44 +671,14 @@
             "relation": "contains"
         },
         {
-            "source": "HanShu.HanShuDeDingYi",
-            "target": "HanShu.FuHeHanShu",
-            "relation": "prerequisite"
-        },
-        {
             "source": "HanShu.FuHeHanShuHeNiHanShu",
             "target": "HanShu.HanShuDeMi",
             "relation": "contains"
         },
         {
-            "source": "HanShu.FuHeHanShu",
-            "target": "HanShu.HanShuDeMi",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "HanShu.HengDengHanShu",
-            "target": "HanShu.HanShuDeMi",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "HanShu.HanShuXiangDeng",
-            "target": "HanShu.HanShuDeMi",
-            "relation": "prerequisite"
-        },
-        {
             "source": "HanShu.FuHeHanShuHeNiHanShu",
             "target": "HanShu.FuHeDeXingZhi",
             "relation": "contains"
-        },
-        {
-            "source": "HanShu.FuHeHanShu",
-            "target": "HanShu.FuHeDeXingZhi",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "HanShu.TeShuHanShuLei",
-            "target": "HanShu.FuHeDeXingZhi",
-            "relation": "prerequisite"
         },
         {
             "source": "HanShu.FuHeHanShuHeNiHanShu",
@@ -802,29 +686,9 @@
             "relation": "contains"
         },
         {
-            "source": "HanShu.FuHeDeXingZhi",
-            "target": "HanShu.FuHeDeFanTui",
-            "relation": "prerequisite"
-        },
-        {
             "source": "HanShu.FuHeHanShuHeNiHanShu",
             "target": "HanShu.NiHanShu",
             "relation": "contains"
-        },
-        {
-            "source": "HanShu.FuHeHanShu",
-            "target": "HanShu.NiHanShu",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "HanShu.TeShuHanShuLei",
-            "target": "HanShu.NiHanShu",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "HanShu.HengDengHanShu",
-            "target": "HanShu.NiHanShu",
-            "relation": "prerequisite"
         },
         {
             "source": "HanShu.FuHeHanShuHeNiHanShu",
@@ -832,24 +696,9 @@
             "relation": "contains"
         },
         {
-            "source": "HanShu.XiangYuZhiYu",
-            "target": "HanShu.NiXiang",
-            "relation": "prerequisite"
-        },
-        {
             "source": "HanShu.FuHeHanShuHeNiHanShu",
             "target": "HanShu.FuHeDeNi",
             "relation": "contains"
-        },
-        {
-            "source": "HanShu.NiHanShu",
-            "target": "HanShu.FuHeDeNi",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "HanShu.FuHeDeXingZhi",
-            "target": "HanShu.FuHeDeNi",
-            "relation": "prerequisite"
         },
         {
             "source": "HanShu.HanShu",
@@ -862,29 +711,9 @@
             "relation": "contains"
         },
         {
-            "source": "HanShu.TeShuHanShuLei",
-            "target": "HanShu.JiShuYuDengShi",
-            "relation": "prerequisite"
-        },
-        {
             "source": "HanShu.KeShuYuBuKeShuJiHe",
             "target": "HanShu.DengShiGuanXi",
             "relation": "contains"
-        },
-        {
-            "source": "HanShu.JiShuYuDengShi",
-            "target": "HanShu.DengShiGuanXi",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "HanShu.NiHanShu",
-            "target": "HanShu.DengShiGuanXi",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "HanShu.FuHeDeXingZhi",
-            "target": "HanShu.DengShiGuanXi",
-            "relation": "prerequisite"
         },
         {
             "source": "HanShu.KeShuYuBuKeShuJiHe",
@@ -892,19 +721,9 @@
             "relation": "contains"
         },
         {
-            "source": "HanShu.JiShuYuDengShi",
-            "target": "HanShu.YouXianYuWuXian",
-            "relation": "prerequisite"
-        },
-        {
             "source": "HanShu.KeShuYuBuKeShuJiHe",
             "target": "HanShu.KeShuJi",
             "relation": "contains"
-        },
-        {
-            "source": "HanShu.YouXianYuWuXian",
-            "target": "HanShu.KeShuJi",
-            "relation": "prerequisite"
         },
         {
             "source": "HanShu.KeShuYuBuKeShuJiHe",
@@ -912,49 +731,19 @@
             "relation": "contains"
         },
         {
-            "source": "HanShu.KeShuJi",
-            "target": "HanShu.MeiJu",
-            "relation": "prerequisite"
-        },
-        {
             "source": "HanShu.KeShuYuBuKeShuJiHe",
             "target": "HanShu.ZiJiYuBingJi",
             "relation": "contains"
         },
         {
-            "source": "HanShu.MeiJu",
-            "target": "HanShu.ZiJiYuBingJi",
-            "relation": "prerequisite"
-        },
-        {
             "source": "HanShu.KeShuYuBuKeShuJiHe",
             "target": "HanShu.DuiJiaoXianMeiJu",
             "relation": "contains"
         },
         {
-            "source": "HanShu.MeiJu",
-            "target": "HanShu.DuiJiaoXianMeiJu",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "HanShu.DuoYuanHanShu",
-            "target": "HanShu.DuiJiaoXianMeiJu",
-            "relation": "prerequisite"
-        },
-        {
             "source": "HanShu.KeShuYuBuKeShuJiHe",
             "target": "HanShu.YouLiShuJi",
             "relation": "contains"
-        },
-        {
-            "source": "HanShu.DuiJiaoXianMeiJu",
-            "target": "HanShu.YouLiShuJi",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "HanShu.ZiJiYuBingJi",
-            "target": "HanShu.YouLiShuJi",
-            "relation": "prerequisite"
         },
         {
             "source": "HanShu.KeShuYuBuKeShuJiHe",
@@ -962,34 +751,14 @@
             "relation": "contains"
         },
         {
-            "source": "HanShu.DuiJiaoXianMeiJu",
-            "target": "HanShu.KeShuBing",
-            "relation": "prerequisite"
-        },
-        {
             "source": "HanShu.KeShuYuBuKeShuJiHe",
             "target": "HanShu.BuKeShuJi",
             "relation": "contains"
         },
         {
-            "source": "HanShu.MeiJu",
-            "target": "HanShu.BuKeShuJi",
-            "relation": "prerequisite"
-        },
-        {
             "source": "HanShu.KeShuYuBuKeShuJiHe",
             "target": "HanShu.LianXuTongDeShi",
             "relation": "contains"
-        },
-        {
-            "source": "HanShu.BuKeShuJi",
-            "target": "HanShu.LianXuTongDeShi",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "HanShu.DengShiGuanXi",
-            "target": "HanShu.LianXuTongDeShi",
-            "relation": "prerequisite"
         },
         {
             "source": "HanShu.HanShu",
@@ -1002,28 +771,238 @@
             "relation": "contains"
         },
         {
+            "source": "HanShu.JiShuDeBiJiao",
+            "target": "HanShu.ShuangXiangDanShe",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.JiShuDeBiJiao",
+            "target": "HanShu.ZuiXiaoWuXianJiShu",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.JiShuDeBiJiao",
+            "target": "HanShu.JiShuDeCengCi",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.JiShuDeBiJiao",
+            "target": "HanShu.KangTuoDingLi",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.JiShuDeBiJiao",
+            "target": "HanShu.ZiRanShuJiDeMiJi",
+            "relation": "contains"
+        },
+        {
+            "source": "HanShu.HanShuDeDingYi",
+            "target": "HanShu.XiangYuZhiYu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.HanShuDeDingYi",
+            "target": "HanShu.LiangDingXing",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.HanShuDeDingYi",
+            "target": "HanShu.HanShuJi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.HanShuDeDingYi",
+            "target": "HanShu.HanShuXiangDeng",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.HanShuDeDingYi",
+            "target": "HanShu.HengDengHanShu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.HanShuDeDingYi",
+            "target": "HanShu.FuHeHanShu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.XiangYuZhiYu",
+            "target": "HanShu.DuoYuanHanShu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.XiangYuZhiYu",
+            "target": "HanShu.TeShuHanShuLei",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.XiangYuZhiYu",
+            "target": "HanShu.ChangHanShu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.XiangYuZhiYu",
+            "target": "HanShu.NiXiang",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.LiangDingXing",
+            "target": "HanShu.DiGuiDingYi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.HanShuXiangDeng",
+            "target": "HanShu.HanShuDeMi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.DuoYuanHanShu",
+            "target": "HanShu.QianTaoDiGui",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.DuoYuanHanShu",
+            "target": "HanShu.DuiJiaoXianMeiJu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.DiGuiDingYi",
+            "target": "HanShu.QianTaoDiGui",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.DiGuiDingYi",
+            "target": "HanShu.DiGuiLiangDingXing",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.TeShuHanShuLei",
+            "target": "HanShu.YingShePanDing",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.TeShuHanShuLei",
+            "target": "HanShu.YouXianJiYingShe",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.TeShuHanShuLei",
+            "target": "HanShu.ZhiHuan",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.TeShuHanShuLei",
+            "target": "HanShu.FuHeDeXingZhi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.TeShuHanShuLei",
+            "target": "HanShu.NiHanShu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.TeShuHanShuLei",
+            "target": "HanShu.JiShuYuDengShi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.YouXianJiYingShe",
+            "target": "HanShu.GeChaoYuanLiJiBenXing",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.HengDengHanShu",
+            "target": "HanShu.ZhiHuan",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.HengDengHanShu",
+            "target": "HanShu.HanShuDeMi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.HengDengHanShu",
+            "target": "HanShu.NiHanShu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.GeChaoYuanLiJiBenXing",
+            "target": "HanShu.GuangYiGeChaoYuanLi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.GeChaoYuanLiJiBenXing",
+            "target": "HanShu.GouZaoGeChao",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.FuHeHanShu",
+            "target": "HanShu.HanShuDeMi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.FuHeHanShu",
+            "target": "HanShu.FuHeDeXingZhi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.FuHeHanShu",
+            "target": "HanShu.NiHanShu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.FuHeDeXingZhi",
+            "target": "HanShu.FuHeDeFanTui",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.FuHeDeXingZhi",
+            "target": "HanShu.FuHeDeNi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.FuHeDeXingZhi",
+            "target": "HanShu.DengShiGuanXi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.NiHanShu",
+            "target": "HanShu.FuHeDeNi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.NiHanShu",
+            "target": "HanShu.DengShiGuanXi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.JiShuYuDengShi",
+            "target": "HanShu.DengShiGuanXi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.JiShuYuDengShi",
+            "target": "HanShu.YouXianYuWuXian",
+            "relation": "prerequisite"
+        },
+        {
             "source": "HanShu.JiShuYuDengShi",
             "target": "HanShu.JiShuSanQiXing",
             "relation": "prerequisite"
         },
         {
-            "source": "HanShu.JiShuDeBiJiao",
-            "target": "HanShu.ShuangXiangDanShe",
-            "relation": "contains"
-        },
-        {
-            "source": "HanShu.JiShuSanQiXing",
-            "target": "HanShu.ShuangXiangDanShe",
+            "source": "HanShu.DengShiGuanXi",
+            "target": "HanShu.LianXuTongDeShi",
             "relation": "prerequisite"
         },
         {
-            "source": "HanShu.JiShuDeBiJiao",
-            "target": "HanShu.ZuiXiaoWuXianJiShu",
-            "relation": "contains"
+            "source": "HanShu.YouXianYuWuXian",
+            "target": "HanShu.KeShuJi",
+            "relation": "prerequisite"
         },
         {
-            "source": "HanShu.JiShuSanQiXing",
-            "target": "HanShu.ZuiXiaoWuXianJiShu",
+            "source": "HanShu.KeShuJi",
+            "target": "HanShu.MeiJu",
             "relation": "prerequisite"
         },
         {
@@ -1032,13 +1011,38 @@
             "relation": "prerequisite"
         },
         {
-            "source": "HanShu.JiShuDeBiJiao",
-            "target": "HanShu.JiShuDeCengCi",
-            "relation": "contains"
+            "source": "HanShu.MeiJu",
+            "target": "HanShu.ZiJiYuBingJi",
+            "relation": "prerequisite"
         },
         {
-            "source": "HanShu.ZuiXiaoWuXianJiShu",
-            "target": "HanShu.JiShuDeCengCi",
+            "source": "HanShu.MeiJu",
+            "target": "HanShu.DuiJiaoXianMeiJu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.MeiJu",
+            "target": "HanShu.BuKeShuJi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.ZiJiYuBingJi",
+            "target": "HanShu.YouLiShuJi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.DuiJiaoXianMeiJu",
+            "target": "HanShu.YouLiShuJi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.DuiJiaoXianMeiJu",
+            "target": "HanShu.KeShuBing",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.BuKeShuJi",
+            "target": "HanShu.LianXuTongDeShi",
             "relation": "prerequisite"
         },
         {
@@ -1047,9 +1051,19 @@
             "relation": "prerequisite"
         },
         {
-            "source": "HanShu.JiShuDeBiJiao",
-            "target": "HanShu.KangTuoDingLi",
-            "relation": "contains"
+            "source": "HanShu.LianXuTongDeShi",
+            "target": "HanShu.ZiRanShuJiDeMiJi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.JiShuSanQiXing",
+            "target": "HanShu.ShuangXiangDanShe",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "HanShu.JiShuSanQiXing",
+            "target": "HanShu.ZuiXiaoWuXianJiShu",
+            "relation": "prerequisite"
         },
         {
             "source": "HanShu.JiShuSanQiXing",
@@ -1057,18 +1071,13 @@
             "relation": "prerequisite"
         },
         {
-            "source": "HanShu.JiShuDeBiJiao",
-            "target": "HanShu.ZiRanShuJiDeMiJi",
-            "relation": "contains"
-        },
-        {
             "source": "HanShu.ShuangXiangDanShe",
             "target": "HanShu.ZiRanShuJiDeMiJi",
             "relation": "prerequisite"
         },
         {
-            "source": "HanShu.LianXuTongDeShi",
-            "target": "HanShu.ZiRanShuJiDeMiJi",
+            "source": "HanShu.ZuiXiaoWuXianJiShu",
+            "target": "HanShu.JiShuDeCengCi",
             "relation": "prerequisite"
         },
         {
@@ -1077,13 +1086,18 @@
             "relation": "prerequisite"
         },
         {
-            "source": "HanShu.XiangYuZhiYu",
-            "target": "HanShu.NiXiang",
+            "source": "HanShu.NiXiang",
+            "target": "HanShu.XiangYuZhiYu",
             "relation": "related"
         },
         {
             "source": "HanShu.NiXiang",
             "target": "HanShu.NiHanShu",
+            "relation": "related"
+        },
+        {
+            "source": "HanShu.NiHanShu",
+            "target": "HanShu.NiXiang",
             "relation": "related"
         },
         {
@@ -1093,7 +1107,17 @@
         },
         {
             "source": "HanShu.ZhiHuan",
+            "target": "HanShu.HanShuJi",
+            "relation": "related"
+        },
+        {
+            "source": "HanShu.ZhiHuan",
             "target": "HanShu.HanShuDeMi",
+            "relation": "related"
+        },
+        {
+            "source": "HanShu.HanShuDeMi",
+            "target": "HanShu.ZhiHuan",
             "relation": "related"
         },
         {
@@ -1102,8 +1126,18 @@
             "relation": "related"
         },
         {
+            "source": "HanShu.DiGuiLiangDingXing",
+            "target": "HanShu.LiangDingXing",
+            "relation": "related"
+        },
+        {
             "source": "HanShu.GouZaoGeChao",
             "target": "HanShu.YouXianJiYingShe",
+            "relation": "related"
+        },
+        {
+            "source": "HanShu.YouXianJiYingShe",
+            "target": "HanShu.GouZaoGeChao",
             "relation": "related"
         },
         {
@@ -1112,8 +1146,18 @@
             "relation": "related"
         },
         {
+            "source": "HanShu.NiHanShu",
+            "target": "HanShu.FuHeDeFanTui",
+            "relation": "related"
+        },
+        {
             "source": "HanShu.DuiJiaoXianMeiJu",
             "target": "HanShu.BuKeShuJi",
+            "relation": "related"
+        },
+        {
+            "source": "HanShu.BuKeShuJi",
+            "target": "HanShu.DuiJiaoXianMeiJu",
             "relation": "related"
         },
         {
@@ -1122,8 +1166,18 @@
             "relation": "related"
         },
         {
+            "source": "HanShu.YouLiShuJi",
+            "target": "HanShu.KeShuBing",
+            "relation": "related"
+        },
+        {
             "source": "HanShu.ShuangXiangDanShe",
             "target": "HanShu.LianXuTongDeShi",
+            "relation": "related"
+        },
+        {
+            "source": "HanShu.LianXuTongDeShi",
+            "target": "HanShu.ShuangXiangDanShe",
             "relation": "related"
         },
         {
@@ -1132,8 +1186,38 @@
             "relation": "related"
         },
         {
+            "source": "HanShu.KangTuoDingLi",
+            "target": "HanShu.BuKeShuJi",
+            "relation": "related"
+        },
+        {
             "source": "HanShu.ZiRanShuJiDeMiJi",
             "target": "HanShu.JiShuDeCengCi",
+            "relation": "related"
+        },
+        {
+            "source": "HanShu.JiShuDeCengCi",
+            "target": "HanShu.ZiRanShuJiDeMiJi",
+            "relation": "related"
+        },
+        {
+            "source": "HanShu.ChangHanShu",
+            "target": "HanShu.HengDengHanShu",
+            "relation": "related"
+        },
+        {
+            "source": "HanShu.HengDengHanShu",
+            "target": "HanShu.ChangHanShu",
+            "relation": "related"
+        },
+        {
+            "source": "HanShu.GuangYiGeChaoYuanLi",
+            "target": "HanShu.GouZaoGeChao",
+            "relation": "related"
+        },
+        {
+            "source": "HanShu.GouZaoGeChao",
+            "target": "HanShu.GuangYiGeChaoYuanLi",
             "relation": "related"
         }
     ]

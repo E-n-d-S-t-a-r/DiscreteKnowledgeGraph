@@ -1,15 +1,11 @@
-## 为有序对编号
+## 定理 4.5.8
 
-要列出 $\mathbb N\times\mathbb N$，不能先把第一行全部列完。改按 $m+n$ 从小到大分组，同组内按 $m$ 递增排列。
+$\mathbb N$ 是自然数集合，$\mathbb N\times\mathbb N$ 是可数集。
 
-开头依次为 $(0,0),(0,1),(1,0),(0,2),(1,1),(2,0)$。
+## 证明
 
-## 编号公式
-
-设 $t=m+n$。前面各组共有 $1+2+\cdots+t$ 项，本组从零开始的偏移为 $m$，所以
-
+将序偶 $\langle m,n\rangle$ 置于第 $m$ 行第 $n$ 列，从 $0$ 开始编号。按 $m+n$ 由小到大逐条斜线排列，同一斜线上按 $m$ 递增排列。
 $$
-p(m,n)=\frac{t(t+1)}2+m.
+\langle0,0\rangle,\langle0,1\rangle,\langle1,0\rangle,\langle0,2\rangle,\langle1,1\rangle,\langle2,0\rangle,\ldots
 $$
-
-例如 $p(1,2)=7$。每组占据一段连续编号，各段首尾相接。因此既无重复也无遗漏。
+每条斜线只有有限项，每个序偶恰出现一次。

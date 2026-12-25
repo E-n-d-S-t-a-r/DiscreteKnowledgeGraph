@@ -4,11 +4,11 @@
     "anchors": [
         {
             "id": "ShuLiLuoJi.ShuLiLuoJi",
-            "type": "teleport",
             "name": "数理逻辑",
+            "type": "teleport",
             "metadata": {
-                "chapter": "第1章、第2章",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）书内第1–61页"
+                "chapter": "数理逻辑",
+                "source_ref": "武波等《离散数学》第2版，第1、2章，第1–61页"
             }
         },
         {
@@ -17,8 +17,7 @@
             "type": "teleport",
             "metadata": {
                 "chapter": "命题逻辑",
-                "section": "命题逻辑",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 命题逻辑，书内第1–40页"
+                "source_ref": "武波等《离散数学》第2版，第1章，第1–40页"
             }
         },
         {
@@ -28,96 +27,97 @@
             "metadata": {
                 "chapter": "命题逻辑",
                 "section": "1.1",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.1，书内第1–6页"
+                "elective": false,
+                "source_ref": "武波等《离散数学》第2版，第1.1节，第1–6页"
             }
         },
         {
             "id": "ShuLiLuoJi.MingTi",
             "name": "命题与真值",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/MingTi.md",
             "metadata": {
                 "chapter": "命题逻辑",
                 "section": "1.1",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.1，书内第1–2页"
-            },
-            "content_file": "content/ShuLiLuoJi/MingTi.md"
+                "source_ref": "武波等《离散数学》第2版，第1.1节，定义1.1.1、例1，第1–2页"
+            }
         },
         {
             "id": "ShuLiLuoJi.FuHe",
             "name": "简单命题与复合命题",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/FuHe.md",
             "metadata": {
                 "chapter": "命题逻辑",
                 "section": "1.1",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.1，书内第2页"
-            },
-            "content_file": "content/ShuLiLuoJi/FuHe.md"
+                "source_ref": "武波等《离散数学》第2版，第1.1节，第2页"
+            }
         },
         {
             "id": "ShuLiLuoJi.Fei",
             "name": "否定",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/Fei.md",
             "metadata": {
                 "chapter": "命题逻辑",
                 "section": "1.1",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.1，书内第2–3页"
-            },
-            "content_file": "content/ShuLiLuoJi/Fei.md"
+                "source_ref": "武波等《离散数学》第2版，第1.1节，定义1.1.2，第2–3页"
+            }
         },
         {
             "id": "ShuLiLuoJi.HeQu",
             "name": "合取",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/HeQu.md",
             "metadata": {
                 "chapter": "命题逻辑",
                 "section": "1.1",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.1，书内第3页"
-            },
-            "content_file": "content/ShuLiLuoJi/HeQu.md"
+                "source_ref": "武波等《离散数学》第2版，第1.1节，定义1.1.3、例4，第3页"
+            }
         },
         {
             "id": "ShuLiLuoJi.XiQu",
             "name": "析取",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/XiQu.md",
             "metadata": {
                 "chapter": "命题逻辑",
                 "section": "1.1",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.1，书内第3–4页"
-            },
-            "content_file": "content/ShuLiLuoJi/XiQu.md"
+                "source_ref": "武波等《离散数学》第2版，第1.1节，定义1.1.4，第3–4页"
+            }
         },
         {
             "id": "ShuLiLuoJi.TiaoJian",
             "name": "条件命题与充分必要条件",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/TiaoJian.md",
             "metadata": {
                 "chapter": "命题逻辑",
                 "section": "1.1",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.1，书内第4–5页"
-            },
-            "content_file": "content/ShuLiLuoJi/TiaoJian.md"
+                "source_ref": "武波等《离散数学》第2版，第1.1节，定义1.1.5，第4–5页"
+            }
         },
         {
             "id": "ShuLiLuoJi.NiFou",
             "name": "逆命题、否命题与逆否命题",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/NiFou.md",
             "metadata": {
                 "chapter": "命题逻辑",
                 "section": "1.1",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.1，书内第5页"
-            },
-            "content_file": "content/ShuLiLuoJi/NiFou.md"
+                "source_ref": "武波等《离散数学》第2版，第1.1节，第5页"
+            }
         },
         {
             "id": "ShuLiLuoJi.Shuang",
             "name": "双条件命题",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/Shuang.md",
             "metadata": {
                 "chapter": "命题逻辑",
                 "section": "1.1",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.1，书内第5页"
-            },
-            "content_file": "content/ShuLiLuoJi/Shuang.md"
+                "source_ref": "武波等《离散数学》第2版，第1.1节，定义1.1.6、例10，第5页"
+            }
         },
         {
             "id": "ShuLiLuoJi.Di1Zhang2Jie",
@@ -126,63 +126,64 @@
             "metadata": {
                 "chapter": "命题逻辑",
                 "section": "1.2",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.2，书内第7–12页"
+                "elective": false,
+                "source_ref": "武波等《离散数学》第2版，第1.2节，第7–12页"
             }
         },
         {
             "id": "ShuLiLuoJi.BianYuan",
             "name": "命题常元与命题变元",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/BianYuan.md",
             "metadata": {
                 "chapter": "命题逻辑",
                 "section": "1.2",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.2，书内第7页"
-            },
-            "content_file": "content/ShuLiLuoJi/BianYuan.md"
+                "source_ref": "武波等《离散数学》第2版，第1.2节，定义1.2.1，第7页"
+            }
         },
         {
             "id": "ShuLiLuoJi.GongShi",
             "name": "命题公式与子公式",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/GongShi.md",
             "metadata": {
                 "chapter": "命题逻辑",
                 "section": "1.2",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.2，书内第7–8页"
-            },
-            "content_file": "content/ShuLiLuoJi/GongShi.md"
+                "source_ref": "武波等《离散数学》第2版，第1.2节，定义1.2.2、定义1.2.3，第7–8页"
+            }
         },
         {
             "id": "ShuLiLuoJi.FuHao",
             "name": "命题符号化",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/FuHao.md",
             "metadata": {
                 "chapter": "命题逻辑",
                 "section": "1.2",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.2，书内第8–9页"
-            },
-            "content_file": "content/ShuLiLuoJi/FuHao.md"
+                "source_ref": "武波等《离散数学》第2版，第1.2节，定义1.2.4、例2，第8–9页"
+            }
         },
         {
             "id": "ShuLiLuoJi.ZhenZhi",
             "name": "赋值与真值表",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/ZhenZhi.md",
             "metadata": {
                 "chapter": "命题逻辑",
                 "section": "1.2",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.2，书内第9–10页"
-            },
-            "content_file": "content/ShuLiLuoJi/ZhenZhi.md"
+                "source_ref": "武波等《离散数学》第2版，第1.2节，定义1.2.5、例5，第9–10页"
+            }
         },
         {
             "id": "ShuLiLuoJi.FenLei",
-            "name": "重言式、矛盾式与可满足式",
+            "name": "重言式、矛盾式、偶然式与可满足式",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/FenLei.md",
             "metadata": {
                 "chapter": "命题逻辑",
                 "section": "1.2",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.2，书内第10–11页"
-            },
-            "content_file": "content/ShuLiLuoJi/FenLei.md"
+                "source_ref": "武波等《离散数学》第2版，第1.2节，定义1.2.6–1.2.8、例7，第10–11页"
+            }
         },
         {
             "id": "ShuLiLuoJi.Di1Zhang3Jie",
@@ -191,107 +192,108 @@
             "metadata": {
                 "chapter": "命题逻辑",
                 "section": "1.3",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.3，书内第13–21页"
+                "elective": false,
+                "source_ref": "武波等《离散数学》第2版，第1.3节，第13–21页"
             }
         },
         {
             "id": "ShuLiLuoJi.DengJia",
             "name": "逻辑等价",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/DengJia.md",
             "metadata": {
                 "chapter": "命题逻辑",
                 "section": "1.3",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.3，书内第13–16页"
-            },
-            "content_file": "content/ShuLiLuoJi/DengJia.md"
+                "source_ref": "武波等《离散数学》第2版，第1.3节，定义1.3.1、定理1.3.2、定理1.3.4，第13–16页"
+            }
         },
         {
             "id": "ShuLiLuoJi.DingLv",
             "name": "基本等价律",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/DingLv.md",
             "metadata": {
                 "chapter": "命题逻辑",
                 "section": "1.3",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.3，书内第14–15页"
-            },
-            "content_file": "content/ShuLiLuoJi/DingLv.md"
+                "source_ref": "武波等《离散数学》第2版，第1.3节，第14–15页"
+            }
         },
         {
             "id": "ShuLiLuoJi.DeMoGen",
             "name": "德摩根律",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/DeMoGen.md",
             "metadata": {
                 "chapter": "命题逻辑",
                 "section": "1.3",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.3，书内第14–15页"
-            },
-            "content_file": "content/ShuLiLuoJi/DeMoGen.md"
+                "source_ref": "武波等《离散数学》第2版，第1.3节，例4，第14–15页"
+            }
         },
         {
             "id": "ShuLiLuoJi.XiaoQu",
             "name": "条件式与双条件式消去",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/XiaoQu.md",
             "metadata": {
                 "chapter": "命题逻辑",
                 "section": "1.3",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.3，书内第14–16页"
-            },
-            "content_file": "content/ShuLiLuoJi/XiaoQu.md"
+                "source_ref": "武波等《离散数学》第2版，第1.3节，第13–16页"
+            }
         },
         {
             "id": "ShuLiLuoJi.DaiRu",
             "name": "代入规则",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/DaiRu.md",
             "metadata": {
                 "chapter": "命题逻辑",
                 "section": "1.3",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.3，书内第15–16页"
-            },
-            "content_file": "content/ShuLiLuoJi/DaiRu.md"
+                "source_ref": "武波等《离散数学》第2版，第1.3节，定理1.3.1，第15–16页"
+            }
         },
         {
             "id": "ShuLiLuoJi.TiHuan",
             "name": "替换规则",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/TiHuan.md",
             "metadata": {
                 "chapter": "命题逻辑",
                 "section": "1.3",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.3，书内第16页"
-            },
-            "content_file": "content/ShuLiLuoJi/TiHuan.md"
+                "source_ref": "武波等《离散数学》第2版，第1.3节，定理1.3.3，第16页"
+            }
         },
         {
             "id": "ShuLiLuoJi.YunHan",
             "name": "逻辑蕴含",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/YunHan.md",
             "metadata": {
                 "chapter": "命题逻辑",
                 "section": "1.3",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.3，书内第16–18页"
-            },
-            "content_file": "content/ShuLiLuoJi/YunHan.md"
+                "source_ref": "武波等《离散数学》第2版，第1.3节，定义1.3.2、例8，第16–18页"
+            }
         },
         {
             "id": "ShuLiLuoJi.HuTui",
             "name": "相互蕴含与等价证明",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/HuTui.md",
             "metadata": {
                 "chapter": "命题逻辑",
                 "section": "1.3",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.3，书内第18–19页"
-            },
-            "content_file": "content/ShuLiLuoJi/HuTui.md"
+                "source_ref": "武波等《离散数学》第2版，第1.3节，定理1.3.5，第18–19页"
+            }
         },
         {
             "id": "ShuLiLuoJi.GuiZe",
             "name": "常用蕴含规则",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/GuiZe.md",
             "metadata": {
                 "chapter": "命题逻辑",
                 "section": "1.3",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.3，书内第17–19页"
-            },
-            "content_file": "content/ShuLiLuoJi/GuiZe.md"
+                "source_ref": "武波等《离散数学》第2版，第1.3节，第17–19页"
+            }
         },
         {
             "id": "ShuLiLuoJi.Di1Zhang4Jie",
@@ -300,41 +302,45 @@
             "metadata": {
                 "chapter": "命题逻辑",
                 "section": "1.4",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.4，书内第22–24页"
+                "elective": true,
+                "source_ref": "武波等《离散数学》第2版，第1.4节，第22–24页"
             }
         },
         {
             "id": "ShuLiLuoJi.ZhenZhiHanShu",
             "name": "真值函数与扩展联结词",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/ZhenZhiHanShu.md",
             "metadata": {
                 "chapter": "命题逻辑",
                 "section": "1.4",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.4，书内第22–23页"
-            },
-            "content_file": "content/ShuLiLuoJi/ZhenZhiHanShu.md"
+                "elective": true,
+                "source_ref": "武波等《离散数学》第2版，第1.4节，第22–23页"
+            }
         },
         {
             "id": "ShuLiLuoJi.WanBei",
             "name": "功能完备性",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/WanBei.md",
             "metadata": {
                 "chapter": "命题逻辑",
                 "section": "1.4",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.4，书内第23–24页"
-            },
-            "content_file": "content/ShuLiLuoJi/WanBei.md"
+                "elective": true,
+                "source_ref": "武波等《离散数学》第2版，第1.4节，定义1.4.1，第23–24页"
+            }
         },
         {
             "id": "ShuLiLuoJi.JiXiao",
             "name": "极小全功能联结词集合",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/JiXiao.md",
             "metadata": {
                 "chapter": "命题逻辑",
                 "section": "1.4",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.4，书内第24页"
-            },
-            "content_file": "content/ShuLiLuoJi/JiXiao.md"
+                "elective": true,
+                "source_ref": "武波等《离散数学》第2版，第1.4节，定义1.4.2、例3，第24页"
+            }
         },
         {
             "id": "ShuLiLuoJi.Di1Zhang5Jie",
@@ -343,30 +349,31 @@
             "metadata": {
                 "chapter": "命题逻辑",
                 "section": "1.5",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.5，书内第25–26页"
+                "elective": false,
+                "source_ref": "武波等《离散数学》第2版，第1.5节，第25–26页"
             }
         },
         {
             "id": "ShuLiLuoJi.DuiOu",
             "name": "对偶式",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/DuiOu.md",
             "metadata": {
                 "chapter": "命题逻辑",
                 "section": "1.5",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.5，书内第25页"
-            },
-            "content_file": "content/ShuLiLuoJi/DuiOu.md"
+                "source_ref": "武波等《离散数学》第2版，第1.5节，定义1.5.1、例1，第25页"
+            }
         },
         {
             "id": "ShuLiLuoJi.YuanLi",
             "name": "对偶原理",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/YuanLi.md",
             "metadata": {
                 "chapter": "命题逻辑",
                 "section": "1.5",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.5，书内第25–26页"
-            },
-            "content_file": "content/ShuLiLuoJi/YuanLi.md"
+                "source_ref": "武波等《离散数学》第2版，第1.5节，定理1.5.1、定理1.5.2，第25–26页"
+            }
         },
         {
             "id": "ShuLiLuoJi.Di1Zhang6Jie",
@@ -375,85 +382,86 @@
             "metadata": {
                 "chapter": "命题逻辑",
                 "section": "1.6",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.6，书内第26–34页"
+                "elective": false,
+                "source_ref": "武波等《离散数学》第2版，第1.6节，第26–34页"
             }
         },
         {
             "id": "ShuLiLuoJi.ZiMian",
             "name": "文字、合取式与析取式",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/ZiMian.md",
             "metadata": {
                 "chapter": "命题逻辑",
                 "section": "1.6",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.6，书内第26页"
-            },
-            "content_file": "content/ShuLiLuoJi/ZiMian.md"
+                "source_ref": "武波等《离散数学》第2版，第1.6节，定义1.6.1、1.6.2，第26页"
+            }
         },
         {
             "id": "ShuLiLuoJi.FanShi",
             "name": "析取范式与合取范式",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/FanShi.md",
             "metadata": {
                 "chapter": "命题逻辑",
                 "section": "1.6",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.6，书内第26–27页"
-            },
-            "content_file": "content/ShuLiLuoJi/FanShi.md"
+                "source_ref": "武波等《离散数学》第2版，第1.6节，定义1.6.3、1.6.4、例1，第26–27页"
+            }
         },
         {
             "id": "ShuLiLuoJi.XiaoXiang",
             "name": "极小项",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/XiaoXiang.md",
             "metadata": {
                 "chapter": "命题逻辑",
                 "section": "1.6",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.6，书内第27–28页"
-            },
-            "content_file": "content/ShuLiLuoJi/XiaoXiang.md"
+                "source_ref": "武波等《离散数学》第2版，第1.6节，定义1.6.5，第27–28页"
+            }
         },
         {
             "id": "ShuLiLuoJi.ZhuXi",
             "name": "主析取范式",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/ZhuXi.md",
             "metadata": {
                 "chapter": "命题逻辑",
                 "section": "1.6",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.6，书内第28–30页"
-            },
-            "content_file": "content/ShuLiLuoJi/ZhuXi.md"
+                "source_ref": "武波等《离散数学》第2版，第1.6节，定义1.6.6、定理1.6.1、例2，第28–30页"
+            }
         },
         {
             "id": "ShuLiLuoJi.DaXiang",
             "name": "极大项",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/DaXiang.md",
             "metadata": {
                 "chapter": "命题逻辑",
                 "section": "1.6",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.6，书内第30–31页"
-            },
-            "content_file": "content/ShuLiLuoJi/DaXiang.md"
+                "source_ref": "武波等《离散数学》第2版，第1.6节，定义1.6.7，第30–31页"
+            }
         },
         {
             "id": "ShuLiLuoJi.ZhuHe",
             "name": "主合取范式",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/ZhuHe.md",
             "metadata": {
                 "chapter": "命题逻辑",
                 "section": "1.6",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.6，书内第31–32页"
-            },
-            "content_file": "content/ShuLiLuoJi/ZhuHe.md"
+                "source_ref": "武波等《离散数学》第2版，第1.6节，定义1.6.8、定理1.6.2、例4，第31–32页"
+            }
         },
         {
             "id": "ShuLiLuoJi.HuHuan",
             "name": "两种主范式的互换与应用",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/HuHuan.md",
             "metadata": {
                 "chapter": "命题逻辑",
                 "section": "1.6",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.6，书内第32–34页"
-            },
-            "content_file": "content/ShuLiLuoJi/HuHuan.md"
+                "source_ref": "武波等《离散数学》第2版，第1.6节，定理1.6.3，第32–34页"
+            }
         },
         {
             "id": "ShuLiLuoJi.Di1Zhang7Jie",
@@ -462,74 +470,75 @@
             "metadata": {
                 "chapter": "命题逻辑",
                 "section": "1.7",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.7，书内第35–40页"
+                "elective": false,
+                "source_ref": "武波等《离散数学》第2版，第1.7节，第35–40页"
             }
         },
         {
             "id": "ShuLiLuoJi.TuiLi",
             "name": "有效推理",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/TuiLi.md",
             "metadata": {
                 "chapter": "命题逻辑",
                 "section": "1.7",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.7，书内第35页"
-            },
-            "content_file": "content/ShuLiLuoJi/TuiLi.md"
+                "source_ref": "武波等《离散数学》第2版，第1.7节，定义1.7.1，第35页"
+            }
         },
         {
             "id": "ShuLiLuoJi.ZhiJie",
             "name": "直接证明与P、T规则",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/ZhiJie.md",
             "metadata": {
                 "chapter": "命题逻辑",
                 "section": "1.7",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.7，书内第35–36页"
-            },
-            "content_file": "content/ShuLiLuoJi/ZhiJie.md"
+                "source_ref": "武波等《离散数学》第2版，第1.7节，例1，第35–36页"
+            }
         },
         {
             "id": "ShuLiLuoJi.PingFan",
             "name": "无义证明与平凡证明",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/PingFan.md",
             "metadata": {
                 "chapter": "命题逻辑",
                 "section": "1.7",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.7，书内第35页"
-            },
-            "content_file": "content/ShuLiLuoJi/PingFan.md"
+                "source_ref": "武波等《离散数学》第2版，第1.7节，第35页"
+            }
         },
         {
             "id": "ShuLiLuoJi.YiZhi",
             "name": "前提的一致性",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/YiZhi.md",
             "metadata": {
                 "chapter": "命题逻辑",
                 "section": "1.7",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.7，书内第36页"
-            },
-            "content_file": "content/ShuLiLuoJi/YiZhi.md"
+                "source_ref": "武波等《离散数学》第2版，第1.7节，定义1.7.2，第36页"
+            }
         },
         {
             "id": "ShuLiLuoJi.GuiMiu",
             "name": "归谬法",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/GuiMiu.md",
             "metadata": {
                 "chapter": "命题逻辑",
                 "section": "1.7",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.7，书内第36–37页"
-            },
-            "content_file": "content/ShuLiLuoJi/GuiMiu.md"
+                "source_ref": "武波等《离散数学》第2版，第1.7节，定理1.7.1，第36–37页"
+            }
         },
         {
             "id": "ShuLiLuoJi.TiaoJianZhengMing",
             "name": "条件证明法（CP规则）",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/TiaoJianZhengMing.md",
             "metadata": {
                 "chapter": "命题逻辑",
                 "section": "1.7",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.7，书内第37–39页"
-            },
-            "content_file": "content/ShuLiLuoJi/TiaoJianZhengMing.md"
+                "source_ref": "武波等《离散数学》第2版，第1.7节，例5，第37–39页"
+            }
         },
         {
             "id": "ShuLiLuoJi.WeiCiLuoJi",
@@ -537,8 +546,7 @@
             "type": "teleport",
             "metadata": {
                 "chapter": "谓词逻辑",
-                "section": "谓词逻辑",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第2章 谓词逻辑，书内第41–61页"
+                "source_ref": "武波等《离散数学》第2版，第2章，第41–61页"
             }
         },
         {
@@ -548,74 +556,75 @@
             "metadata": {
                 "chapter": "谓词逻辑",
                 "section": "2.1",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第2章 2.1，书内第41–45页"
+                "elective": false,
+                "source_ref": "武波等《离散数学》第2版，第2.1节，第41–45页"
             }
         },
         {
             "id": "ShuLiLuoJi.GeTi",
             "name": "个体、常元、变元与论域",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/GeTi.md",
             "metadata": {
                 "chapter": "谓词逻辑",
                 "section": "2.1",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第2章 2.1，书内第41–42页"
-            },
-            "content_file": "content/ShuLiLuoJi/GeTi.md"
+                "source_ref": "武波等《离散数学》第2版，第2.1节，例1，第41–42页"
+            }
         },
         {
             "id": "ShuLiLuoJi.WeiCi",
             "name": "谓词与命题函数",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/WeiCi.md",
             "metadata": {
                 "chapter": "谓词逻辑",
                 "section": "2.1",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第2章 2.1，书内第42–43页"
-            },
-            "content_file": "content/ShuLiLuoJi/WeiCi.md"
+                "source_ref": "武波等《离散数学》第2版，第2.1节，定义2.1.1、例2，第41–43页"
+            }
         },
         {
             "id": "ShuLiLuoJi.QuanCheng",
             "name": "全称量词",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/QuanCheng.md",
             "metadata": {
                 "chapter": "谓词逻辑",
                 "section": "2.1",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第2章 2.1，书内第43页"
-            },
-            "content_file": "content/ShuLiLuoJi/QuanCheng.md"
+                "source_ref": "武波等《离散数学》第2版，第2.1节，例3，第43–44页"
+            }
         },
         {
             "id": "ShuLiLuoJi.CunZai",
             "name": "存在量词",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/CunZai.md",
             "metadata": {
                 "chapter": "谓词逻辑",
                 "section": "2.1",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第2章 2.1，书内第43页"
-            },
-            "content_file": "content/ShuLiLuoJi/CunZai.md"
+                "source_ref": "武波等《离散数学》第2版，第2.1节，第43–44页"
+            }
         },
         {
             "id": "ShuLiLuoJi.XianDing",
             "name": "限定论域与自然语言符号化",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/XianDing.md",
             "metadata": {
                 "chapter": "谓词逻辑",
                 "section": "2.1",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第2章 2.1，书内第43–45页"
-            },
-            "content_file": "content/ShuLiLuoJi/XianDing.md"
+                "source_ref": "武波等《离散数学》第2版，第2.1节，例4，第43–45页"
+            }
         },
         {
             "id": "ShuLiLuoJi.YouXian",
             "name": "有限论域上的量词展开",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/YouXian.md",
             "metadata": {
                 "chapter": "谓词逻辑",
                 "section": "2.1",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第2章 2.1，书内第43–46页"
-            },
-            "content_file": "content/ShuLiLuoJi/YouXian.md"
+                "source_ref": "武波等《离散数学》第2版，第2.1节，第43–46页"
+            }
         },
         {
             "id": "ShuLiLuoJi.Di2Zhang2Jie",
@@ -624,63 +633,64 @@
             "metadata": {
                 "chapter": "谓词逻辑",
                 "section": "2.2",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第2章 2.2，书内第46–49页"
+                "elective": false,
+                "source_ref": "武波等《离散数学》第2版，第2.2节，第46–49页"
             }
         },
         {
             "id": "ShuLiLuoJi.HeShi",
             "name": "原子公式与谓词合式公式",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/HeShi.md",
             "metadata": {
                 "chapter": "谓词逻辑",
                 "section": "2.2",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第2章 2.2，书内第46–47页"
-            },
-            "content_file": "content/ShuLiLuoJi/HeShi.md"
+                "source_ref": "武波等《离散数学》第2版，第2.2节，定义2.2.1，第46–47页"
+            }
         },
         {
             "id": "ShuLiLuoJi.XiaYu",
             "name": "子公式与量词辖域",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/XiaYu.md",
             "metadata": {
                 "chapter": "谓词逻辑",
                 "section": "2.2",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第2章 2.2，书内第47页"
-            },
-            "content_file": "content/ShuLiLuoJi/XiaYu.md"
+                "source_ref": "武波等《离散数学》第2版，第2.2节，定义2.2.2，第47页"
+            }
         },
         {
             "id": "ShuLiLuoJi.ZiYou",
             "name": "自由出现、约束出现与闭式",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/ZiYou.md",
             "metadata": {
                 "chapter": "谓词逻辑",
                 "section": "2.2",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第2章 2.2，书内第47–48页"
-            },
-            "content_file": "content/ShuLiLuoJi/ZiYou.md"
+                "source_ref": "武波等《离散数学》第2版，第2.2节，第47–48页"
+            }
         },
         {
             "id": "ShuLiLuoJi.HuanMing",
             "name": "约束变元换名",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/HuanMing.md",
             "metadata": {
                 "chapter": "谓词逻辑",
                 "section": "2.2",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第2章 2.2，书内第48页"
-            },
-            "content_file": "content/ShuLiLuoJi/HuanMing.md"
+                "source_ref": "武波等《离散数学》第2版，第2.2节，第48页"
+            }
         },
         {
             "id": "ShuLiLuoJi.ZiDai",
             "name": "自由变元代入与变量捕获",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/ZiDai.md",
             "metadata": {
                 "chapter": "谓词逻辑",
                 "section": "2.2",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第2章 2.2，书内第48页"
-            },
-            "content_file": "content/ShuLiLuoJi/ZiDai.md"
+                "source_ref": "武波等《离散数学》第2版，第2.2节，第48页"
+            }
         },
         {
             "id": "ShuLiLuoJi.Di2Zhang3Jie",
@@ -689,96 +699,97 @@
             "metadata": {
                 "chapter": "谓词逻辑",
                 "section": "2.3",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第2章 2.3，书内第49–55页"
+                "elective": false,
+                "source_ref": "武波等《离散数学》第2版，第2.3节，第49–55页"
             }
         },
         {
             "id": "ShuLiLuoJi.JieShi",
             "name": "谓词公式的解释与赋值",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/JieShi.md",
             "metadata": {
                 "chapter": "谓词逻辑",
                 "section": "2.3",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第2章 2.3，书内第49–50页"
-            },
-            "content_file": "content/ShuLiLuoJi/JieShi.md"
+                "source_ref": "武波等《离散数学》第2版，第2.3节，定义2.3.1、例1，第49–50页"
+            }
         },
         {
             "id": "ShuLiLuoJi.YongZhen",
             "name": "特定论域与一般永真性",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/YongZhen.md",
             "metadata": {
                 "chapter": "谓词逻辑",
                 "section": "2.3",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第2章 2.3，书内第49–50页"
-            },
-            "content_file": "content/ShuLiLuoJi/YongZhen.md"
+                "source_ref": "武波等《离散数学》第2版，第2.3节，定义2.3.2、定义2.3.3，第49–50页"
+            }
         },
         {
             "id": "ShuLiLuoJi.WeiDeng",
             "name": "谓词公式的等价与蕴含",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/WeiDeng.md",
             "metadata": {
                 "chapter": "谓词逻辑",
                 "section": "2.3",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第2章 2.3，书内第50–51页"
-            },
-            "content_file": "content/ShuLiLuoJi/WeiDeng.md"
+                "source_ref": "武波等《离散数学》第2版，第2.3节，定义2.3.4、定义2.3.5，第50–51页"
+            }
         },
         {
             "id": "ShuLiLuoJi.LiangFou",
             "name": "量词否定律",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/LiangFou.md",
             "metadata": {
                 "chapter": "谓词逻辑",
                 "section": "2.3",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第2章 2.3，书内第51页"
-            },
-            "content_file": "content/ShuLiLuoJi/LiangFou.md"
+                "source_ref": "武波等《离散数学》第2版，第2.3节，第51页"
+            }
         },
         {
             "id": "ShuLiLuoJi.KuoZhang",
             "name": "量词辖域扩张与收缩",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/KuoZhang.md",
             "metadata": {
                 "chapter": "谓词逻辑",
                 "section": "2.3",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第2章 2.3，书内第51页"
-            },
-            "content_file": "content/ShuLiLuoJi/KuoZhang.md"
+                "source_ref": "武波等《离散数学》第2版，第2.3节，第51页"
+            }
         },
         {
             "id": "ShuLiLuoJi.FenPei",
             "name": "量词分配律及其限制",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/FenPei.md",
             "metadata": {
                 "chapter": "谓词逻辑",
                 "section": "2.3",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第2章 2.3，书内第51–52页"
-            },
-            "content_file": "content/ShuLiLuoJi/FenPei.md"
+                "source_ref": "武波等《离散数学》第2版，第2.3节，第51–52页"
+            }
         },
         {
             "id": "ShuLiLuoJi.DuoChong",
             "name": "多重量词与次序",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/DuoChong.md",
             "metadata": {
                 "chapter": "谓词逻辑",
                 "section": "2.3",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第2章 2.3，书内第52–53页"
-            },
-            "content_file": "content/ShuLiLuoJi/DuoChong.md"
+                "source_ref": "武波等《离散数学》第2版，第2.3节，第52–53页"
+            }
         },
         {
             "id": "ShuLiLuoJi.QianShu",
             "name": "前束范式",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/QianShu.md",
             "metadata": {
                 "chapter": "谓词逻辑",
                 "section": "2.3",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第2章 2.3，书内第54–55页"
-            },
-            "content_file": "content/ShuLiLuoJi/QianShu.md"
+                "source_ref": "武波等《离散数学》第2版，第2.3节，第54–55页"
+            }
         },
         {
             "id": "ShuLiLuoJi.Di2Zhang4Jie",
@@ -787,85 +798,86 @@
             "metadata": {
                 "chapter": "谓词逻辑",
                 "section": "2.4",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第2章 2.4，书内第55–61页"
+                "elective": false,
+                "source_ref": "武波等《离散数学》第2版，第2.4节，第55–61页"
             }
         },
         {
             "id": "ShuLiLuoJi.WeiTui",
             "name": "谓词推理的有效性",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/WeiTui.md",
             "metadata": {
                 "chapter": "谓词逻辑",
                 "section": "2.4",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第2章 2.4，书内第55页"
-            },
-            "content_file": "content/ShuLiLuoJi/WeiTui.md"
+                "source_ref": "武波等《离散数学》第2版，第2.4节，例2，第55–57页"
+            }
         },
         {
             "id": "ShuLiLuoJi.CunZaiZhiDing",
             "name": "存在指定（ES）",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/CunZaiZhiDing.md",
             "metadata": {
                 "chapter": "谓词逻辑",
                 "section": "2.4",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第2章 2.4，书内第55–56页"
-            },
-            "content_file": "content/ShuLiLuoJi/CunZaiZhiDing.md"
+                "source_ref": "武波等《离散数学》第2版，第2.4节，第55–56页"
+            }
         },
         {
             "id": "ShuLiLuoJi.QuanChengZhiDing",
             "name": "全称指定（US）",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/QuanChengZhiDing.md",
             "metadata": {
                 "chapter": "谓词逻辑",
                 "section": "2.4",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第2章 2.4，书内第56页"
-            },
-            "content_file": "content/ShuLiLuoJi/QuanChengZhiDing.md"
+                "source_ref": "武波等《离散数学》第2版，第2.4节，第56页"
+            }
         },
         {
             "id": "ShuLiLuoJi.CunZaiTuiGuang",
             "name": "存在推广（EG）",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/CunZaiTuiGuang.md",
             "metadata": {
                 "chapter": "谓词逻辑",
                 "section": "2.4",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第2章 2.4，书内第56页"
-            },
-            "content_file": "content/ShuLiLuoJi/CunZaiTuiGuang.md"
+                "source_ref": "武波等《离散数学》第2版，第2.4节，第56页"
+            }
         },
         {
             "id": "ShuLiLuoJi.QuanChengTuiGuang",
             "name": "全称推广（UG）",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/QuanChengTuiGuang.md",
             "metadata": {
                 "chapter": "谓词逻辑",
                 "section": "2.4",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第2章 2.4，书内第56–57页"
-            },
-            "content_file": "content/ShuLiLuoJi/QuanChengTuiGuang.md"
+                "source_ref": "武波等《离散数学》第2版，第2.4节，例1，第56–57页"
+            }
         },
         {
             "id": "ShuLiLuoJi.LianYong",
             "name": "指定与推广的顺序",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/LianYong.md",
             "metadata": {
                 "chapter": "谓词逻辑",
                 "section": "2.4",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第2章 2.4，书内第57–59页"
-            },
-            "content_file": "content/ShuLiLuoJi/LianYong.md"
+                "source_ref": "武波等《离散数学》第2版，第2.4节，例5，第56–58页"
+            }
         },
         {
             "id": "ShuLiLuoJi.ZhengMing",
             "name": "形式证明与错误推理辨析",
             "type": "content",
+            "content_file": "content/ShuLiLuoJi/ZhengMing.md",
             "metadata": {
                 "chapter": "谓词逻辑",
                 "section": "2.4",
-                "source_ref": "武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第2章 2.4，书内第57–61页"
-            },
-            "content_file": "content/ShuLiLuoJi/ZhengMing.md"
+                "source_ref": "武波等《离散数学》第2版，第2.4节，例3，第57–59页"
+            }
         }
     ],
     "traces": [
@@ -895,19 +907,9 @@
             "relation": "contains"
         },
         {
-            "source": "ShuLiLuoJi.MingTi",
-            "target": "ShuLiLuoJi.FuHe",
-            "relation": "prerequisite"
-        },
-        {
             "source": "ShuLiLuoJi.Di1Zhang1Jie",
             "target": "ShuLiLuoJi.Fei",
             "relation": "contains"
-        },
-        {
-            "source": "ShuLiLuoJi.FuHe",
-            "target": "ShuLiLuoJi.Fei",
-            "relation": "prerequisite"
         },
         {
             "source": "ShuLiLuoJi.Di1Zhang1Jie",
@@ -915,19 +917,9 @@
             "relation": "contains"
         },
         {
-            "source": "ShuLiLuoJi.FuHe",
-            "target": "ShuLiLuoJi.HeQu",
-            "relation": "prerequisite"
-        },
-        {
             "source": "ShuLiLuoJi.Di1Zhang1Jie",
             "target": "ShuLiLuoJi.XiQu",
             "relation": "contains"
-        },
-        {
-            "source": "ShuLiLuoJi.FuHe",
-            "target": "ShuLiLuoJi.XiQu",
-            "relation": "prerequisite"
         },
         {
             "source": "ShuLiLuoJi.Di1Zhang1Jie",
@@ -935,39 +927,14 @@
             "relation": "contains"
         },
         {
-            "source": "ShuLiLuoJi.FuHe",
-            "target": "ShuLiLuoJi.TiaoJian",
-            "relation": "prerequisite"
-        },
-        {
             "source": "ShuLiLuoJi.Di1Zhang1Jie",
             "target": "ShuLiLuoJi.NiFou",
             "relation": "contains"
         },
         {
-            "source": "ShuLiLuoJi.TiaoJian",
-            "target": "ShuLiLuoJi.NiFou",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "ShuLiLuoJi.Fei",
-            "target": "ShuLiLuoJi.NiFou",
-            "relation": "prerequisite"
-        },
-        {
             "source": "ShuLiLuoJi.Di1Zhang1Jie",
             "target": "ShuLiLuoJi.Shuang",
             "relation": "contains"
-        },
-        {
-            "source": "ShuLiLuoJi.TiaoJian",
-            "target": "ShuLiLuoJi.Shuang",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "ShuLiLuoJi.HeQu",
-            "target": "ShuLiLuoJi.Shuang",
-            "relation": "prerequisite"
         },
         {
             "source": "ShuLiLuoJi.MingTiLuoJi",
@@ -980,39 +947,9 @@
             "relation": "contains"
         },
         {
-            "source": "ShuLiLuoJi.MingTi",
-            "target": "ShuLiLuoJi.BianYuan",
-            "relation": "prerequisite"
-        },
-        {
             "source": "ShuLiLuoJi.Di1Zhang2Jie",
             "target": "ShuLiLuoJi.GongShi",
             "relation": "contains"
-        },
-        {
-            "source": "ShuLiLuoJi.BianYuan",
-            "target": "ShuLiLuoJi.GongShi",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "ShuLiLuoJi.Fei",
-            "target": "ShuLiLuoJi.GongShi",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "ShuLiLuoJi.HeQu",
-            "target": "ShuLiLuoJi.GongShi",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "ShuLiLuoJi.XiQu",
-            "target": "ShuLiLuoJi.GongShi",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "ShuLiLuoJi.Shuang",
-            "target": "ShuLiLuoJi.GongShi",
-            "relation": "prerequisite"
         },
         {
             "source": "ShuLiLuoJi.Di1Zhang2Jie",
@@ -1020,29 +957,14 @@
             "relation": "contains"
         },
         {
-            "source": "ShuLiLuoJi.GongShi",
-            "target": "ShuLiLuoJi.FuHao",
-            "relation": "prerequisite"
-        },
-        {
             "source": "ShuLiLuoJi.Di1Zhang2Jie",
             "target": "ShuLiLuoJi.ZhenZhi",
             "relation": "contains"
         },
         {
-            "source": "ShuLiLuoJi.GongShi",
-            "target": "ShuLiLuoJi.ZhenZhi",
-            "relation": "prerequisite"
-        },
-        {
             "source": "ShuLiLuoJi.Di1Zhang2Jie",
             "target": "ShuLiLuoJi.FenLei",
             "relation": "contains"
-        },
-        {
-            "source": "ShuLiLuoJi.ZhenZhi",
-            "target": "ShuLiLuoJi.FenLei",
-            "relation": "prerequisite"
         },
         {
             "source": "ShuLiLuoJi.MingTiLuoJi",
@@ -1055,19 +977,9 @@
             "relation": "contains"
         },
         {
-            "source": "ShuLiLuoJi.FenLei",
-            "target": "ShuLiLuoJi.DengJia",
-            "relation": "prerequisite"
-        },
-        {
             "source": "ShuLiLuoJi.Di1Zhang3Jie",
             "target": "ShuLiLuoJi.DingLv",
             "relation": "contains"
-        },
-        {
-            "source": "ShuLiLuoJi.DengJia",
-            "target": "ShuLiLuoJi.DingLv",
-            "relation": "prerequisite"
         },
         {
             "source": "ShuLiLuoJi.Di1Zhang3Jie",
@@ -1075,24 +987,9 @@
             "relation": "contains"
         },
         {
-            "source": "ShuLiLuoJi.DengJia",
-            "target": "ShuLiLuoJi.DeMoGen",
-            "relation": "prerequisite"
-        },
-        {
             "source": "ShuLiLuoJi.Di1Zhang3Jie",
             "target": "ShuLiLuoJi.XiaoQu",
             "relation": "contains"
-        },
-        {
-            "source": "ShuLiLuoJi.DengJia",
-            "target": "ShuLiLuoJi.XiaoQu",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "ShuLiLuoJi.NiFou",
-            "target": "ShuLiLuoJi.XiaoQu",
-            "relation": "related"
         },
         {
             "source": "ShuLiLuoJi.Di1Zhang3Jie",
@@ -1100,24 +997,9 @@
             "relation": "contains"
         },
         {
-            "source": "ShuLiLuoJi.FenLei",
-            "target": "ShuLiLuoJi.DaiRu",
-            "relation": "prerequisite"
-        },
-        {
             "source": "ShuLiLuoJi.Di1Zhang3Jie",
             "target": "ShuLiLuoJi.TiHuan",
             "relation": "contains"
-        },
-        {
-            "source": "ShuLiLuoJi.DengJia",
-            "target": "ShuLiLuoJi.TiHuan",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "ShuLiLuoJi.DaiRu",
-            "target": "ShuLiLuoJi.TiHuan",
-            "relation": "related"
         },
         {
             "source": "ShuLiLuoJi.Di1Zhang3Jie",
@@ -1125,39 +1007,14 @@
             "relation": "contains"
         },
         {
-            "source": "ShuLiLuoJi.FenLei",
-            "target": "ShuLiLuoJi.YunHan",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "ShuLiLuoJi.TiaoJian",
-            "target": "ShuLiLuoJi.YunHan",
-            "relation": "related"
-        },
-        {
             "source": "ShuLiLuoJi.Di1Zhang3Jie",
             "target": "ShuLiLuoJi.HuTui",
             "relation": "contains"
-        },
-        {
-            "source": "ShuLiLuoJi.YunHan",
-            "target": "ShuLiLuoJi.HuTui",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "ShuLiLuoJi.DengJia",
-            "target": "ShuLiLuoJi.HuTui",
-            "relation": "prerequisite"
         },
         {
             "source": "ShuLiLuoJi.Di1Zhang3Jie",
             "target": "ShuLiLuoJi.GuiZe",
             "relation": "contains"
-        },
-        {
-            "source": "ShuLiLuoJi.YunHan",
-            "target": "ShuLiLuoJi.GuiZe",
-            "relation": "prerequisite"
         },
         {
             "source": "ShuLiLuoJi.MingTiLuoJi",
@@ -1170,39 +1027,14 @@
             "relation": "contains"
         },
         {
-            "source": "ShuLiLuoJi.ZhenZhi",
-            "target": "ShuLiLuoJi.ZhenZhiHanShu",
-            "relation": "prerequisite"
-        },
-        {
             "source": "ShuLiLuoJi.Di1Zhang4Jie",
             "target": "ShuLiLuoJi.WanBei",
             "relation": "contains"
         },
         {
-            "source": "ShuLiLuoJi.ZhenZhiHanShu",
-            "target": "ShuLiLuoJi.WanBei",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "ShuLiLuoJi.XiaoQu",
-            "target": "ShuLiLuoJi.WanBei",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "ShuLiLuoJi.DeMoGen",
-            "target": "ShuLiLuoJi.WanBei",
-            "relation": "prerequisite"
-        },
-        {
             "source": "ShuLiLuoJi.Di1Zhang4Jie",
             "target": "ShuLiLuoJi.JiXiao",
             "relation": "contains"
-        },
-        {
-            "source": "ShuLiLuoJi.WanBei",
-            "target": "ShuLiLuoJi.JiXiao",
-            "relation": "prerequisite"
         },
         {
             "source": "ShuLiLuoJi.MingTiLuoJi",
@@ -1215,24 +1047,9 @@
             "relation": "contains"
         },
         {
-            "source": "ShuLiLuoJi.XiaoQu",
-            "target": "ShuLiLuoJi.DuiOu",
-            "relation": "prerequisite"
-        },
-        {
             "source": "ShuLiLuoJi.Di1Zhang5Jie",
             "target": "ShuLiLuoJi.YuanLi",
             "relation": "contains"
-        },
-        {
-            "source": "ShuLiLuoJi.DuiOu",
-            "target": "ShuLiLuoJi.YuanLi",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "ShuLiLuoJi.DeMoGen",
-            "target": "ShuLiLuoJi.YuanLi",
-            "relation": "prerequisite"
         },
         {
             "source": "ShuLiLuoJi.MingTiLuoJi",
@@ -1245,39 +1062,9 @@
             "relation": "contains"
         },
         {
-            "source": "ShuLiLuoJi.GongShi",
-            "target": "ShuLiLuoJi.ZiMian",
-            "relation": "prerequisite"
-        },
-        {
             "source": "ShuLiLuoJi.Di1Zhang6Jie",
             "target": "ShuLiLuoJi.FanShi",
             "relation": "contains"
-        },
-        {
-            "source": "ShuLiLuoJi.ZiMian",
-            "target": "ShuLiLuoJi.FanShi",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "ShuLiLuoJi.DingLv",
-            "target": "ShuLiLuoJi.FanShi",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "ShuLiLuoJi.DeMoGen",
-            "target": "ShuLiLuoJi.FanShi",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "ShuLiLuoJi.XiaoQu",
-            "target": "ShuLiLuoJi.FanShi",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "ShuLiLuoJi.TiHuan",
-            "target": "ShuLiLuoJi.FanShi",
-            "relation": "prerequisite"
         },
         {
             "source": "ShuLiLuoJi.Di1Zhang6Jie",
@@ -1285,49 +1072,14 @@
             "relation": "contains"
         },
         {
-            "source": "ShuLiLuoJi.ZiMian",
-            "target": "ShuLiLuoJi.XiaoXiang",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "ShuLiLuoJi.ZhenZhi",
-            "target": "ShuLiLuoJi.XiaoXiang",
-            "relation": "prerequisite"
-        },
-        {
             "source": "ShuLiLuoJi.Di1Zhang6Jie",
             "target": "ShuLiLuoJi.ZhuXi",
             "relation": "contains"
         },
         {
-            "source": "ShuLiLuoJi.XiaoXiang",
-            "target": "ShuLiLuoJi.ZhuXi",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "ShuLiLuoJi.FanShi",
-            "target": "ShuLiLuoJi.ZhuXi",
-            "relation": "prerequisite"
-        },
-        {
             "source": "ShuLiLuoJi.Di1Zhang6Jie",
             "target": "ShuLiLuoJi.DaXiang",
             "relation": "contains"
-        },
-        {
-            "source": "ShuLiLuoJi.ZiMian",
-            "target": "ShuLiLuoJi.DaXiang",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "ShuLiLuoJi.ZhenZhi",
-            "target": "ShuLiLuoJi.DaXiang",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "ShuLiLuoJi.XiaoXiang",
-            "target": "ShuLiLuoJi.DaXiang",
-            "relation": "related"
         },
         {
             "source": "ShuLiLuoJi.Di1Zhang6Jie",
@@ -1335,29 +1087,9 @@
             "relation": "contains"
         },
         {
-            "source": "ShuLiLuoJi.DaXiang",
-            "target": "ShuLiLuoJi.ZhuHe",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "ShuLiLuoJi.FanShi",
-            "target": "ShuLiLuoJi.ZhuHe",
-            "relation": "prerequisite"
-        },
-        {
             "source": "ShuLiLuoJi.Di1Zhang6Jie",
             "target": "ShuLiLuoJi.HuHuan",
             "relation": "contains"
-        },
-        {
-            "source": "ShuLiLuoJi.ZhuXi",
-            "target": "ShuLiLuoJi.HuHuan",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "ShuLiLuoJi.ZhuHe",
-            "target": "ShuLiLuoJi.HuHuan",
-            "relation": "prerequisite"
         },
         {
             "source": "ShuLiLuoJi.MingTiLuoJi",
@@ -1370,34 +1102,9 @@
             "relation": "contains"
         },
         {
-            "source": "ShuLiLuoJi.YunHan",
-            "target": "ShuLiLuoJi.TuiLi",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "ShuLiLuoJi.FuHao",
-            "target": "ShuLiLuoJi.TuiLi",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "ShuLiLuoJi.HuHuan",
-            "target": "ShuLiLuoJi.TuiLi",
-            "relation": "related"
-        },
-        {
             "source": "ShuLiLuoJi.Di1Zhang7Jie",
             "target": "ShuLiLuoJi.ZhiJie",
             "relation": "contains"
-        },
-        {
-            "source": "ShuLiLuoJi.TuiLi",
-            "target": "ShuLiLuoJi.ZhiJie",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "ShuLiLuoJi.GuiZe",
-            "target": "ShuLiLuoJi.ZhiJie",
-            "relation": "prerequisite"
         },
         {
             "source": "ShuLiLuoJi.Di1Zhang7Jie",
@@ -1405,44 +1112,19 @@
             "relation": "contains"
         },
         {
-            "source": "ShuLiLuoJi.TuiLi",
-            "target": "ShuLiLuoJi.PingFan",
-            "relation": "prerequisite"
-        },
-        {
             "source": "ShuLiLuoJi.Di1Zhang7Jie",
             "target": "ShuLiLuoJi.YiZhi",
             "relation": "contains"
         },
         {
-            "source": "ShuLiLuoJi.FenLei",
-            "target": "ShuLiLuoJi.YiZhi",
-            "relation": "prerequisite"
-        },
-        {
             "source": "ShuLiLuoJi.Di1Zhang7Jie",
             "target": "ShuLiLuoJi.GuiMiu",
             "relation": "contains"
         },
         {
-            "source": "ShuLiLuoJi.YiZhi",
-            "target": "ShuLiLuoJi.GuiMiu",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "ShuLiLuoJi.ZhiJie",
-            "target": "ShuLiLuoJi.GuiMiu",
-            "relation": "prerequisite"
-        },
-        {
             "source": "ShuLiLuoJi.Di1Zhang7Jie",
             "target": "ShuLiLuoJi.TiaoJianZhengMing",
             "relation": "contains"
-        },
-        {
-            "source": "ShuLiLuoJi.ZhiJie",
-            "target": "ShuLiLuoJi.TiaoJianZhengMing",
-            "relation": "prerequisite"
         },
         {
             "source": "ShuLiLuoJi.ShuLiLuoJi",
@@ -1460,19 +1142,9 @@
             "relation": "contains"
         },
         {
-            "source": "ShuLiLuoJi.MingTi",
-            "target": "ShuLiLuoJi.GeTi",
-            "relation": "prerequisite"
-        },
-        {
             "source": "ShuLiLuoJi.Di2Zhang1Jie",
             "target": "ShuLiLuoJi.WeiCi",
             "relation": "contains"
-        },
-        {
-            "source": "ShuLiLuoJi.GeTi",
-            "target": "ShuLiLuoJi.WeiCi",
-            "relation": "prerequisite"
         },
         {
             "source": "ShuLiLuoJi.Di2Zhang1Jie",
@@ -1480,64 +1152,19 @@
             "relation": "contains"
         },
         {
-            "source": "ShuLiLuoJi.WeiCi",
-            "target": "ShuLiLuoJi.QuanCheng",
-            "relation": "prerequisite"
-        },
-        {
             "source": "ShuLiLuoJi.Di2Zhang1Jie",
             "target": "ShuLiLuoJi.CunZai",
             "relation": "contains"
         },
         {
-            "source": "ShuLiLuoJi.WeiCi",
-            "target": "ShuLiLuoJi.CunZai",
-            "relation": "prerequisite"
-        },
-        {
             "source": "ShuLiLuoJi.Di2Zhang1Jie",
             "target": "ShuLiLuoJi.XianDing",
             "relation": "contains"
         },
         {
-            "source": "ShuLiLuoJi.QuanCheng",
-            "target": "ShuLiLuoJi.XianDing",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "ShuLiLuoJi.CunZai",
-            "target": "ShuLiLuoJi.XianDing",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "ShuLiLuoJi.FuHao",
-            "target": "ShuLiLuoJi.XianDing",
-            "relation": "prerequisite"
-        },
-        {
             "source": "ShuLiLuoJi.Di2Zhang1Jie",
             "target": "ShuLiLuoJi.YouXian",
             "relation": "contains"
-        },
-        {
-            "source": "ShuLiLuoJi.QuanCheng",
-            "target": "ShuLiLuoJi.YouXian",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "ShuLiLuoJi.CunZai",
-            "target": "ShuLiLuoJi.YouXian",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "ShuLiLuoJi.HeQu",
-            "target": "ShuLiLuoJi.YouXian",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "ShuLiLuoJi.XiQu",
-            "target": "ShuLiLuoJi.YouXian",
-            "relation": "prerequisite"
         },
         {
             "source": "ShuLiLuoJi.WeiCiLuoJi",
@@ -1550,29 +1177,9 @@
             "relation": "contains"
         },
         {
-            "source": "ShuLiLuoJi.GongShi",
-            "target": "ShuLiLuoJi.HeShi",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "ShuLiLuoJi.QuanCheng",
-            "target": "ShuLiLuoJi.HeShi",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "ShuLiLuoJi.CunZai",
-            "target": "ShuLiLuoJi.HeShi",
-            "relation": "prerequisite"
-        },
-        {
             "source": "ShuLiLuoJi.Di2Zhang2Jie",
             "target": "ShuLiLuoJi.XiaYu",
             "relation": "contains"
-        },
-        {
-            "source": "ShuLiLuoJi.HeShi",
-            "target": "ShuLiLuoJi.XiaYu",
-            "relation": "prerequisite"
         },
         {
             "source": "ShuLiLuoJi.Di2Zhang2Jie",
@@ -1580,34 +1187,14 @@
             "relation": "contains"
         },
         {
-            "source": "ShuLiLuoJi.XiaYu",
-            "target": "ShuLiLuoJi.ZiYou",
-            "relation": "prerequisite"
-        },
-        {
             "source": "ShuLiLuoJi.Di2Zhang2Jie",
             "target": "ShuLiLuoJi.HuanMing",
             "relation": "contains"
         },
         {
-            "source": "ShuLiLuoJi.ZiYou",
-            "target": "ShuLiLuoJi.HuanMing",
-            "relation": "prerequisite"
-        },
-        {
             "source": "ShuLiLuoJi.Di2Zhang2Jie",
             "target": "ShuLiLuoJi.ZiDai",
             "relation": "contains"
-        },
-        {
-            "source": "ShuLiLuoJi.ZiYou",
-            "target": "ShuLiLuoJi.ZiDai",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "ShuLiLuoJi.DaiRu",
-            "target": "ShuLiLuoJi.ZiDai",
-            "relation": "related"
         },
         {
             "source": "ShuLiLuoJi.WeiCiLuoJi",
@@ -1620,38 +1207,258 @@
             "relation": "contains"
         },
         {
-            "source": "ShuLiLuoJi.ZiYou",
-            "target": "ShuLiLuoJi.JieShi",
+            "source": "ShuLiLuoJi.Di2Zhang3Jie",
+            "target": "ShuLiLuoJi.YongZhen",
+            "relation": "contains"
+        },
+        {
+            "source": "ShuLiLuoJi.Di2Zhang3Jie",
+            "target": "ShuLiLuoJi.WeiDeng",
+            "relation": "contains"
+        },
+        {
+            "source": "ShuLiLuoJi.Di2Zhang3Jie",
+            "target": "ShuLiLuoJi.LiangFou",
+            "relation": "contains"
+        },
+        {
+            "source": "ShuLiLuoJi.Di2Zhang3Jie",
+            "target": "ShuLiLuoJi.KuoZhang",
+            "relation": "contains"
+        },
+        {
+            "source": "ShuLiLuoJi.Di2Zhang3Jie",
+            "target": "ShuLiLuoJi.FenPei",
+            "relation": "contains"
+        },
+        {
+            "source": "ShuLiLuoJi.Di2Zhang3Jie",
+            "target": "ShuLiLuoJi.DuoChong",
+            "relation": "contains"
+        },
+        {
+            "source": "ShuLiLuoJi.Di2Zhang3Jie",
+            "target": "ShuLiLuoJi.QianShu",
+            "relation": "contains"
+        },
+        {
+            "source": "ShuLiLuoJi.WeiCiLuoJi",
+            "target": "ShuLiLuoJi.Di2Zhang4Jie",
+            "relation": "contains"
+        },
+        {
+            "source": "ShuLiLuoJi.Di2Zhang4Jie",
+            "target": "ShuLiLuoJi.WeiTui",
+            "relation": "contains"
+        },
+        {
+            "source": "ShuLiLuoJi.Di2Zhang4Jie",
+            "target": "ShuLiLuoJi.CunZaiZhiDing",
+            "relation": "contains"
+        },
+        {
+            "source": "ShuLiLuoJi.Di2Zhang4Jie",
+            "target": "ShuLiLuoJi.QuanChengZhiDing",
+            "relation": "contains"
+        },
+        {
+            "source": "ShuLiLuoJi.Di2Zhang4Jie",
+            "target": "ShuLiLuoJi.CunZaiTuiGuang",
+            "relation": "contains"
+        },
+        {
+            "source": "ShuLiLuoJi.Di2Zhang4Jie",
+            "target": "ShuLiLuoJi.QuanChengTuiGuang",
+            "relation": "contains"
+        },
+        {
+            "source": "ShuLiLuoJi.Di2Zhang4Jie",
+            "target": "ShuLiLuoJi.LianYong",
+            "relation": "contains"
+        },
+        {
+            "source": "ShuLiLuoJi.Di2Zhang4Jie",
+            "target": "ShuLiLuoJi.ZhengMing",
+            "relation": "contains"
+        },
+        {
+            "source": "ShuLiLuoJi.MingTi",
+            "target": "ShuLiLuoJi.FuHe",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.MingTi",
+            "target": "ShuLiLuoJi.BianYuan",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.MingTi",
+            "target": "ShuLiLuoJi.GeTi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.FuHe",
+            "target": "ShuLiLuoJi.Fei",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.FuHe",
+            "target": "ShuLiLuoJi.HeQu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.FuHe",
+            "target": "ShuLiLuoJi.XiQu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.FuHe",
+            "target": "ShuLiLuoJi.TiaoJian",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.Fei",
+            "target": "ShuLiLuoJi.NiFou",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.Fei",
+            "target": "ShuLiLuoJi.GongShi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.HeQu",
+            "target": "ShuLiLuoJi.Shuang",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.HeQu",
+            "target": "ShuLiLuoJi.YouXian",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.XiQu",
+            "target": "ShuLiLuoJi.GongShi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.XiQu",
+            "target": "ShuLiLuoJi.YouXian",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.TiaoJian",
+            "target": "ShuLiLuoJi.NiFou",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.TiaoJian",
+            "target": "ShuLiLuoJi.Shuang",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.Shuang",
+            "target": "ShuLiLuoJi.GongShi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.BianYuan",
+            "target": "ShuLiLuoJi.GongShi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.GongShi",
+            "target": "ShuLiLuoJi.FuHao",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.GongShi",
+            "target": "ShuLiLuoJi.ZhenZhi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.GongShi",
+            "target": "ShuLiLuoJi.ZiMian",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.GongShi",
+            "target": "ShuLiLuoJi.HeShi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.FuHao",
+            "target": "ShuLiLuoJi.TuiLi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.FuHao",
+            "target": "ShuLiLuoJi.XianDing",
             "relation": "prerequisite"
         },
         {
             "source": "ShuLiLuoJi.ZhenZhi",
-            "target": "ShuLiLuoJi.JieShi",
-            "relation": "related"
+            "target": "ShuLiLuoJi.FenLei",
+            "relation": "prerequisite"
         },
         {
-            "source": "ShuLiLuoJi.Di2Zhang3Jie",
-            "target": "ShuLiLuoJi.YongZhen",
-            "relation": "contains"
+            "source": "ShuLiLuoJi.ZhenZhi",
+            "target": "ShuLiLuoJi.ZhenZhiHanShu",
+            "relation": "prerequisite"
         },
         {
-            "source": "ShuLiLuoJi.JieShi",
-            "target": "ShuLiLuoJi.YongZhen",
+            "source": "ShuLiLuoJi.ZhenZhi",
+            "target": "ShuLiLuoJi.XiaoXiang",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.ZhenZhi",
+            "target": "ShuLiLuoJi.DaXiang",
             "relation": "prerequisite"
         },
         {
             "source": "ShuLiLuoJi.FenLei",
-            "target": "ShuLiLuoJi.YongZhen",
-            "relation": "related"
+            "target": "ShuLiLuoJi.DengJia",
+            "relation": "prerequisite"
         },
         {
-            "source": "ShuLiLuoJi.Di2Zhang3Jie",
-            "target": "ShuLiLuoJi.WeiDeng",
-            "relation": "contains"
+            "source": "ShuLiLuoJi.FenLei",
+            "target": "ShuLiLuoJi.DaiRu",
+            "relation": "prerequisite"
         },
         {
-            "source": "ShuLiLuoJi.YongZhen",
-            "target": "ShuLiLuoJi.WeiDeng",
+            "source": "ShuLiLuoJi.FenLei",
+            "target": "ShuLiLuoJi.YunHan",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.FenLei",
+            "target": "ShuLiLuoJi.YiZhi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.DengJia",
+            "target": "ShuLiLuoJi.DingLv",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.DengJia",
+            "target": "ShuLiLuoJi.DeMoGen",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.DengJia",
+            "target": "ShuLiLuoJi.XiaoQu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.DengJia",
+            "target": "ShuLiLuoJi.TiHuan",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.DengJia",
+            "target": "ShuLiLuoJi.HuTui",
             "relation": "prerequisite"
         },
         {
@@ -1660,69 +1467,39 @@
             "relation": "prerequisite"
         },
         {
-            "source": "ShuLiLuoJi.YunHan",
-            "target": "ShuLiLuoJi.WeiDeng",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "ShuLiLuoJi.Di2Zhang3Jie",
-            "target": "ShuLiLuoJi.LiangFou",
-            "relation": "contains"
-        },
-        {
-            "source": "ShuLiLuoJi.WeiDeng",
-            "target": "ShuLiLuoJi.LiangFou",
+            "source": "ShuLiLuoJi.DingLv",
+            "target": "ShuLiLuoJi.FanShi",
             "relation": "prerequisite"
         },
         {
             "source": "ShuLiLuoJi.DeMoGen",
-            "target": "ShuLiLuoJi.LiangFou",
-            "relation": "related"
-        },
-        {
-            "source": "ShuLiLuoJi.YouXian",
-            "target": "ShuLiLuoJi.LiangFou",
-            "relation": "related"
-        },
-        {
-            "source": "ShuLiLuoJi.Di2Zhang3Jie",
-            "target": "ShuLiLuoJi.KuoZhang",
-            "relation": "contains"
-        },
-        {
-            "source": "ShuLiLuoJi.WeiDeng",
-            "target": "ShuLiLuoJi.KuoZhang",
+            "target": "ShuLiLuoJi.WanBei",
             "relation": "prerequisite"
         },
         {
-            "source": "ShuLiLuoJi.ZiYou",
-            "target": "ShuLiLuoJi.KuoZhang",
+            "source": "ShuLiLuoJi.DeMoGen",
+            "target": "ShuLiLuoJi.YuanLi",
             "relation": "prerequisite"
         },
         {
-            "source": "ShuLiLuoJi.Di2Zhang3Jie",
-            "target": "ShuLiLuoJi.FenPei",
-            "relation": "contains"
-        },
-        {
-            "source": "ShuLiLuoJi.WeiDeng",
-            "target": "ShuLiLuoJi.FenPei",
+            "source": "ShuLiLuoJi.DeMoGen",
+            "target": "ShuLiLuoJi.FanShi",
             "relation": "prerequisite"
         },
         {
-            "source": "ShuLiLuoJi.Di2Zhang3Jie",
-            "target": "ShuLiLuoJi.DuoChong",
-            "relation": "contains"
-        },
-        {
-            "source": "ShuLiLuoJi.WeiDeng",
-            "target": "ShuLiLuoJi.DuoChong",
+            "source": "ShuLiLuoJi.XiaoQu",
+            "target": "ShuLiLuoJi.WanBei",
             "relation": "prerequisite"
         },
         {
-            "source": "ShuLiLuoJi.Di2Zhang3Jie",
-            "target": "ShuLiLuoJi.QianShu",
-            "relation": "contains"
+            "source": "ShuLiLuoJi.XiaoQu",
+            "target": "ShuLiLuoJi.DuiOu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.XiaoQu",
+            "target": "ShuLiLuoJi.FanShi",
+            "relation": "prerequisite"
         },
         {
             "source": "ShuLiLuoJi.XiaoQu",
@@ -1730,8 +1507,258 @@
             "relation": "prerequisite"
         },
         {
+            "source": "ShuLiLuoJi.TiHuan",
+            "target": "ShuLiLuoJi.FanShi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.YunHan",
+            "target": "ShuLiLuoJi.HuTui",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.YunHan",
+            "target": "ShuLiLuoJi.GuiZe",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.YunHan",
+            "target": "ShuLiLuoJi.TuiLi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.YunHan",
+            "target": "ShuLiLuoJi.WeiDeng",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.YunHan",
+            "target": "ShuLiLuoJi.YuanLi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.GuiZe",
+            "target": "ShuLiLuoJi.ZhiJie",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.ZhenZhiHanShu",
+            "target": "ShuLiLuoJi.WanBei",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.WanBei",
+            "target": "ShuLiLuoJi.JiXiao",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.DuiOu",
+            "target": "ShuLiLuoJi.YuanLi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.ZiMian",
+            "target": "ShuLiLuoJi.FanShi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.ZiMian",
+            "target": "ShuLiLuoJi.XiaoXiang",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.ZiMian",
+            "target": "ShuLiLuoJi.DaXiang",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.FanShi",
+            "target": "ShuLiLuoJi.ZhuXi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.FanShi",
+            "target": "ShuLiLuoJi.ZhuHe",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.XiaoXiang",
+            "target": "ShuLiLuoJi.ZhuXi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.ZhuXi",
+            "target": "ShuLiLuoJi.HuHuan",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.DaXiang",
+            "target": "ShuLiLuoJi.ZhuHe",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.ZhuHe",
+            "target": "ShuLiLuoJi.HuHuan",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.TuiLi",
+            "target": "ShuLiLuoJi.ZhiJie",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.TuiLi",
+            "target": "ShuLiLuoJi.PingFan",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.ZhiJie",
+            "target": "ShuLiLuoJi.GuiMiu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.ZhiJie",
+            "target": "ShuLiLuoJi.TiaoJianZhengMing",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.ZhiJie",
+            "target": "ShuLiLuoJi.WeiTui",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.YiZhi",
+            "target": "ShuLiLuoJi.GuiMiu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.GuiMiu",
+            "target": "ShuLiLuoJi.ZhengMing",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.TiaoJianZhengMing",
+            "target": "ShuLiLuoJi.ZhengMing",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.GeTi",
+            "target": "ShuLiLuoJi.WeiCi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.WeiCi",
+            "target": "ShuLiLuoJi.QuanCheng",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.WeiCi",
+            "target": "ShuLiLuoJi.CunZai",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.QuanCheng",
+            "target": "ShuLiLuoJi.XianDing",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.QuanCheng",
+            "target": "ShuLiLuoJi.YouXian",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.QuanCheng",
+            "target": "ShuLiLuoJi.HeShi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.CunZai",
+            "target": "ShuLiLuoJi.XianDing",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.CunZai",
+            "target": "ShuLiLuoJi.YouXian",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.CunZai",
+            "target": "ShuLiLuoJi.HeShi",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.XianDing",
+            "target": "ShuLiLuoJi.ZhengMing",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.HeShi",
+            "target": "ShuLiLuoJi.XiaYu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.XiaYu",
+            "target": "ShuLiLuoJi.ZiYou",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.ZiYou",
+            "target": "ShuLiLuoJi.HuanMing",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.ZiYou",
+            "target": "ShuLiLuoJi.JieShi",
+            "relation": "prerequisite"
+        },
+        {
             "source": "ShuLiLuoJi.HuanMing",
             "target": "ShuLiLuoJi.QianShu",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.HuanMing",
+            "target": "ShuLiLuoJi.ZiDai",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.ZiDai",
+            "target": "ShuLiLuoJi.QuanChengZhiDing",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.JieShi",
+            "target": "ShuLiLuoJi.YongZhen",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.YongZhen",
+            "target": "ShuLiLuoJi.WeiDeng",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.WeiDeng",
+            "target": "ShuLiLuoJi.LiangFou",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.WeiDeng",
+            "target": "ShuLiLuoJi.KuoZhang",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.WeiDeng",
+            "target": "ShuLiLuoJi.FenPei",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.WeiDeng",
+            "target": "ShuLiLuoJi.DuoChong",
+            "relation": "prerequisite"
+        },
+        {
+            "source": "ShuLiLuoJi.WeiDeng",
+            "target": "ShuLiLuoJi.WeiTui",
             "relation": "prerequisite"
         },
         {
@@ -1745,64 +1772,14 @@
             "relation": "prerequisite"
         },
         {
-            "source": "ShuLiLuoJi.FanShi",
-            "target": "ShuLiLuoJi.QianShu",
-            "relation": "related"
-        },
-        {
-            "source": "ShuLiLuoJi.WeiCiLuoJi",
-            "target": "ShuLiLuoJi.Di2Zhang4Jie",
-            "relation": "contains"
-        },
-        {
-            "source": "ShuLiLuoJi.Di2Zhang4Jie",
-            "target": "ShuLiLuoJi.WeiTui",
-            "relation": "contains"
-        },
-        {
-            "source": "ShuLiLuoJi.WeiDeng",
-            "target": "ShuLiLuoJi.WeiTui",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "ShuLiLuoJi.TuiLi",
-            "target": "ShuLiLuoJi.WeiTui",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "ShuLiLuoJi.ZhiJie",
-            "target": "ShuLiLuoJi.WeiTui",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "ShuLiLuoJi.Di2Zhang4Jie",
-            "target": "ShuLiLuoJi.CunZaiZhiDing",
-            "relation": "contains"
-        },
-        {
             "source": "ShuLiLuoJi.WeiTui",
             "target": "ShuLiLuoJi.CunZaiZhiDing",
             "relation": "prerequisite"
         },
         {
-            "source": "ShuLiLuoJi.Di2Zhang4Jie",
-            "target": "ShuLiLuoJi.QuanChengZhiDing",
-            "relation": "contains"
-        },
-        {
             "source": "ShuLiLuoJi.WeiTui",
             "target": "ShuLiLuoJi.QuanChengZhiDing",
             "relation": "prerequisite"
-        },
-        {
-            "source": "ShuLiLuoJi.ZiDai",
-            "target": "ShuLiLuoJi.QuanChengZhiDing",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "ShuLiLuoJi.Di2Zhang4Jie",
-            "target": "ShuLiLuoJi.CunZaiTuiGuang",
-            "relation": "contains"
         },
         {
             "source": "ShuLiLuoJi.WeiTui",
@@ -1810,24 +1787,9 @@
             "relation": "prerequisite"
         },
         {
-            "source": "ShuLiLuoJi.Di2Zhang4Jie",
-            "target": "ShuLiLuoJi.QuanChengTuiGuang",
-            "relation": "contains"
-        },
-        {
             "source": "ShuLiLuoJi.WeiTui",
             "target": "ShuLiLuoJi.QuanChengTuiGuang",
             "relation": "prerequisite"
-        },
-        {
-            "source": "ShuLiLuoJi.ZiYou",
-            "target": "ShuLiLuoJi.QuanChengTuiGuang",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "ShuLiLuoJi.Di2Zhang4Jie",
-            "target": "ShuLiLuoJi.LianYong",
-            "relation": "contains"
         },
         {
             "source": "ShuLiLuoJi.CunZaiZhiDing",
@@ -1845,17 +1807,7 @@
             "relation": "prerequisite"
         },
         {
-            "source": "ShuLiLuoJi.GuiZe",
-            "target": "ShuLiLuoJi.LianYong",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "ShuLiLuoJi.Di2Zhang4Jie",
-            "target": "ShuLiLuoJi.ZhengMing",
-            "relation": "contains"
-        },
-        {
-            "source": "ShuLiLuoJi.XianDing",
+            "source": "ShuLiLuoJi.QuanChengTuiGuang",
             "target": "ShuLiLuoJi.ZhengMing",
             "relation": "prerequisite"
         },
@@ -1865,19 +1817,154 @@
             "relation": "prerequisite"
         },
         {
+            "source": "ShuLiLuoJi.NiFou",
+            "target": "ShuLiLuoJi.XiaoQu",
+            "relation": "related"
+        },
+        {
+            "source": "ShuLiLuoJi.XiaoQu",
+            "target": "ShuLiLuoJi.NiFou",
+            "relation": "related"
+        },
+        {
+            "source": "ShuLiLuoJi.DaiRu",
+            "target": "ShuLiLuoJi.TiHuan",
+            "relation": "related"
+        },
+        {
+            "source": "ShuLiLuoJi.TiHuan",
+            "target": "ShuLiLuoJi.DaiRu",
+            "relation": "related"
+        },
+        {
+            "source": "ShuLiLuoJi.TiaoJian",
+            "target": "ShuLiLuoJi.YunHan",
+            "relation": "related"
+        },
+        {
+            "source": "ShuLiLuoJi.YunHan",
+            "target": "ShuLiLuoJi.TiaoJian",
+            "relation": "related"
+        },
+        {
+            "source": "ShuLiLuoJi.XiaoXiang",
+            "target": "ShuLiLuoJi.DaXiang",
+            "relation": "related"
+        },
+        {
+            "source": "ShuLiLuoJi.DaXiang",
+            "target": "ShuLiLuoJi.XiaoXiang",
+            "relation": "related"
+        },
+        {
+            "source": "ShuLiLuoJi.HuHuan",
+            "target": "ShuLiLuoJi.TuiLi",
+            "relation": "related"
+        },
+        {
+            "source": "ShuLiLuoJi.TuiLi",
+            "target": "ShuLiLuoJi.HuHuan",
+            "relation": "related"
+        },
+        {
+            "source": "ShuLiLuoJi.DaiRu",
+            "target": "ShuLiLuoJi.ZiDai",
+            "relation": "related"
+        },
+        {
+            "source": "ShuLiLuoJi.ZiDai",
+            "target": "ShuLiLuoJi.DaiRu",
+            "relation": "related"
+        },
+        {
+            "source": "ShuLiLuoJi.ZhenZhi",
+            "target": "ShuLiLuoJi.JieShi",
+            "relation": "related"
+        },
+        {
+            "source": "ShuLiLuoJi.JieShi",
+            "target": "ShuLiLuoJi.ZhenZhi",
+            "relation": "related"
+        },
+        {
+            "source": "ShuLiLuoJi.FenLei",
+            "target": "ShuLiLuoJi.YongZhen",
+            "relation": "related"
+        },
+        {
+            "source": "ShuLiLuoJi.YongZhen",
+            "target": "ShuLiLuoJi.FenLei",
+            "relation": "related"
+        },
+        {
+            "source": "ShuLiLuoJi.DeMoGen",
+            "target": "ShuLiLuoJi.LiangFou",
+            "relation": "related"
+        },
+        {
+            "source": "ShuLiLuoJi.LiangFou",
+            "target": "ShuLiLuoJi.DeMoGen",
+            "relation": "related"
+        },
+        {
+            "source": "ShuLiLuoJi.YouXian",
+            "target": "ShuLiLuoJi.LiangFou",
+            "relation": "related"
+        },
+        {
+            "source": "ShuLiLuoJi.LiangFou",
+            "target": "ShuLiLuoJi.YouXian",
+            "relation": "related"
+        },
+        {
+            "source": "ShuLiLuoJi.FanShi",
+            "target": "ShuLiLuoJi.QianShu",
+            "relation": "related"
+        },
+        {
+            "source": "ShuLiLuoJi.QianShu",
+            "target": "ShuLiLuoJi.FanShi",
+            "relation": "related"
+        },
+        {
+            "source": "ShuLiLuoJi.HeQu",
+            "target": "ShuLiLuoJi.XiQu",
+            "relation": "related"
+        },
+        {
+            "source": "ShuLiLuoJi.XiQu",
+            "target": "ShuLiLuoJi.HeQu",
+            "relation": "related"
+        },
+        {
+            "source": "ShuLiLuoJi.QuanCheng",
+            "target": "ShuLiLuoJi.CunZai",
+            "relation": "related"
+        },
+        {
+            "source": "ShuLiLuoJi.CunZai",
+            "target": "ShuLiLuoJi.QuanCheng",
+            "relation": "related"
+        },
+        {
+            "source": "ShuLiLuoJi.CunZaiZhiDing",
+            "target": "ShuLiLuoJi.CunZaiTuiGuang",
+            "relation": "related"
+        },
+        {
+            "source": "ShuLiLuoJi.CunZaiTuiGuang",
+            "target": "ShuLiLuoJi.CunZaiZhiDing",
+            "relation": "related"
+        },
+        {
+            "source": "ShuLiLuoJi.QuanChengZhiDing",
+            "target": "ShuLiLuoJi.QuanChengTuiGuang",
+            "relation": "related"
+        },
+        {
             "source": "ShuLiLuoJi.QuanChengTuiGuang",
-            "target": "ShuLiLuoJi.ZhengMing",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "ShuLiLuoJi.TiaoJianZhengMing",
-            "target": "ShuLiLuoJi.ZhengMing",
-            "relation": "prerequisite"
-        },
-        {
-            "source": "ShuLiLuoJi.GuiMiu",
-            "target": "ShuLiLuoJi.ZhengMing",
-            "relation": "prerequisite"
+            "target": "ShuLiLuoJi.QuanChengZhiDing",
+            "relation": "related"
         }
     ]
 }

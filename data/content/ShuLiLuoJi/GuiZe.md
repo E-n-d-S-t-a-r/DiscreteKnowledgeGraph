@@ -1,21 +1,10 @@
-# 常用蕴含规则
+## 常用蕴含公式
 
-## 概念与条件
+以下公式中的变元可一致地代入命题公式。
 
-肯定前件、否定后件以及假言三段论都保持前提到结论的真值传递。
-
-$$
-P,P\to Q\models Q;\quad\neg Q,P\to Q\models\neg P
-$$
-
-## 示例与推导
-
-给定 $P\to Q,Q\to R,\neg R$。由后两式得 $\neg Q$，再由第一式得 $\neg P$。也可先串联出 $P\to R$。
-
-## 辨析
-
-肯定后件无效。令 $P=0,Q=1$，则 $P\to Q$ 与 $Q$ 同真，$P$ 仍假。
-
-## 知识来源
-
-武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第1章 1.3，书内第17–19页。
+- 附加律。$P\Rightarrow P\lor Q$。
+- 化简律。$P\land Q\Rightarrow P$。
+- 假言推理。$P\land(P\to Q)\Rightarrow Q$。
+- 拒取式。$\neg Q\land(P\to Q)\Rightarrow\neg P$。
+- 析取三段论。$(P\lor Q)\land\neg P\Rightarrow Q$。
+- 假言三段论。$(P\to Q)\land(Q\to R)\Rightarrow P\to R$。

@@ -1,21 +1,9 @@
-# 量词否定律
-
-## 概念与条件
-
-否定移过量词时，全称与存在互换，同时否定辖域内的公式。多层量词从外向内逐层处理。
+## 量词否定律
 
 $$
-\neg\forall x\,P(x)\equiv\exists x\,\neg P(x),\quad\neg\exists x\,P(x)\equiv\forall x\,\neg P(x)
+\begin{aligned}\neg\forall x\,P(x)&\Leftrightarrow\exists x\,\neg P(x),\\\neg\exists x\,P(x)&\Leftrightarrow\forall x\,\neg P(x).\end{aligned}
 $$
 
-## 示例与推导
+## 证明
 
-“并非每个学生都解出至少一道题”可写作 $\neg\forall x\exists y\,R(x,y)$。推入两层否定后得 $\exists x\forall y\,\neg R(x,y)$，即有人一道也没解出。
-
-## 辨析
-
-否定“所有人都通过”只需有人没通过。把它改成“所有人都没通过”会过度加强结论。
-
-## 知识来源
-
-武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第2章 2.3，书内第51页。
+任给一个赋值。全称式为假当且仅当论域中有一个个体使 $P$ 为假，故第一式成立。不存在使 $P$ 为真的个体，恰表示所有个体都使 $P$ 为假，故第二式成立。

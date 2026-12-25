@@ -1,21 +1,13 @@
-# 量词分配律及其限制
-
-## 概念与条件
-
-全称量词对合取可分配，存在量词对析取可分配。相反搭配通常只能保证一个方向的蕴含。
+## 量词的分配
 
 $$
-\forall x(P(x)\land Q(x))\equiv(\forall xP(x))\land(\forall xQ(x))
+\begin{aligned}\forall x(P(x)\land Q(x))&\Leftrightarrow\forall xP(x)\land\forall xQ(x),\\\exists x(P(x)\lor Q(x))&\Leftrightarrow\exists xP(x)\lor\exists xQ(x).\end{aligned}
 $$
 
-## 示例与推导
+## 只能单向蕴含的情形
 
-设论域为 1 和 2，$P$ 表示奇数，$Q$ 表示偶数。$\exists xP(x)\land\exists xQ(x)$ 为真，但 $\exists x(P(x)\land Q(x))$ 为假，因为两个见证不同。
+$\forall xP(x)\lor\forall xQ(x)\Rightarrow\forall x(P(x)\lor Q(x))$。
 
-## 辨析
+$\exists x(P(x)\land Q(x))\Rightarrow\exists xP(x)\land\exists xQ(x)$。
 
-同一例中，每个数非奇即偶，却并非全奇或全偶。另一方面，$\exists x(P(x)\lor Q(x))$ 可等价拆为两个存在式的析取。
-
-## 知识来源
-
-武波等《离散数学》（第2版，西安电子科技大学出版社，2013年）第2章 2.3，书内第51–52页。
+后一式的右边允许用不同个体分别满足两个谓词，不能由此断定存在同一个个体同时满足二者。

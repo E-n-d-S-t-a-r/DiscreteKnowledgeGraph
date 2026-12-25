@@ -1,13 +1,6 @@
-# 集合运算
+## 定义 3.2.1–3.2.3
 
-并集 $A\cup B$ 取至少属于一方的元素，交集 $A\cap B$ 取双方共有的元素。在同一全集下，差集 $A\setminus B=A\cap B^c$，对称差 $A\triangle B=(A\setminus B)\cup(B\setminus A)$。
-
-## 用元素归属证明德摩根律
-
-任取全集中的 $x$。它不属于并集，恰好意味着它既不属于 $A$，也不属于 $B$。因此 $(A\cup B)^c=A^c\cap B^c$。同理 $(A\cap B)^c=A^c\cup B^c$。
-
-取 $A=\{1,2\}, B=\{2,3\}$，则 $A\triangle B=\{1,3\}$。并集大小为 $2+2-1=3$，减去的一项是重复计数的交集。
-
-## 知识来源
-
-第三章复习笔记「前置基础」整理补充，衔接第12讲第1页回顾
+对于任意两个集合 $A$ 和 $B$，由所有属于 $A$ 且属于 $B$ 的元素组成的集合称为交集。由所有属于 $A$ 或属于 $B$ 的元素组成的集合称为并集。由属于 $A$ 而不属于 $B$ 的元素组成的集合称为差集。
+$$
+\begin{aligned}A\cap B&=\{x\mid x\in A\land x\in B\},\\A\cup B&=\{x\mid x\in A\lor x\in B\},\\A-B&=\{x\mid x\in A\land x\notin B\}.\end{aligned}
+$$
