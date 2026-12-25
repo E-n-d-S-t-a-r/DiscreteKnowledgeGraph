@@ -638,7 +638,7 @@ git merge origin/main
 | `python -m pip install -r requirements.txt` | 安装项目依赖 |
 | `python -m pip check` | 检查依赖冲突 |
 | `python -m scripts.check_data` | 检查知识数据 |
-| `python -m frontend` | 启动 UI（可先确认 KG_SOURCE） |
+| `python -m frontend` | 启动 UI（可先确认 KG_SOURCE 或 --source ） |
 | `python -m scripts.import_neo4j --replace-local` | 重建专用本地数据库（有删除风险） |
 
 新版和原版均通过 `backend.bootstrap.create_service()` 使用同一套图谱服务。
