@@ -205,7 +205,7 @@ function packedLayout(nodes,children,size,root,w,h,traces) {
   return result;
 }
 
-function layout(nodes, traces, root, w, h) {
+function layout(nodes, traces, root, w, h, chapterOrder) {
   const branches = new Map([...nodes.keys()].map(id => [id, []]));
   for (const edge of traces) {
     if (edge.relation === "contains") branches.get(edge.source).push(edge.target);
@@ -245,13 +245,25 @@ function layout(nodes, traces, root, w, h) {
   }
   weight(root);
   // Put the two largest groups on opposite sides of the wide desktop canvas.
-  chapters.sort((a,b)=>size.get(b)-size.get(a));
+  chapters.sort((a,b)=>chapterOrder.get(b)-chapterOrder.get(a));
   if (chapters.length>2) {
     const [second] = chapters.splice(1,1);
     chapters.splice(Math.floor((chapters.length+1)/2),0,second);
   }
   if (nodes.size>16) return packedLayout(nodes,children,size,root,w,h,traces);
   const positions = new Map();
+  if (w<600 && chapters.length<=6 && chapters.length===nodes.size-1) {
+    // Two rows leave room for readable chapter names on narrow screens.
+    const columns=Math.max(1,Math.ceil(chapters.length/2));
+    const scale=Math.min(.9,w/(columns*1.24*Math.max(180,...chapters.map(id=>nodes.get(id).width))));
+    positions.set(root,{x:w/2,y:h/2,scale:Math.max(scale,.74)});
+    chapters.forEach((id,i)=>{
+      const count=i<columns ? columns : chapters.length-columns;
+      const dx=(i%columns-(count-1)/2)*w/count;
+      positions.set(id,{x:w/2+dx*.76,y:h/2+(i<columns?-1:1)*h*.19,scale});
+    });
+    return positions;
+  }
   const height = Math.max(120,h-150);
   const scale = Math.min(1.08,w/(nodes.size>10 ? 1450 : 1060),height/570,Math.sqrt(w*height/(nodes.size*46000)));
   const place = (id,x,y)=>positions.set(id,{x,y,scale});
@@ -308,13 +320,29 @@ function layout(nodes, traces, root, w, h) {
   return positions;
 }
 
-export function createMap(nodes, traces, root, select, relations) {
+export function createMap(nodes, traces, root, select, relations, toggleBranch) {
   const box = $("#map");
   graph.innerHTML = `<g id="world"><g id="edges"></g>${
     [...nodes.values()].map(n => nodeShape(n, root)).join("")
   }</g>`;
   const world = $("#world");
   const elements = new Map([...world.querySelectorAll(".node")].map(el => [el.dataset.id, el]));
+  const toggles = new Map();
+  // Sort by the full graph so folding a chapter does not swap sides.
+  const chapterOrder = new Map([...nodes.keys()].map(id=>[id,0]));
+  for (const {source,relation} of traces) {
+    if (relation!=="contains") continue;
+    chapterOrder.set(source,chapterOrder.get(source)+1);
+    if (toggles.has(source)) continue;
+    const el=elements.get(source);
+    const toggle=document.createElementNS(graph.namespaceURI,"g");
+    toggle.setAttribute("class","branch-toggle");
+    toggle.setAttribute("role","button");
+    toggle.setAttribute("tabindex","0");
+    toggle.innerHTML='<title></title><circle r="14"/><path d="M-6 0H6"/><path class="vertical" d="M0 -6V6"/>';
+    el.append(toggle);
+    toggles.set(source,toggle);
+  }
   let positions, w, h, active = root, edges = traces, route = null;
   let tx = 0, ty = 0, zoom = 1;
   let visible = nodes, linear = false, rings = null, layoutKey, labels = "auto";
@@ -409,7 +437,58 @@ export function createMap(nodes, traces, root, select, relations) {
     el.onblur = () => emphasize(null);
   });
   let endpoints = null;
+  // Capture the *rendered* pose, including any in-flight transition. Convert
+  // to the new camera's coordinates after layout so panning never causes a jump.
+  const moving = new Set();
+  function capture() {
+    if (!positions || !box.clientWidth || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const snapshot=new Map();
+    for (const [id,el] of elements) {
+      if (el.style.display==="none") continue;
+      const m=el.getCTM();
+      snapshot.set(id,{x:m.e,y:m.f,scale:m.a,opacity:getComputedStyle(el).opacity});
+    }
+    return snapshot;
+  }
+  function transition(before,parents) {
+    if (!before || !positions) return;
+    function ancestor(id,points) {
+      const queue=new Set([id]);
+      for (const key of queue) {
+        if (points.has(key)) return points.get(key);
+        for (const parent of parents.get(key)||[]) queue.add(parent);
+      }
+      return points.get(root);
+    }
+    const timing={duration:430,easing:"cubic-bezier(.22,.78,.22,1)"};
+    const pose=(p,k,opacity)=>({
+      transform:`translate(${p.x}px,${p.y}px) scale(${p.scale*k})`,opacity,
+    });
+    for (const [id,el] of elements) {
+      const entering=!before.has(id), leaving=!positions.has(id);
+      if (entering && leaving) continue;
+      const start=ancestor(id,before), end=ancestor(id,positions);
+      if (!start || !end) continue;
+      const localStart={x:(start.x-tx)/zoom,y:(start.y-ty)/zoom,scale:start.scale/zoom};
+      el.style.display="";
+      if (leaving) el.style.pointerEvents="none";
+      const motion=el.animate([
+        pose(localStart,entering ? .35 : 1,entering ? 0 : start.opacity),
+        pose(end,leaving ? .35 : 1,leaving ? 0 : 1),
+      ],timing);
+      moving.add(motion);
+      motion.onfinish=()=>{
+        moving.delete(motion);
+        if (leaving && !visible.has(id)) el.style.display="none";
+      };
+    }
+    const links=$("#edges").animate([{opacity:0},{opacity:0,offset:.32},{opacity:1}],timing);
+    moving.add(links);
+    links.onfinish=()=>moving.delete(links);
+  }
   function update(id, projection, path, mode, showEdges, pair=null) {
+    for (const motion of moving) motion.cancel();
+    moving.clear();
     endpoints = pair;
     active = id;
     ({visible, edges, rings, linear} = projection);
@@ -418,6 +497,16 @@ export function createMap(nodes, traces, root, select, relations) {
     graph.classList.toggle("no-relations",!showEdges);
     graph.classList.toggle("show-relations",showEdges);
     elements.forEach((el, key) => {
+      el.style.pointerEvents="";
+      const toggle=toggles.get(key);
+      if (toggle) {
+        const open=projection.branches?.get(key);
+        toggle.style.display=open===undefined?"none":"";
+        toggle.setAttribute("aria-expanded",String(!!open));
+        const label=(open?"收起":"展开")+nodes.get(key).name;
+        toggle.setAttribute("aria-label",label);
+        toggle.querySelector("title").textContent=label;
+      }
       el.style.display = visible.has(key) ? "" : "none";
       el.setAttribute("aria-pressed", key === active);
       el.classList.toggle("dim", !!path && !path.includes(key));
@@ -436,6 +525,11 @@ export function createMap(nodes, traces, root, select, relations) {
   function captions() {
     for (const [id,n] of visible) {
       const el = elements.get(id);
+      const toggle=toggles.get(id);
+      if (toggle) {
+        const factor=clamp(1/(positions.get(id).scale*zoom),.85,2.1);
+        toggle.setAttribute("transform",`translate(${n.width/2} ${-n.height/2}) scale(${factor})`);
+      }
       const hide = id!==active && (labels==="current" ||
         (labels==="auto" && positions.get(id).scale*zoom<.16 && !route?.includes(id)));
       const size = id===root ? 31 : 26;
@@ -473,7 +567,7 @@ export function createMap(nodes, traces, root, select, relations) {
       return;
     }
     const hierarchy = traces.filter(e=>visible.has(e.source) && visible.has(e.target));
-    positions = linear ? prerequisiteLayout(visible,edges,w,h) : rings ? radial(rings,w,h) : layout(visible,hierarchy,visible.has(root)?root:visible.keys().next().value,w,h);
+    positions = linear ? prerequisiteLayout(visible,edges,w,h) : rings ? radial(rings,w,h) : layout(visible,hierarchy,visible.has(root)?root:visible.keys().next().value,w,h,chapterOrder);
     // Expand the world without scaling the cards or overwriting dragged positions.
     const spacing = linear ? 1 : rings ? 1.18 : visible.size>16 ? 1.55 : 1.24;
     for (const [id,point] of positions) {
@@ -527,8 +621,9 @@ export function createMap(nodes, traces, root, select, relations) {
         bottom=Math.max(bottom,bounds.y+bounds.height+12);
       }
     }
-    const z=Math.max(.01,Math.min(limit,(w-68)/(right-left),(h-178)/(bottom-top)));
-    const x=(w-z*(left+right))/2, y=(h-z*(top+bottom))/2;
+    const bottomSpace=w<=520 ? 145 : w<=850 ? 110 : 89;
+    const z=Math.max(.01,Math.min(limit,(w-68)/(right-left),(h-89-bottomSpace)/(bottom-top)));
+    const x=(w-z*(left+right))/2, y=(h+89-bottomSpace-z*(top+bottom))/2;
     const start=performance.now(), x0=tx, y0=ty, z0=zoom;
     const duration=animate && !matchMedia("(prefers-reduced-motion: reduce)").matches ? 320 : 0;
     function step(now) {
@@ -594,7 +689,7 @@ export function createMap(nodes, traces, root, select, relations) {
     const start = local(event);
     pointers.set(event.pointerId, start);
     const id = event.target.closest(".node")?.dataset.id;
-    drag = {id, start, moved:pointers.size > 1};
+    drag = {id, start, toggle:!!event.target.closest(".branch-toggle"), moved:pointers.size > 1};
     if (drag.moved) drag.id = null;
   });
   graph.addEventListener("pointermove", event => {
@@ -623,13 +718,15 @@ export function createMap(nodes, traces, root, select, relations) {
   });
   graph.onpointerup = graph.onpointercancel = event => {
     if (!pointers.delete(event.pointerId)) return;
-    if (drag.id && !drag.moved && event.type==="pointerup") select(drag.id);
+    if (drag.id && !drag.moved && event.type==="pointerup") (drag.toggle ? toggleBranch : select)(drag.id);
     else if (!pointers.size && drag.moved && manual.size) saveLayout();
   };
   graph.onkeydown = event => {
     if (event.key === "Enter" || event.key === " ") {
       event.preventDefault();
-      select(event.target.closest(".node").dataset.id);
+      const id=event.target.closest(".node").dataset.id;
+      if (event.target.closest(".branch-toggle")) toggleBranch(id);
+      else select(id);
     }
   };
   graph.addEventListener("wheel", event => {
@@ -648,5 +745,5 @@ export function createMap(nodes, traces, root, select, relations) {
   $("#plus").onclick = () => zoomAt(1.2);
   $("#minus").onclick = () => zoomAt(1/1.2);
   new ResizeObserver(refreshLayout).observe(box);
-  return {update, focus, focusPath, overview};
+  return {update, focus, focusPath, overview, capture, transition};
 }

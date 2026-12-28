@@ -217,3 +217,23 @@ body.fixed-height{overflow:auto}
 .station{display:flex;align-items:center;gap:4px}
 .station .row{flex:1;min-width:0;gap:8px}
 .station .row small,.station .icon{flex:none}
+#branches button,#toggle-branch{font-size:13px;padding:0 10px;height:34px;border-radius:6px;white-space:nowrap;gap:5px}
+#branches button:hover,#toggle-branch:hover{background:#e5f1eb;color:var(--accent)}
+#toggle-branch{color:var(--accent);margin:9px 0 0 8px;border:1px solid var(--line)}
+.branch-toggle{color:var(--tone);cursor:pointer;outline:none}
+.branch-toggle circle{fill:white;stroke:currentColor;stroke-width:1.6}
+.branch-toggle:hover circle,.branch-toggle:focus-visible circle{stroke-width:3.5}
+.branch-toggle path{stroke:currentColor;stroke-width:2.4;stroke-linecap:round;pointer-events:none}
+.branch-toggle[aria-expanded=true] .vertical{opacity:0}
+.branch-toggle .vertical{transition:opacity .18s}
+@container (max-width:850px){
+  #branches{position:absolute;left:0;bottom:49px}
+  #counts{font-size:12px;gap:5px}
+}
+@container (max-width:520px){
+  #counts{position:absolute;bottom:98px;background:var(--canvas)}
+  .bottom-controls{justify-content:center}
+  #branches{left:auto}
+  #branches button{padding:0 8px}
+  #arrange{padding:0 4px}
+}

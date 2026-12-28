@@ -127,7 +127,7 @@ def main():
     try:
         server = ViewerServer(("127.0.0.1", args.port), Viewer)
     except OSError as exc:
-        parser.error(f"无法监听端口 {args.port}（{exc}）。请停止旧服务或用 --port 0 选择空闲端口。")
+        parser.error(f"无法监听端口 {args.port}（{exc}）。若图谱已启动，请直接打开 http://127.0.0.1:{args.port}/ ；否则请释放端口后重试。")
     with server:
         server.graph_source = source
         print(f"离散数学知识图谱  http://127.0.0.1:{server.server_port}  数据源 {source}  (Ctrl+C 退出)", flush=True)

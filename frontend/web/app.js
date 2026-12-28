@@ -130,12 +130,80 @@ async function article(n) {
   } catch(error) { container.append("加载失败，"+error.message); }
 }
 const filtered = () => traces.filter(edge=>!relation || edge.relation===relation);
+// Derive navigation from every module. Only containment controls visibility.
+const children = new Map(), parents = new Map(), folded = new Set(), leavesHidden = new Set();
+function buildHierarchy() {
+  for (const {source,target,relation} of traces) {
+    if (relation!=="contains") continue;
+    if (!children.has(source)) children.set(source,[]);
+    if (!parents.has(target)) parents.set(target,[]);
+    children.get(source).push(target);
+    parents.get(target).push(source);
+  }
+  for (const id of children.keys()) if (id!==root) folded.add(id);
+}
+function reachable() {
+  // Shared descendants remain visible while at least one parent is open.
+  const seen = new Set([...nodes.keys()].filter(id=>!parents.has(id)));
+  for (const id of seen) {
+    if (folded.has(id)) continue;
+    for (const child of children.get(id) || []) {
+      if (leavesHidden.has(id) && nodes.get(child).type==="content") continue;
+      seen.add(child);
+    }
+  }
+  return seen;
+}
+function reveal(id) {
+  const seen = reachable();
+  while (!seen.has(id) && parents.has(id)) {
+    const group = parents.get(id);
+    id = group.find(parent=>seen.has(parent)) || group[0];
+    folded.delete(id);
+    leavesHidden.delete(id);
+  }
+}
+const closed = id=>folded.has(id) || leavesHidden.has(id);
+function changeBranches(action,id=root) {
+  const previous = map.capture();
+  if (action==="toggle") {
+    if (closed(id)) {
+      folded.delete(id);
+      leavesHidden.delete(id);
+    } else folded.add(id);
+  } else {
+    folded.clear();
+    leavesHidden.clear();
+    for (const [key,group] of children) {
+      if (action==="close-all") folded.add(key);
+      if (action==="hide-leaves" && group.some(child=>nodes.get(child).type==="content"))
+        leavesHidden.add(key);
+    }
+  }
+  $("#scope").value="global";
+  if (relation==="prerequisite") setRelation("");
+  const visible = reachable();
+  if (!visible.has(current)) {
+    history.push(current);
+    current=visible.has(id)?id:root;
+  }
+  draw();
+  if (page==="graph") details();
+  map.transition(previous,parents);
+}
 let displayed, route = null;
 function draw(path=null) {
   route = path;
   const scope = page==="path" ? "global" : $("#scope").value;
   const focus = page==="path" ? source : current;
-  displayed = projection(nodes,filtered(),focus,scope,Number($("#depth").value),relation==="prerequisite");
+  const tree = page!=="path" && scope==="global" && relation!=="prerequisite";
+  const seen = tree ? reachable() : null;
+  const subset = tree ? new Map([...nodes].filter(([key])=>seen.has(key))) : nodes;
+  const links = filtered().filter(e=>!tree || e.relation!=="contains" ||
+    (!folded.has(e.source) && !(leavesHidden.has(e.source) && nodes.get(e.target).type==="content")));
+  displayed = projection(subset,links,focus,scope,Number($("#depth").value),relation==="prerequisite");
+  displayed.branches = tree ? new Map([...children.keys()].map(key=>[key,!closed(key)])) : null;
+  $("#branches").hidden = page==="path" || list;
   // Endpoints must remain locatable even when a prerequisite query has no path.
   const pair = page==="path" ? [source,target] : null;
   if (pair) for (const id of pair) displayed.visible.set(id,nodes.get(id));
@@ -170,6 +238,7 @@ function bindPreferences() {
     $("#pixels").textContent = fixed ? height : "自适应";
     document.body.classList.toggle("fixed-height",fixed);
     document.body.style.setProperty("--canvas-height",height);
+    if (scope.value==="global") reveal(current);
     draw(route);
     if (["scope","depth"].includes(event.target.id)) map.overview();
   };
@@ -228,6 +297,14 @@ function details() {
     $("#panel .title").append(focus);
   }
   $("#explore").onclick = startPaths;
+  if (children.has(current)) {
+    const toggle = document.createElement("button");
+    toggle.id="toggle-branch";
+    toggle.setAttribute("aria-expanded",String(!closed(current)));
+    toggle.innerHTML=closed(current)?icon("plus",15)+"展开下级":icon("minus",15)+"收起下级";
+    toggle.onclick=()=>{reveal(current);changeBranches("toggle",current);};
+    $("#panel .title").append(toggle);
+  }
   $("#manage").onclick = () => editor(n);
   if ($("#back")) $("#back").onclick = () => select(history.pop(),false);
   if (n.content) article(n);
@@ -262,6 +339,7 @@ function view(isList) {
   $("#map").hidden = list;
   $("#list").hidden = !list;
   $(".zoom").hidden = list;
+  $("#branches").hidden = list || page==="path";
   $("#show-map").setAttribute("aria-pressed", !list);
   $("#show-list").setAttribute("aria-pressed", list);
   if (!list) return;
@@ -275,6 +353,7 @@ function view(isList) {
 
 function bindControls() {
   bindPreferences();
+  for (const button of $("#branches").children) button.onclick=()=>changeBranches(button.id);
   $("#show-map").onclick = () => {
     if (!list) return;
     view(false);
@@ -298,6 +377,7 @@ function bindControls() {
   });
   $(".brand").onclick = e => {
     e.preventDefault();
+    window.history.replaceState(null,"",location.pathname+location.search);
     history.length = 0;
     view(false);
     setRelation("");
@@ -365,6 +445,8 @@ function bindControls() {
 }
 
 function select(id,remember=true) {
+  reveal(id);
+  if (location.hash) window.history.replaceState(null,"",location.pathname+location.search);
   if ($("#scope").value==="category" && nodes.get(id).type==="content") $("#scope").value="global";
   if (remember && current!==id) history.push(current);
   current = id;
@@ -393,9 +475,12 @@ async function init() {
   nodes = new Map(data.anchors.map(n=>[n.id, {...n,...appearance(n,root,chapters)}]));
   $("#legend").innerHTML = Object.entries(levels).map(([key,name])=>
     `<span data-level="${key}">${name}</span>`).join("");
-  map = createMap(nodes,traces,root,select,relations);
+  buildHierarchy();
+  map = createMap(nodes,traces,root,select,relations,id=>changeBranches("toggle",id));
   $("#notice").hidden = true;
   current = nodes.has(location.hash.slice(1)) ? location.hash.slice(1) : root;
+  reveal(current);
+  if (current!==root) folded.delete(current);
   editor = bindEditor(data,root,sourceName,!!draft, snapshot=>api("graph",{},snapshot));
   try {
     for (const id of JSON.parse(localStorage.getItem(savedKey) || "[]")) {
